@@ -39,7 +39,10 @@ const downloads = Object.entries(deliveryBySlug);
       <h1>Thanks.</h1>
       <p class="lead">Your download link is shown on the Stripe confirmation and on your email receipt.</p>
       {products.map((product) => (
-        <p data-bought-for={product.slug} hidden>You bought {product.name}.</p>
+        <p data-bought-for={product.slug} hidden>
+          You bought {product.name}.
+          {product.slug.startsWith('ai-command-center-') && ' It is a ZIP file with the Master Prompt, a ready HTML dashboard template and a step-by-step README, plus the extra prompts and templates of your tier. Unzip it and open README.md.'}
+        </p>
       ))}
       {downloads.map(([slug, info]) => (
         <div class="surface download-box" data-download-for={slug} hidden>

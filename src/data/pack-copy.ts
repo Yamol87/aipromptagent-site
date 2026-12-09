@@ -260,6 +260,94 @@ export const packCopy: Record<string, PackCopy> = {
     notes: [futurePacksLine, updatesLine, megaOverlapLine],
     finePrint: sharedFine,
   },
+  'ai-command-center-starter': {
+    benefit:
+      'See your AI agents, projects or clients on one black, minimalist screen.',
+    audience: [
+      'People who run several AI agents, automations or projects and want one overview',
+      'Freelancers, agencies and solo founders who track clients, projects or content',
+      'Anyone who wants a polished dashboard without designing or coding it',
+    ],
+    includes: [
+      'MASTER_PROMPT.md: the one prompt that builds your dashboard in any AI',
+      'template/command-center.html: a ready dashboard with sample data you can edit right away',
+      'README.md: step-by-step setup',
+      'Instant download of a ZIP file (HTML template + Markdown prompts) after payment. English only.',
+    ],
+    steps: [
+      'Paste the Master Prompt into ChatGPT (Canvas), Claude (Artifacts) or Gemini (Canvas), or open the ready template.',
+      'Answer 5 short questions: your agents or projects, their statuses, your stages, your 4 headline numbers, your accent color.',
+      'Save the result as a .html file and open it in your browser. It works offline. Edit the DATA block any time to update it.',
+    ],
+    notes: [],
+    finePrint: [
+      'Digital product. You need your own AI account. No AI tool, credits or subscription are included.',
+      'The dashboard shows the data you enter. It does not connect to or monitor your AI tools by itself.',
+      'AI output varies. If the AI cuts off or makes a mistake, ask it to return the complete corrected file.',
+      'Not affiliated with OpenAI, Anthropic, Google or any other brand mentioned.',
+      'For your own business use. Please do not resell or redistribute the files.',
+    ],
+  },
+  'ai-command-center-pro': {
+    benefit:
+      'See your AI agents, projects or clients on one black, minimalist screen.',
+    audience: [
+      'People who run several AI agents, automations or projects and want one overview',
+      'Freelancers, agencies and solo founders who track clients, projects or content',
+      'Anyone who wants a polished dashboard without designing or coding it',
+    ],
+    includes: [
+      'Everything in Starter',
+      'FOLLOW_UP_PROMPTS.md: 8 prompts to extend the dashboard (add items, themes, charts, weekly report, mobile, live data, search, in-browser editing)',
+      'Ready template with 3 color themes (Blue, Emerald, Amber)',
+      'Mobile layout with a bottom tab bar',
+      'Live data from a JSON file or a Google Sheet published as CSV',
+      'Instant download of a ZIP file (HTML template + Markdown prompts) after payment. English only.',
+    ],
+    steps: [
+      'Paste the Master Prompt into ChatGPT (Canvas), Claude (Artifacts) or Gemini (Canvas), or open the ready template.',
+      'Answer 5 short questions: your agents or projects, their statuses, your stages, your 4 headline numbers, your accent color.',
+      'Save the result as a .html file and open it in your browser. It works offline. Edit the DATA block any time to update it.',
+    ],
+    notes: [],
+    finePrint: [
+      'Digital product. You need your own AI account. No AI tool, credits or subscription are included.',
+      'The dashboard shows the data you enter. It does not connect to or monitor your AI tools by itself.',
+      'AI output varies. If the AI cuts off or makes a mistake, ask it to return the complete corrected file.',
+      'Not affiliated with OpenAI, Anthropic, Google or any other brand mentioned.',
+      'For your own business use. Please do not resell or redistribute the files.',
+    ],
+  },
+  'ai-command-center-ultimate': {
+    benefit:
+      'See your AI agents, projects or clients on one black, minimalist screen.',
+    audience: [
+      'People who run several AI agents, automations or projects and want one overview',
+      'Freelancers, agencies and solo founders who track clients, projects or content',
+      'Anyone who wants a polished dashboard without designing or coding it',
+    ],
+    includes: [
+      'Everything in Pro',
+      '4 ready HTML boards: main dashboard with charts, Agency Client Board, Solo Founder Project Board, Content Pipeline Board',
+      'Weekly Report Generator prompt, and a Weekly report button in every template',
+      'KPI chart add-on prompt (sparklines and trend chart)',
+      '3 Board Preset prompts',
+      'Instant download of a ZIP file (HTML templates + Markdown prompts) after payment. English only.',
+    ],
+    steps: [
+      'Paste the Master Prompt into ChatGPT (Canvas), Claude (Artifacts) or Gemini (Canvas), or open the ready template.',
+      'Answer 5 short questions: your agents or projects, their statuses, your stages, your 4 headline numbers, your accent color.',
+      'Save the result as a .html file and open it in your browser. It works offline. Edit the DATA block any time to update it.',
+    ],
+    notes: [],
+    finePrint: [
+      'Digital product. You need your own AI account. No AI tool, credits or subscription are included.',
+      'The dashboard shows the data you enter. It does not connect to or monitor your AI tools by itself.',
+      'AI output varies. If the AI cuts off or makes a mistake, ask it to return the complete corrected file.',
+      'Not affiliated with OpenAI, Anthropic, Google or any other brand mentioned.',
+      'For your own business use. Please do not resell or redistribute the files.',
+    ],
+  },
 };
 
 export function getPackCopy(slug: string): PackCopy {

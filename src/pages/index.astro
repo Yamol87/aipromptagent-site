@@ -170,7 +170,7 @@ const faqLd = faqJsonLd(faqs);
     <div class="wrap">
       <div class="section-head">
         <h2>Compare the packs.</h2>
-        <p>Same rule for every row: one-time payment, PDF and plain text, English only. Trio is $49 versus $72. All-Access is $99 versus $228.</p>
+        <p>Same rule for every row: one-time payment, English only. Prompt packs are PDF and plain text; AI Command Center is a ZIP with HTML templates and Markdown prompts. Trio is $49 versus $72. All-Access is $99 versus $228.</p>
       </div>
       <div class="table-scroll">
         <table class="pack-table">
@@ -189,7 +189,7 @@ const faqLd = faqJsonLd(faqs);
               <tr>
                 <th scope="row"><a href={`/packs/${product.slug}/`}>{product.name}</a></th>
                 <td>{bestFor[product.slug]}</td>
-                <td>{product.promptCount != null ? product.promptCount : 'All current packs'}</td>
+                <td>{product.promptCount != null ? `${product.promptCount}${product.slug.startsWith('ai-command-center-') ? ' + templates' : ''}` : 'All current packs'}</td>
                 <td>{product.freeUpdates ? '12 months' : 'This file'}</td>
                 <td>
                   {formatUsd(product.checkoutPrice)}

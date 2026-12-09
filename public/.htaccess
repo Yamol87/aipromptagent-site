@@ -9,3 +9,6 @@ RedirectMatch 301 ^/real-estate-agent-ai-prompt-pack-50-chatgpt-prompts-for-list
 RedirectMatch 301 ^/photo-to-video-ai-prompts/?$ /packs/photo-to-video-prompt-pack/
 RedirectMatch 301 ^/niche-trio-real-estate-seller-ugc-packs/?$ /packs/niche-trio-bundle/
 RedirectMatch 301 ^/all-access-every-pack/?$ /packs/all-access-bundle/
+RedirectMatch 301 ^/ai-command-center-starter/?$ /packs/ai-command-center-starter/
+RedirectMatch 301 ^/ai-command-center-pro/?$ /packs/ai-command-center-pro/
+RedirectMatch 301 ^/ai-command-center-ultimate/?$ /packs/ai-command-center-ultimate/

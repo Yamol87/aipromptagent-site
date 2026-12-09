@@ -3,7 +3,7 @@ import examples from './examples.json';
 import { siteConfig, isPlaceholderUrl } from '../config/site';
 import { stripePaymentLinks } from '../config/payments';
 
-export type CategoryId = 'core' | 'niche' | 'video' | 'bundle';
+export type CategoryId = 'core' | 'niche' | 'video' | 'bundle' | 'tools';
 
 export type ExamplePrompt = {
   id: string;
@@ -61,6 +61,11 @@ export const categories: { id: CategoryId; label: string; blurb: string }[] = [
     blurb: 'Turn one still photo into a short clip with an image-to-video tool.',
   },
   {
+    id: 'tools',
+    label: 'Dashboard kits',
+    blurb: 'AI Command Center: one prompt that builds a command-center dashboard for your AI agents and projects.',
+  },
+  {
     id: 'bundle',
     label: 'Bundles',
     blurb: 'The three niche packs together, or every pack with All-Access.',
@@ -71,6 +76,7 @@ const exampleList = examples as ExamplePrompt[];
 
 function categoryFor(slug: string, type: string): CategoryId {
   if (type === 'bundle') return 'bundle';
+  if (slug.startsWith('ai-command-center-')) return 'tools';
   if (slug === 'photo-to-video-prompt-pack') return 'video';
   if (
     slug === 'etsy-shopify-seller-prompt-pack' ||
@@ -132,6 +138,7 @@ function buildProduct(product: (typeof raw.products)[number]): CatalogProduct {
 
   const link = stripePaymentLinks[product.slug] ?? '';
   const noun = product.type === 'bundle' ? 'bundle' : 'pack';
+  const isTool = product.slug.startsWith('ai-command-center-');
 
   return {
     order: product.order,
@@ -151,7 +158,7 @@ function buildProduct(product: (typeof raw.products)[number]): CatalogProduct {
     shortDescription: product.short_description,
     seoTitle: product.seo_title,
     metaDescription: product.meta_description,
-    cta: `Get the ${noun}: ${money(checkoutPrice)}`,
+    cta: isTool ? product.cta : `Get the ${noun}: ${money(checkoutPrice)}`,
     includes,
     coverPng: `/images/covers/${product.slug}-1200x1200.png`,
     coverWebp: `/images/covers/${product.slug}-1200x1200.webp`,

@@ -10,7 +10,7 @@ const payments = readFileSync(path.join(root, 'src/config/payments.ts'), 'utf8')
 const errors = [];
 const fail = (message) => errors.push(message);
 
-if (catalog.products.length !== 9) fail(`expected 9 products, found ${catalog.products.length}`);
+if (catalog.products.length !== 12) fail(`expected 12 products, found ${catalog.products.length}`);
 if (!site.includes("launchPriceEndsOn: '2026-12-31'")) fail('launch end date missing from site config');
 
 const banned = [/133\+/, /42 Opinions/, /\bGTA\b/i, /Rockstar/i, /Mateusz/i, /\[CONFIRM\]/];

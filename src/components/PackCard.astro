@@ -8,7 +8,10 @@ interface Props {
 }
 
 const { product, eager = false } = Astro.props;
-const count = product.promptCount != null ? `${product.promptCount} prompts` : 'Every current pack';
+const isCommandCenter = product.slug.startsWith('ai-command-center-');
+const count = isCommandCenter
+  ? `${product.promptCount} ${product.promptCount === 1 ? 'prompt' : 'prompts'} + templates`
+  : product.promptCount != null ? `${product.promptCount} prompts` : 'Every current pack';
 ---
 
 <article class="pack-card" data-category={product.category}>
@@ -17,7 +20,7 @@ const count = product.promptCount != null ? `${product.promptCount} prompts` : '
       <source srcset={product.coverWebp} type="image/webp" />
       <img
         src={product.coverPng}
-        alt={`${product.name} AI prompt pack cover`}
+        alt={isCommandCenter ? `${product.name}: preview of the dark AI ops dashboard` : `${product.name} AI prompt pack cover`}
         width="1200"
         height="1200"
         loading={eager ? 'eager' : 'lazy'}
@@ -31,7 +34,7 @@ const count = product.promptCount != null ? `${product.promptCount} prompts` : '
     <p class="meta">{count}{product.freeUpdates ? ' · Free updates for 12 months' : ''}</p>
     <Price product={product} />
     <a class="btn btn-primary block" href={`/packs/${product.slug}/`}>
-      {product.type === 'bundle' ? 'See the bundle' : 'See the prompts'}
+      {product.type === 'bundle' ? 'See the bundle' : isCommandCenter ? 'See the kit' : 'See the prompts'}
     </a>
   </div>
 </article>

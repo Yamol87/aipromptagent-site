@@ -30,6 +30,12 @@ function describe(slug: string): string {
 /** Next honest offer after a purchase or as the “buy this instead” line on a pack page. */
 export function upsellFor(slug: string): Upsell | null {
   if (slug === 'all-access-bundle') return null;
+  // AI Command Center tiers: suggest the next tier up, never All-Access.
+  if (slug === 'ai-command-center-starter' || slug === 'ai-command-center-pro') {
+    const nextSlug = slug === 'ai-command-center-starter' ? 'ai-command-center-pro' : 'ai-command-center-ultimate';
+    return { primarySlug: nextSlug, primaryText: describe(nextSlug) };
+  }
+  if (slug === 'ai-command-center-ultimate') return null;
   const primarySlug = nicheSlugs.has(slug)
     ? 'niche-trio-bundle'
     : slug === 'basic-prompt-pack'

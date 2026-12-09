@@ -77,6 +77,18 @@ Page: https://aipromptagent.ai/packs/niche-trio-bundle/
 Every pack in the store, in one download, plus every future pack. Free updates for 12 months. $99 versus $228 for the current packs bought separately at regular prices (save $129).
 Page: https://aipromptagent.ai/packs/all-access-bundle/
 
+### AI Command Center — Starter ($20)
+One master prompt that builds a black, minimalist command-center dashboard (header, KPI tiles, network map, agent cards with status, stage pipeline, activity feed) as one offline HTML file. Includes the ready template and a README.
+Page: https://aipromptagent.ai/packs/ai-command-center-starter/
+
+### AI Command Center — Pro ($25)
+Everything in Starter, plus 8 follow-up prompts, 3 color themes, a mobile layout with bottom tabs, and live data from a JSON file or Google Sheet published as CSV.
+Page: https://aipromptagent.ai/packs/ai-command-center-pro/
+
+### AI Command Center — Ultimate ($30)
+Everything in Pro, plus 4 ready boards (main dashboard with charts, agency client board, solo founder project board, content pipeline board), a Weekly Report Generator prompt and a KPI chart add-on.
+Page: https://aipromptagent.ai/packs/ai-command-center-ultimate/
+
 ## Which pack to choose
 
 - Everyday small-business emails, offers and posts: Basic ($19).
@@ -88,6 +100,7 @@ Page: https://aipromptagent.ai/packs/all-access-bundle/
 - Turning one photo into a short AI video clip: Photo to Video pack.
 - All three niche packs: Niche Trio ($49).
 - Everything now and later: All-Access ($99).
+- A command-center dashboard for your AI agents, projects or clients: AI Command Center, Starter $20, Pro $25, Ultimate $30.
 
 ## Free prompts
 
