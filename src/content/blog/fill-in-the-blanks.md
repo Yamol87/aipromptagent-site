@@ -10,6 +10,8 @@ A prompt pack is a set of instructions you can paste into ChatGPT, Claude or Gem
 
 Do not read the whole file first. Name the thing you need today: a listing title, a follow-up email, a 30-second script. Open that category and take one prompt.
 
+A listing title lives in the [Etsy & Shopify Seller pack](/packs/etsy-shopify-seller-prompt-pack/). A follow-up email is in the [Basic pack](/packs/basic-prompt-pack/). Outreach and ads are in the [Pro pack](/packs/pro-prompt-pack/). Real-estate follow-ups are in the [Real Estate Agent pack](/packs/real-estate-agent-prompt-pack/). Short clips from a photo are in the [Photo to Video pack](/packs/photo-to-video-prompt-pack/).
+
 ## Replace every bracket
 
 Brackets like `[AUDIENCE]` or `[PRICE]` are blanks. If you leave them in, the model will guess, and the guess will sound generic. Write the real detail, even if it is short. If you do not have a number or a proof point, keep the bracket and add it yourself later. Do not ask the model to invent one.

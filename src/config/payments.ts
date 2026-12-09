@@ -1,7 +1,7 @@
 /**
  * Stripe Payment Links only. No secret keys.
  * Replace each placeholder with the live Payment Link for that pack.
- * Set the link's success URL to https://aipromptagent.ai/thank-you
+ * Set the link's success URL to https://aipromptagent.ai/thank-you/?pack=<slug>
  * and the price to that pack's checkout price (see catalog).
  * Buttons stay disabled while the value still contains REPLACE_ME.
  */

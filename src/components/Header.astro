@@ -1,6 +1,7 @@
 ---
 const path = Astro.url.pathname;
 const shopCurrent = path.startsWith('/shop') || path.startsWith('/packs');
+const blogCurrent = path.startsWith('/blog');
 ---
 
 <header class="header">
@@ -24,6 +25,7 @@ const shopCurrent = path.startsWith('/shop') || path.startsWith('/packs');
     <nav id="site-nav" class="nav" aria-label="Primary">
       <a href="/shop/" aria-current={shopCurrent ? 'page' : undefined}>Shop</a>
       <a href="/free-prompts/" aria-current={path.startsWith('/free-prompts') ? 'page' : undefined}>Free prompts</a>
+      <a href="/blog/" aria-current={blogCurrent ? 'page' : undefined}>Blog</a>
       <a href="/#how-it-works">How it works</a>
       <a href="/#faq">FAQ</a>
       <a class="nav-cta" href="/shop/">Shop packs</a>

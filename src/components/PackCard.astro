@@ -1,6 +1,5 @@
 ---
 import type { CatalogProduct } from '../data/catalog';
-import BuyButton from './BuyButton.astro';
 import Price from './Price.astro';
 
 interface Props {
@@ -31,6 +30,8 @@ const count = product.promptCount != null ? `${product.promptCount} prompts` : '
     <p class="tagline">{product.tagline}</p>
     <p class="meta">{count}{product.freeUpdates ? ' · Free updates for 12 months' : ''}</p>
     <Price product={product} />
-    <BuyButton product={product} block quiet />
+    <a class="btn btn-primary block" href={`/packs/${product.slug}/`}>
+      {product.type === 'bundle' ? 'See the bundle' : 'See the prompts'}
+    </a>
   </div>
 </article>

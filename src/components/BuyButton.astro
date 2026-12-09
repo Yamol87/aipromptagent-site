@@ -12,7 +12,13 @@ const className = `btn btn-primary${block ? ' block' : ''}`;
 ---
 
 {product.checkoutReady ? (
-  <a class={className} href={product.stripePaymentLink}>
+  <a
+    class={className}
+    href={product.stripePaymentLink}
+    data-checkout={product.slug}
+    data-item-name={product.name}
+    data-price={String(product.checkoutPrice)}
+  >
     {product.cta}
   </a>
 ) : (

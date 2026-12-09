@@ -2,13 +2,14 @@
 import Base from '../layouts/Base.astro';
 import PackCard from '../components/PackCard.astro';
 import { categories, products } from '../data/catalog';
+import { itemListJsonLd } from '../lib/seo';
 
 const title = 'Shop prompt packs | AI Prompt Agent';
 const description =
   'Basic, Pro, MEGA, niche packs, Photo to Video, the Niche Trio and All-Access. One-time payment, instant PDF and text download. Prices in USD.';
 ---
 
-<Base title={title} description={description}>
+<Base title={title} description={description} jsonLd={itemListJsonLd(products)}>
   <section class="page-intro">
     <div class="wrap">
       <p class="eyebrow">Shop</p>

@@ -57,6 +57,7 @@ document.addEventListener('submit', async (event) => {
   }
   try {
     await fetch(endpoint, { method: 'POST', body: new FormData(form) });
+    track('generate_lead', { method: form.dataset.lead || 'signup' });
     if (status) status.textContent = 'Thanks. The extra prompts are below.';
     if (form.dataset.unlock === 'true') revealLockedPrompts();
     form.reset();
@@ -77,21 +78,35 @@ function revealLockedPrompts() {
     title: string;
     result: string;
     body: string;
+    packSlug?: string;
+    packName?: string;
+    promptCount?: number | null;
   }[];
   for (const prompt of prompts) {
     const article = document.createElement('article');
     article.className = 'prompt-card';
     const top = document.createElement('div');
     top.className = 'prompt-top';
+    const heading = document.createElement('div');
+    if (prompt.packSlug && prompt.packName) {
+      const kicker = document.createElement('p');
+      kicker.className = 'prompt-kicker';
+      const link = document.createElement('a');
+      link.href = `/packs/${prompt.packSlug}/`;
+      link.textContent = prompt.packName;
+      kicker.append(link);
+      heading.append(kicker);
+    }
     const title = document.createElement('p');
     title.className = 'prompt-title';
     title.textContent = prompt.title;
+    heading.append(title);
     const button = document.createElement('button');
     button.className = 'copy-btn';
     button.type = 'button';
     button.dataset.copy = encodeURIComponent(prompt.body);
     button.textContent = 'Copy';
-    top.append(title, button);
+    top.append(heading, button);
     const result = document.createElement('p');
     result.className = 'prompt-result';
     result.textContent = prompt.result;
@@ -99,6 +114,16 @@ function revealLockedPrompts() {
     pre.className = 'prompt-body';
     pre.textContent = prompt.body;
     article.append(top, result, pre);
+    if (prompt.packSlug) {
+      const more = document.createElement('p');
+      more.className = 'prompt-more';
+      const moreLink = document.createElement('a');
+      moreLink.href = `/packs/${prompt.packSlug}/`;
+      moreLink.textContent =
+        prompt.promptCount != null ? `${prompt.promptCount} prompts in this pack` : 'See this pack';
+      more.append(moreLink);
+      article.append(more);
+    }
     panel.append(article);
   }
   panel.removeAttribute('hidden');
@@ -131,4 +156,63 @@ if (filterRoot) {
       history.replaceState(null, '', next);
     });
   });
+}
+
+type Track = (name: string, params?: Record<string, unknown>) => void;
+
+function track(name: string, params?: Record<string, unknown>) {
+  const win = window as Window & { aipTrack?: Track };
+  win.aipTrack?.(name, params);
+}
+
+function itemPayload(id: string, name: string, price: number) {
+  return {
+    currency: 'USD',
+    value: price,
+    items: [{ item_id: id, item_name: name, price, quantity: 1 }],
+  };
+}
+
+const viewed = document.querySelector<HTMLElement>('[data-view-item]');
+if (viewed?.dataset.itemId && viewed.dataset.itemName) {
+  track(
+    'view_item',
+    itemPayload(viewed.dataset.itemId, viewed.dataset.itemName, Number(viewed.dataset.price || 0)),
+  );
+}
+
+document.addEventListener('click', (event) => {
+  const target = event.target;
+  if (!(target instanceof HTMLElement)) return;
+  const link = target.closest<HTMLAnchorElement>('[data-checkout]');
+  if (!link?.dataset.checkout || !link.dataset.itemName) return;
+  track(
+    'begin_checkout',
+    itemPayload(link.dataset.checkout, link.dataset.itemName, Number(link.dataset.price || 0)),
+  );
+});
+
+const bought = new URLSearchParams(location.search).get('pack');
+if (bought && document.querySelector('[data-bought-for]')) {
+  const match = document.querySelector<HTMLElement>(`[data-bought-for="${CSS.escape(bought)}"]`);
+  if (match) {
+    match.hidden = false;
+    const fallback = document.querySelector<HTMLElement>('[data-bought-fallback]');
+    if (fallback) fallback.hidden = true;
+  }
+  document.querySelectorAll<HTMLElement>('[data-upsell-for], [data-download-for]').forEach((el) => {
+    const key = el.dataset.upsellFor || el.dataset.downloadFor;
+    if (key === bought) el.hidden = false;
+  });
+}
+
+const buySentinel = document.querySelector('[data-buy-sentinel]');
+const buyDock = document.querySelector('[data-buy-dock]');
+if (buySentinel && buyDock) {
+  const observer = new IntersectionObserver(([entry]) => {
+    const show = entry ? !entry.isIntersecting : false;
+    buyDock.classList.toggle('is-on', show);
+    document.body.classList.toggle('has-dock', show);
+  });
+  observer.observe(buySentinel);
 }

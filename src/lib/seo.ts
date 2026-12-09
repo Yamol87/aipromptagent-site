@@ -27,6 +27,32 @@ export function productJsonLd(product: CatalogProduct): Record<string, unknown> 
   };
 }
 
+export function itemListJsonLd(products: CatalogProduct[]): Record<string, unknown> {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'AI prompt packs',
+    itemListElement: products.map((product, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: product.name,
+      url: absoluteUrl(`/packs/${product.slug}/`),
+    })),
+  };
+}
+
+export function faqJsonLd(items: { question: string; answer: string }[]): Record<string, unknown> {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  };
+}
+
 export function organizationJsonLd(): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',

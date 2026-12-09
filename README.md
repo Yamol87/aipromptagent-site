@@ -29,6 +29,7 @@ npm run preview
 | Catalog (names, prices, SEO, image filenames, old Hostinger slugs) | `src/data/products.json` |
 | Launch-price end date, site URL, GA4, email signup, featured pack | `src/config/site.ts` |
 | Stripe Payment Links | `src/config/payments.ts` |
+| Per-pack download links on the thank-you page | `src/config/delivery.ts` (empty until you add URLs) |
 | Long pack copy (who it's for, what's inside, fine print) | `src/data/pack-copy.ts` |
 | The 21 sample prompts | `src/data/examples.json` |
 | Homepage section copy | `src/data/home.ts` |
@@ -51,11 +52,11 @@ Delivery copy is English only: a PDF and a plain-text file by email after paymen
 
 Each pack has a `stripePaymentLink` in `src/config/payments.ts`. Placeholders look like `https://buy.stripe.com/REPLACE_ME_<slug>`. While a link still contains `REPLACE_ME`, the button stays disabled and reads “Coming soon”. It does not open a broken checkout.
 
-When you replace a link, set that Payment Link’s price to the pack’s current checkout price and set the success URL to `https://aipromptagent.ai/thank-you`. The thank-you page tells the buyer to check email for the download link.
+When you replace a link, set that Payment Link’s price to the pack’s current checkout price and set the success URL to `https://aipromptagent.ai/thank-you/?pack=<slug>` (for example `https://aipromptagent.ai/thank-you/?pack=pro-prompt-pack`). The thank-you page names that pack, offers the next pack, and shows a download button only if that slug has a `downloadUrl` in `src/config/delivery.ts`.
 
 ## Signup forms
 
-The newsletter (footer) and the free-prompt form (`/free-prompts`) POST to `emailSignupEndpoint` in `src/config/site.ts`. The default is a placeholder. Placeholder forms do not submit and show “Coming soon”. `/free-prompts` shows 10 of the 21 sample prompts. The other 11 are inserted only after a real endpoint accepts the form.
+The newsletter (footer) and the free-prompt form (`/free-prompts`) POST to `emailSignupEndpoint` in `src/config/site.ts`. The default is a placeholder. Placeholder forms do not submit and show “Coming soon”. `/free-prompts` shows 3 sample prompts. The other 18 appear only after a real endpoint accepts the form.
 
 ## Images
 

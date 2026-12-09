@@ -5,7 +5,7 @@ export const home = {
     'Copy-paste prompt packs for ChatGPT, Claude and Gemini. Fill in the blanks, paste, and get a usable first draft in minutes.',
   trust: 'Instant download · One-time payment · No subscription',
   shopCta: 'Shop prompt packs',
-  freeCta: 'Try 10 free prompts',
+  freeCta: 'Try 3 free prompts',
   what: {
     title: 'New to prompts? Start here.',
     paragraphs: [
@@ -70,4 +70,20 @@ export const home = {
     'Every pack page shows three real prompts from inside the pack. Copy them, use them, then decide.',
   closingTitle: 'Stop starting from a blank chat box.',
   closingBody: 'Pick a pack, paste a prompt, and get your first draft today.',
+  sample: {
+    kicker: 'Our sample',
+    disclaimer:
+      'Written by AI Prompt Agent to show the format. Not a customer result and not a review.',
+    tool: 'ChatGPT',
+    date: '9 December 2026',
+    title: 'Quote follow-up, with the blanks filled',
+    prompt: `Write a follow-up email to a potential customer who asked for a quote for a logo set 3 days ago and has not replied.
+
+Context: my business is Northline Studio, quote amount $480, what makes us different: two revision rounds are included.
+
+Rules: under 120 words, friendly and not pushy, no guilt-tripping, restate the main benefit in one sentence, make it easy to say yes or no, end with one question. Give 2 alternative subject lines.`,
+    draft: `Subject: Your logo quote from Northline Studio
+
+Hi, the $480 logo set includes two revision rounds, so you can react to a first direction without starting over. If you want to go ahead, reply to this email. If the timing is off, a no is fine too. Should I hold the quote as it is?`,
+  },
 };

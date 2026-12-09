@@ -1,6 +1,27 @@
 ---
 import Base from '../layouts/Base.astro';
+import BuyButton from '../components/BuyButton.astro';
+import Price from '../components/Price.astro';
 import { siteConfig } from '../config/site';
+import { deliveryBySlug } from '../config/delivery';
+import { getProduct, products } from '../data/catalog';
+import { upsellFor } from '../data/offers';
+
+const offers = products
+  .map((product) => {
+    const upsell = upsellFor(product.slug);
+    if (!upsell) return null;
+    return {
+      bought: product,
+      primary: getProduct(upsell.primarySlug),
+      primaryText: upsell.primaryText,
+      also: upsell.alsoSlug ? getProduct(upsell.alsoSlug) : null,
+      alsoText: upsell.alsoText ?? null,
+    };
+  })
+  .filter((offer) => offer != null);
+
+const downloads = Object.entries(deliveryBySlug);
 ---
 
 <Base
@@ -12,14 +33,44 @@ import { siteConfig } from '../config/site';
     <div class="wrap">
       <p class="eyebrow">Order</p>
       <h1>Thanks. Check your email for the download link.</h1>
-      <p class="lead">
+      {products.map((product) => (
+        <p class="lead" data-bought-for={product.slug} hidden>You bought {product.name}.</p>
+      ))}
+      <p class="lead" data-bought-fallback>
         The pack is on its way to the inbox you used at checkout. It is a PDF and a plain-text file. A Notion version is coming soon.
       </p>
+      {downloads.map(([slug, info]) => (
+        <div class="surface download-box" data-download-for={slug} hidden>
+          <a class="btn btn-primary" href={info.downloadUrl}>{info.label ?? 'Download your files'}</a>
+          {info.note && <p>{info.note}</p>}
+        </div>
+      ))}
       <p>
         Didn’t get it after a few minutes? Check spam, then email
         <a href={`mailto:${siteConfig.supportEmail}`}>{siteConfig.supportEmail}</a>.
       </p>
-      <p><a class="btn btn-secondary" href="/shop/">Back to the packs</a></p>
     </div>
   </section>
+
+  {offers.map((offer) => (
+    <section class="section" data-upsell-for={offer.bought.slug} hidden>
+      <div class="wrap">
+        <h2>A next pack, if you want it</h2>
+        <article class="surface upsell-card">
+          <h3><a href={`/packs/${offer.primary.slug}/`}>{offer.primary.name}</a></h3>
+          <p>{offer.primaryText}</p>
+          <Price product={offer.primary} />
+          <BuyButton product={offer.primary} quiet />
+        </article>
+        {offer.also && offer.alsoText && (
+          <article class="surface upsell-card">
+            <h3><a href={`/packs/${offer.also.slug}/`}>{offer.also.name}</a></h3>
+            <p>{offer.alsoText}</p>
+            <Price product={offer.also} />
+            <BuyButton product={offer.also} quiet />
+          </article>
+        )}
+      </div>
+    </section>
+  ))}
 </Base>

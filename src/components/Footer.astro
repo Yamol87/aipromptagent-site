@@ -46,6 +46,7 @@ const placeholder = isPlaceholderUrl(siteConfig.emailSignupEndpoint);
         method="post"
         action={siteConfig.emailSignupEndpoint}
         data-signup
+        data-lead="newsletter"
         data-placeholder={placeholder ? 'true' : 'false'}
       >
         <label class="sr-only" for="footer-email">Email</label>

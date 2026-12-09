@@ -60,6 +60,13 @@ const jsonLdBlocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     {jsonLdBlocks.map((block) => (
       <script type="application/ld+json" set:html={JSON.stringify(block)} />
     ))}
+    <script is:inline>
+      window.aipQueue = window.aipQueue || [];
+      window.aipTrack = function (name, params) {
+        if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+        else window.aipQueue.push([name, params || {}]);
+      };
+    </script>
     {siteConfig.ga4.enabled && siteConfig.ga4.measurementId && (
       <script is:inline define:vars={{ measurementId: siteConfig.ga4.measurementId }}>
         window.addEventListener('load', function () {
@@ -72,6 +79,9 @@ const jsonLdBlocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
             window.gtag = gtag;
             gtag('js', new Date());
             gtag('config', measurementId);
+            var queued = window.aipQueue || [];
+            window.aipQueue = [];
+            queued.forEach(function (item) { gtag('event', item[0], item[1]); });
           };
           document.head.appendChild(script);
         });
