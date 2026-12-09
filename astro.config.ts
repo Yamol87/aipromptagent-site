@@ -9,6 +9,9 @@ for (const product of catalog.products) {
   redirects[`/${product.legacy_hostinger_slug}`] = `/packs/${product.slug}/`;
 }
 
+// /cookies/ has no page of its own: the cookie notice lives in the Privacy Policy.
+redirects['/cookies'] = '/privacy/#cookies';
+
 // lastmod for blog posts only (their pubDate / updatedDate). Other pages get none rather than a fake date.
 const postDates = new Map<string, string>();
 for (const file of readdirSync('./src/content/blog').filter((name) => name.endsWith('.md'))) {

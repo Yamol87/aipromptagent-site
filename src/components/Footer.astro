@@ -1,8 +1,11 @@
 ---
 import { products } from '../data/catalog';
-import { siteConfig } from '../config/site';
+import { gaMeasurementId, siteConfig } from '../config/site';
 import SignupForm from './SignupForm.astro';
 import { refundShort } from '../data/policies';
+import { publishedSocialProfiles } from '../config/social';
+
+const gaOn = gaMeasurementId() !== null;
 
 const year = 2026;
 ---
@@ -38,6 +41,7 @@ const year = 2026;
         <li><a href="/terms/">Terms of Service</a></li>
         <li><a href="/privacy/">Privacy Policy</a></li>
         <li><a href="/refund/">Refund Policy</a></li>
+        {gaOn && <li><button type="button" class="linklike" data-cookie-settings>Cookie settings</button></li>}
         <li><a href={`mailto:${siteConfig.supportEmail}`}>Contact ({siteConfig.supportEmail})</a></li>
       </ul>
       <h2 class="spaced">Newsletter</h2>
@@ -46,6 +50,15 @@ const year = 2026;
     </div>
   </div>
   <div class="wrap">
+    {publishedSocialProfiles.length > 0 && (
+      <nav class="social-row" aria-label="AI Prompt Agent on social media">
+        <ul>
+          {publishedSocialProfiles.map((profile) => (
+            <li><a href={profile.url} rel="me noopener" target="_blank">{profile.name}<span class="sr-only"> (opens in a new tab)</span></a></li>
+          ))}
+        </ul>
+      </nav>
+    )}
     <p class="legal-note">
       © {year} AI Prompt Agent · aipromptagent.ai<br />
       ChatGPT, Claude and Gemini are trademarks of their respective owners. AI Prompt Agent is not affiliated with OpenAI, Anthropic or Google.

@@ -1,0 +1,22 @@
+---
+/**
+ * Self-built cookie consent (no third-party CMP). Rendered only when GA4 is configured.
+ * Logic lives in src/scripts/consent.ts. Accept and Reject are visually identical.
+ */
+interface Props {
+  gaId: string;
+}
+const { gaId } = Astro.props;
+---
+
+<div class="consent" data-consent data-ga-id={gaId} role="region" aria-labelledby="consent-title" hidden>
+  <p class="consent-text">
+    <strong id="consent-title">Cookies.</strong>
+    We'd like to use Google Analytics cookies to count visits. Nothing loads unless you accept.
+    <a href="/privacy/#cookies">Details</a>
+  </p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent-choice="denied">Reject</button>
+    <button type="button" class="consent-btn" data-consent-choice="granted">Accept</button>
+  </div>
+</div>
