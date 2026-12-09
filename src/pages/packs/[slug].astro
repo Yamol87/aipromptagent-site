@@ -14,8 +14,13 @@ import {
 } from '../../data/catalog';
 import { faqJsonLd, productJsonLd } from '../../lib/seo';
 import { deliveryLine, languageLine, refundShort } from '../../data/policies';
+
 import { packFaqs } from '../../data/pack-faq';
 import { guideForPack } from '../../data/guides';
+
+const commandCenterDeliveryLine =
+  'Instant download of a ZIP file (HTML template + Markdown prompts) after payment.';
+
 
 export function getStaticPaths() {
   return products.map((product) => ({
@@ -25,6 +30,10 @@ export function getStaticPaths() {
 }
 
 const { product } = Astro.props;
+const isCommandCenter = product.slug.startsWith('ai-command-center-');
+const coverAlt = isCommandCenter
+  ? `${product.name}: preview of the dark AI ops dashboard`
+  : `${product.name} AI prompt pack cover`;
 const copy = getPackCopy(product.slug);
 const examples = bundlePreviewExamples(product);
 const included = product.includes.map((slug) => getProduct(slug));
@@ -57,7 +66,7 @@ const guide = guideForPack[product.slug];
         <source srcset={product.coverWebp} type="image/webp" />
         <img
           src={product.coverPng}
-          alt={`${product.name} AI prompt pack cover`}
+          alt={coverAlt}
           width="1200"
           height="1200"
           fetchpriority="high"
@@ -72,8 +81,8 @@ const guide = guideForPack[product.slug];
       <p class="lead">{product.tagline}</p>
       <Price product={product} />
       <p class="meta">
-        {product.promptCount != null ? `${product.promptCount} prompts. ` : 'Every current pack. '}
-        {deliveryLine} {languageLine}
+        {isCommandCenter ? `${product.promptCount} ${product.promptCount === 1 ? 'prompt' : 'prompts'} and templates. ` : product.promptCount != null ? `${product.promptCount} prompts. ` : 'Every current pack. '}
+        {isCommandCenter ? commandCenterDeliveryLine : deliveryLine} {languageLine}
         {product.freeUpdates ? ' Free updates for 12 months.' : ''}
       </p>
       <div style="margin-top: 20px;" data-buy-sentinel>
@@ -140,6 +149,7 @@ const guide = guideForPack[product.slug];
     </div>
   </section>
 
+  {examples.length > 0 && (
   <section class="section" style="padding-top: 0;">
     <div class="wrap">
       <div class="section-head">
@@ -151,6 +161,7 @@ const guide = guideForPack[product.slug];
       </div>
     </div>
   </section>
+  )}
 
   <section class="section" style="padding-top: 0;">
     <div class="wrap narrow">

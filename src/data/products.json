@@ -248,6 +248,72 @@
         "Price: $99 vs. $228 if bought separately at regular prices (19 + 39 + 79 + 3 x 24 + 19) [CONFIRM savings wording]",
         "No promise of future packs unless the owner decides to add one [CONFIRM]"
       ]
+    },
+    {
+      "order": 10,
+      "slug": "ai-command-center-starter",
+      "legacy_hostinger_slug": "ai-command-center-starter",
+      "name": "AI Command Center — Starter",
+      "type": "pack",
+      "price_usd": 20,
+      "launch_price_usd": null,
+      "checkout_price_usd": 20,
+      "prompt_count": 1,
+      "tagline": "One prompt builds your AI ops dashboard, plus a ready template.",
+      "short_description": "The master prompt that makes ChatGPT, Claude or Gemini build a black, minimalist command-center dashboard, plus a ready HTML template to edit.",
+      "seo_title": "AI Command Center Starter: Dashboard Prompt | AI Prompt Agent",
+      "meta_description": "One master prompt for ChatGPT, Claude and Gemini builds your AI agent dashboard as a single offline HTML file. Ready template included. $20.",
+      "cta": "Get Starter: $20",
+      "includes": null,
+      "images": {
+        "cover_1200": "grafiki/ai-command-center-starter-preview-1080x1080.png",
+        "og_1200x630": "grafiki/ai-command-center-starter-preview-1200x630.png"
+      },
+      "page": "/packs/ai-command-center-starter/"
+    },
+    {
+      "order": 11,
+      "slug": "ai-command-center-pro",
+      "legacy_hostinger_slug": "ai-command-center-pro",
+      "name": "AI Command Center — Pro",
+      "type": "pack",
+      "price_usd": 25,
+      "launch_price_usd": null,
+      "checkout_price_usd": 25,
+      "prompt_count": 9,
+      "tagline": "Starter plus 8 follow-up prompts, 3 themes, mobile layout and live data.",
+      "short_description": "Everything in Starter, plus 8 follow-up prompts, a template with 3 color themes and a phone layout, and live data from a JSON file or Google Sheet.",
+      "seo_title": "AI Command Center Pro: AI Dashboard Kit | AI Prompt Agent",
+      "meta_description": "AI agent dashboard prompt and template with 3 color themes, mobile layout, live JSON or Google Sheet data and 8 follow-up prompts. Works offline. $25.",
+      "cta": "Get Pro: $25",
+      "includes": null,
+      "images": {
+        "cover_1200": "grafiki/ai-command-center-pro-preview-1080x1080.png",
+        "og_1200x630": "grafiki/ai-command-center-pro-preview-1200x630.png"
+      },
+      "page": "/packs/ai-command-center-pro/"
+    },
+    {
+      "order": 12,
+      "slug": "ai-command-center-ultimate",
+      "legacy_hostinger_slug": "ai-command-center-ultimate",
+      "name": "AI Command Center — Ultimate",
+      "type": "pack",
+      "price_usd": 30,
+      "launch_price_usd": null,
+      "checkout_price_usd": 30,
+      "prompt_count": 14,
+      "tagline": "Pro plus 4 ready dashboards, weekly report prompt and KPI charts.",
+      "short_description": "Everything in Pro, plus four ready-made boards (main, agency client, solo founder, content pipeline), a Weekly Report Generator prompt and KPI charts.",
+      "seo_title": "AI Command Center Ultimate: 4 Dashboards | AI Prompt Agent",
+      "meta_description": "4 ready dashboard templates, Weekly Report Generator, KPI chart add-on, 3 themes, mobile layout and live data for ChatGPT, Claude and Gemini. $30.",
+      "cta": "Get Ultimate: $30",
+      "includes": null,
+      "images": {
+        "cover_1200": "grafiki/ai-command-center-ultimate-preview-1080x1080.png",
+        "og_1200x630": "grafiki/ai-command-center-ultimate-preview-1200x630.png"
+      },
+      "page": "/packs/ai-command-center-ultimate/"
     }
   ]
 }
