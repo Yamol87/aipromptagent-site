@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # Rebuild every Jan 1 at 05:10 UTC (00:10 New York) so the niche packs flip from $19 to $24 on time.
+    - cron: '10 5 1 1 *'
 
 permissions:
   contents: read
