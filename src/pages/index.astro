@@ -14,7 +14,7 @@ import {
   products,
 } from '../data/catalog';
 import BuyButton from '../components/BuyButton.astro';
-import { faqJsonLd, organizationJsonLd } from '../lib/seo';
+import { faqJsonLd, organizationJsonLd, websiteJsonLd } from '../lib/seo';
 import { refundShort } from '../data/policies';
 import { bestFor, jobs } from '../data/compare';
 import { highlightPrompt } from '../lib/text';
@@ -25,7 +25,7 @@ const faqLd = faqJsonLd(faqs);
 <Base
   title={siteConfig.title}
   description={siteConfig.description}
-  jsonLd={[organizationJsonLd(), faqLd]}
+  jsonLd={[organizationJsonLd(), websiteJsonLd(), faqLd]}
 >
   <section class="hero">
     <div class="hero-grid">

@@ -20,7 +20,16 @@ const date = post.data.pubDate.toLocaleDateString('en-US', {
 });
 ---
 
-<Base title={`${post.data.title} | AI Prompt Agent`} description={post.data.description} ogType="article">
+<Base
+  title={`${post.data.title} | AI Prompt Agent`}
+  description={post.data.description}
+  ogType="article"
+  crumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Blog', path: '/blog/' },
+    { name: post.data.title, path: `/blog/${post.id}/` },
+  ]}
+>
   <article class="page-intro">
     <div class="wrap prose">
       <p class="eyebrow">Blog</p>

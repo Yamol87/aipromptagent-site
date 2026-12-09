@@ -17,12 +17,16 @@ const locked = ordered.slice(3).map((example) => {
 });
 const fromPacks = [...new Set(visible.map((example) => getProduct(example.packSlug).name))];
 const placeholder = isPlaceholderUrl(siteConfig.emailSignupEndpoint);
-const title = 'Free AI prompts to try | AI Prompt Agent';
+const title = 'Free ChatGPT Prompts to Try | AI Prompt Agent';
 const description =
-  'Copy 3 real prompts, then leave your email for the other 18. Works with ChatGPT, Claude and Gemini.';
+  'Free AI prompts from the packs. Copy 3 ChatGPT prompts, then leave your email for the other 18.';
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Free prompts', path: '/free-prompts/' },
+];
 ---
 
-<Base title={title} description={description}>
+<Base title={title} description={description} crumbs={crumbs}>
   <section class="page-intro">
     <div class="wrap">
       <p class="eyebrow">Free prompts</p>
@@ -30,6 +34,7 @@ const description =
       <p class="lead">
         These three are from {fromPacks.join(', ')}. Replace the [BRACKETS], paste into ChatGPT, Claude or Gemini, and edit the draft.
       </p>
+      <p><a href="/#compare">Compare the AI prompt packs</a> or <a href="/shop/">see every pack</a>.</p>
     </div>
   </section>
   <section class="section" style="padding-top: 24px;">

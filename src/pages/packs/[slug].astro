@@ -37,6 +37,11 @@ const faqs = packFaqs(product.slug);
   image={product.ogPng}
   ogType="product"
   jsonLd={[productJsonLd(product), faqJsonLd(faqs)]}
+  crumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Shop', path: '/shop/' },
+    { name: product.name, path: `/packs/${product.slug}/` },
+  ]}
 >
   <article
     class="wrap pack-layout"
@@ -50,7 +55,7 @@ const faqs = packFaqs(product.slug);
         <source srcset={product.coverWebp} type="image/webp" />
         <img
           src={product.coverPng}
-          alt={`${product.name} cover`}
+          alt={`${product.name} AI prompt pack cover`}
           width="1200"
           height="1200"
           fetchpriority="high"
@@ -59,7 +64,7 @@ const faqs = packFaqs(product.slug);
     </div>
     <div>
       <p class="crumbs">
-        <a href="/shop/">Shop</a> / {categoryLabel(product.category)}
+        <a href="/">Home</a> / <a href="/shop/">Shop</a> / {categoryLabel(product.category)}
       </p>
       <h1>{product.name}</h1>
       <p class="lead">{product.tagline}</p>
@@ -164,6 +169,13 @@ const faqs = packFaqs(product.slug);
           </a>
         ))}
       </div>
+      <p>
+        <a href="/#compare">Compare AI prompt packs</a>
+        {' · '}
+        <a href="/free-prompts/">Free ChatGPT prompts</a>
+        {' · '}
+        <a href="/shop/">All packs</a>
+      </p>
     </div>
   </section>
 

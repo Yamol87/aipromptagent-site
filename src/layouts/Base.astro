@@ -7,6 +7,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { siteConfig } from '../config/site';
 import { absoluteUrl, defaultOg } from '../data/catalog';
+import { breadcrumbJsonLd } from '../lib/seo';
 
 interface Props {
   title: string;
@@ -15,6 +16,7 @@ interface Props {
   ogType?: 'website' | 'article' | 'product';
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
   noindex?: boolean;
+  crumbs?: { name: string; path: string }[];
 }
 
 const {
@@ -24,21 +26,27 @@ const {
   ogType = 'website',
   jsonLd,
   noindex = false,
+  crumbs = [],
 } = Astro.props;
 
 const canonical = absoluteUrl(Astro.url.pathname);
 const imageUrl = absoluteUrl(image);
-const jsonLdBlocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+const jsonLdBlocks = [
+  ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : []),
+  ...(crumbs.length > 0 ? [breadcrumbJsonLd(crumbs)] : []),
+];
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en-US" href={canonical} />
+    <link rel="alternate" hreflang="x-default" href={canonical} />
     {noindex && <meta name="robots" content="noindex" />}
     <meta name="theme-color" content="#000000" />
     <meta property="og:site_name" content={siteConfig.name} />

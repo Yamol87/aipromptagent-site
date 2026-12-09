@@ -4,17 +4,22 @@ import PackCard from '../components/PackCard.astro';
 import { categories, products } from '../data/catalog';
 import { itemListJsonLd } from '../lib/seo';
 
-const title = 'Shop prompt packs | AI Prompt Agent';
+const title = 'Shop AI Prompt Packs | AI Prompt Agent';
 const description =
-  'Basic, Pro, MEGA, niche packs, Photo to Video, the Niche Trio and All-Access. One-time payment, instant PDF and text download. Prices in USD.';
+  'Shop AI prompt packs for ChatGPT: small business, Etsy sellers, real estate agents, and UGC creators. One-time payment, prices in USD.';
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Shop', path: '/shop/' },
+];
 ---
 
-<Base title={title} description={description} jsonLd={itemListJsonLd(products)}>
+<Base title={title} description={description} jsonLd={itemListJsonLd(products)} crumbs={crumbs}>
   <section class="page-intro">
     <div class="wrap">
       <p class="eyebrow">Shop</p>
       <h1>All prompt packs</h1>
       <p class="lead">One-time payment. Instant download. Filter by the kind of work you do.</p>
+      <p><a href="/#compare">Compare AI prompt packs</a> or <a href="/free-prompts/">try free ChatGPT prompts</a>.</p>
       <div class="filters" data-filters>
         <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
         {categories.map((category) => (
