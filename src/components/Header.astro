@@ -1,0 +1,34 @@
+---
+const path = Astro.url.pathname;
+const shopCurrent = path.startsWith('/shop') || path.startsWith('/packs');
+const blogCurrent = path.startsWith('/blog');
+---
+
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="/">
+      <picture>
+        <source srcset="/images/logo/logo-wordmark-transparent.webp" type="image/webp" />
+        <img
+          src="/images/logo/logo-wordmark-transparent.png"
+          alt="AI Prompt Agent"
+          width="1200"
+          height="300"
+        />
+      </picture>
+    </a>
+    <input class="nav-check" id="nav-toggle" type="checkbox" />
+    <label class="nav-toggle" for="nav-toggle">
+      <span class="burger"></span>
+      <span class="sr-only">Menu</span>
+    </label>
+    <nav id="site-nav" class="nav" aria-label="Primary">
+      <a href="/shop/" aria-current={shopCurrent ? 'page' : undefined}>Shop</a>
+      <a href="/free-prompts/" aria-current={path.startsWith('/free-prompts') ? 'page' : undefined}>Free prompts</a>
+      <a href="/blog/" aria-current={blogCurrent ? 'page' : undefined}>Blog</a>
+      <a href="/#how-it-works">How it works</a>
+      <a href="/#faq">FAQ</a>
+      <a class="nav-cta" href="/shop/">Shop packs</a>
+    </nav>
+  </div>
+</header>

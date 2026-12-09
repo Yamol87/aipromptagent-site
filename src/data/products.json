@@ -1,0 +1,253 @@
+{
+  "currency": "USD",
+  "note": "Whole dollars. Niche packs: regular $24, launch $19 (checkout_price_usd). Contents marked [CONFIRM] need owner decision.",
+  "site_images": {
+    "hero": "grafiki/hero-1920x1080.png",
+    "og_default": "grafiki/og-default-1200x630.png",
+    "logo_transparent": "grafiki/logo-wordmark-transparent.png",
+    "logo_on_black": "grafiki/logo-wordmark-on-black.png"
+  },
+  "products": [
+    {
+      "order": 1,
+      "slug": "basic-prompt-pack",
+      "legacy_hostinger_slug": "basic-prompt-pack",
+      "name": "Basic Prompt Pack",
+      "type": "pack",
+      "price_usd": 19,
+      "launch_price_usd": null,
+      "checkout_price_usd": 19,
+      "prompt_count": 50,
+      "tagline": "50 prompts to start using AI in your business today.",
+      "short_description": "Fifty copy-paste prompts that help a small business or side hustle draft content, offers and emails faster.",
+      "seo_title": "Basic AI Prompt Pack: 50 Small Business Prompts | AI Prompt Agent",
+      "meta_description": "50 copy-paste prompts for ChatGPT, Claude and Gemini: side hustles, social content, hooks, marketing and email. Instant download, $19.",
+      "cta": "Get the pack: $19",
+      "includes": null,
+      "images": {
+        "cover_1200": "grafiki/basic-prompt-pack-cover-1200x1200.png",
+        "og_1200x630": "grafiki/basic-prompt-pack-og-1200x630.png"
+      },
+      "page": "/basic-prompt-pack",
+      "confirm": [
+        "English, Spanish and Brazilian Portuguese editions [CONFIRM: still included in the rebuilt store]"
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "pro-prompt-pack",
+      "legacy_hostinger_slug": "pro-prompt-pack",
+      "name": "Pro Prompt Pack",
+      "type": "pack",
+      "price_usd": 39,
+      "launch_price_usd": null,
+      "checkout_price_usd": 39,
+      "prompt_count": 150,
+      "tagline": "150 advanced prompts for marketers, creators and sales pros.",
+      "short_description": "One hundred fifty expert-level templates for outreach, sales emails, landing pages and ads, so you stop rewriting prompts from scratch.",
+      "seo_title": "Pro AI Prompt Pack: 150 Advanced Prompts | AI Prompt Agent",
+      "meta_description": "150 advanced prompts for ChatGPT, Claude and Gemini: cold outreach, sales emails, landing pages, ads and content. Instant download, $39.",
+      "cta": "Get the pack: $39",
+      "includes": null,
+      "images": {
+        "cover_1200": "grafiki/pro-prompt-pack-cover-1200x1200.png",
+        "og_1200x630": "grafiki/pro-prompt-pack-og-1200x630.png"
+      },
+      "page": "/pro-prompt-pack",
+      "confirm": [
+        "Files: PDF, Notion and plain text; English, Spanish and Portuguese [CONFIRM: languages and format list]",
+        "Future updates [CONFIRM: the current store promises them; confirm before keeping this line]"
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "mega-prompt-pack",
+      "legacy_hostinger_slug": "mega-prompt-pack",
+      "name": "MEGA Prompt Pack",
+      "type": "pack",
+      "price_usd": 79,
+      "launch_price_usd": null,
+      "checkout_price_usd": 79,
+      "prompt_count": 400,
+      "tagline": "400 advanced prompts. One library for marketing, sales and content.",
+      "short_description": "Four hundred advanced prompts covering outreach, funnels, ads, content, SEO and productivity, all in one library.",
+      "seo_title": "MEGA AI Prompt Pack: 400 Advanced Prompts | AI Prompt Agent",
+      "meta_description": "400 advanced prompts for ChatGPT, Claude and Gemini: outreach, sales, ads, social, SEO and productivity. Instant download, $79.",
+      "cta": "Get the pack: $79",
+      "includes": null,
+      "images": {
+        "cover_1200": "grafiki/mega-prompt-pack-cover-1200x1200.png",
+        "og_1200x630": "grafiki/mega-prompt-pack-og-1200x630.png"
+      },
+      "page": "/mega-prompt-pack",
+      "confirm": [
+        "Files: PDF, Notion and plain text; English, Spanish and Portuguese [CONFIRM]",
+        "[CONFIRM] Whether MEGA includes the Pro and Basic prompts or is a separate set. Do not claim overlap until confirmed.",
+        "[CONFIRM] Future updates promised on the current store; keep only if still true"
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "etsy-shopify-seller-prompt-pack",
+      "legacy_hostinger_slug": "etsy-and-shopify-seller-ai-prompt-pack-50-chatgpt-prompts-for-listings-seo-and-sales",
+      "name": "Etsy & Shopify Seller Prompt Pack",
+      "type": "pack",
+      "price_usd": 24,
+      "launch_price_usd": 19,
+      "checkout_price_usd": 19,
+      "prompt_count": 50,
+      "tagline": "50 prompts for listings, SEO and sales in your online shop.",
+      "short_description": "Fifty prompts that write your listing titles, tags, descriptions, emails and customer replies so you spend less time at the keyboard.",
+      "seo_title": "Etsy & Shopify Seller Prompt Pack: 50 Prompts | AI Prompt Agent",
+      "meta_description": "50 copy-paste prompts for Etsy and Shopify sellers: listings, SEO titles and tags, photos, email and customer service. Instant download, $19 launch price.",
+      "cta": "Get the pack: $19",
+      "includes": null,
+      "images": {
+        "cover_1200": "grafiki/etsy-shopify-seller-prompt-pack-cover-1200x1200.png",
+        "og_1200x630": "grafiki/etsy-shopify-seller-prompt-pack-og-1200x630.png"
+      },
+      "page": "/etsy-shopify-seller-prompt-pack",
+      "confirm": [
+        "[CONFIRM] Exact category split (the current store lists 5 to 6 groups at 10 prompts each; confirm before showing counts per group)",
+        "Files: PDF, Notion Markdown and plain text; English, Spanish and Brazilian Portuguese [CONFIRM]"
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "ugc-creator-prompt-pack",
+      "legacy_hostinger_slug": "ugc-and-content-creator-ai-prompt-pack-50-chatgpt-prompts-for-scripts-brand-deals-and-growth",
+      "name": "UGC & Creator Prompt Pack",
+      "type": "pack",
+      "price_usd": 24,
+      "launch_price_usd": 19,
+      "checkout_price_usd": 19,
+      "prompt_count": 50,
+      "tagline": "50 prompts for scripts, brand deals and creator growth.",
+      "short_description": "Fifty prompts that help UGC creators and influencers write scripts, pitch brands and plan content without starting from a blank page.",
+      "seo_title": "UGC & Creator Prompt Pack: 50 Prompts | AI Prompt Agent",
+      "meta_description": "50 prompts for UGC creators: scripts and hooks, brand pitches, content strategy and platform playbooks. Instant download, $19 launch price.",
+      "cta": "Get the pack: $19",
+      "includes": null,
+      "images": {
+        "cover_1200": "grafiki/ugc-creator-prompt-pack-cover-1200x1200.png",
+        "og_1200x630": "grafiki/ugc-creator-prompt-pack-og-1200x630.png"
+      },
+      "page": "/ugc-creator-prompt-pack",
+      "confirm": [
+        "Files: PDF, Notion Markdown and plain text; English, Spanish and Brazilian Portuguese [CONFIRM]"
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "real-estate-agent-prompt-pack",
+      "legacy_hostinger_slug": "real-estate-agent-ai-prompt-pack-50-chatgpt-prompts-for-listings-leads-and-closings",
+      "name": "Real Estate Agent Prompt Pack",
+      "type": "pack",
+      "price_usd": 24,
+      "launch_price_usd": 19,
+      "checkout_price_usd": 19,
+      "prompt_count": 50,
+      "tagline": "50 prompts for listings, leads and closings.",
+      "short_description": "Fifty prompts that turn ChatGPT, Claude or Gemini into your listing writer, lead-gen helper and follow-up assistant.",
+      "seo_title": "Real Estate Agent Prompt Pack: 50 Prompts | AI Prompt Agent",
+      "meta_description": "50 prompts for real estate agents: listing descriptions, lead generation, social video, client emails and negotiation. Instant download, $19 launch price.",
+      "cta": "Get the pack: $19",
+      "includes": null,
+      "images": {
+        "cover_1200": "grafiki/real-estate-agent-prompt-pack-cover-1200x1200.png",
+        "og_1200x630": "grafiki/real-estate-agent-prompt-pack-og-1200x630.png"
+      },
+      "page": "/real-estate-agent-prompt-pack",
+      "confirm": [
+        "Files: PDF, Notion Markdown and plain text; English, Spanish and Brazilian Portuguese [CONFIRM]"
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "photo-to-video-prompt-pack",
+      "legacy_hostinger_slug": "photo-to-video-ai-prompts",
+      "name": "Photo to Video Prompt Pack",
+      "type": "pack",
+      "price_usd": 19,
+      "launch_price_usd": null,
+      "checkout_price_usd": 19,
+      "prompt_count": 50,
+      "tagline": "50 prompts that turn one photo into a 5 to 10 second video.",
+      "short_description": "Fifty image-to-video prompts that tell your AI tool exactly what moves and what the camera does, so your photos become Reels, ads and listing videos.",
+      "seo_title": "Photo to Video AI Prompt Pack: 50 Prompts | AI Prompt Agent",
+      "meta_description": "50 image-to-video prompts for Runway, Kling, Luma, Pika and Google Flow. Turn photos into Reels, TikToks and listing videos. $19, instant download.",
+      "cta": "Get the pack: $19",
+      "includes": null,
+      "images": {
+        "cover_1200": "grafiki/photo-to-video-prompt-pack-cover-1200x1200.png",
+        "og_1200x630": "grafiki/photo-to-video-prompt-pack-og-1200x630.png"
+      },
+      "page": "/photo-to-video-prompt-pack",
+      "confirm": []
+    },
+    {
+      "order": 8,
+      "slug": "niche-trio-bundle",
+      "legacy_hostinger_slug": "niche-trio-real-estate-seller-ugc-packs",
+      "name": "Niche Trio Bundle",
+      "type": "bundle",
+      "price_usd": 49,
+      "launch_price_usd": null,
+      "checkout_price_usd": 49,
+      "prompt_count": 150,
+      "tagline": "Three niche packs. 150 prompts. One price.",
+      "short_description": "Get the Etsy & Shopify Seller, UGC & Creator and Real Estate Agent packs together for $49.",
+      "seo_title": "Niche Trio Bundle: 3 Prompt Packs, 150 Prompts | AI Prompt Agent",
+      "meta_description": "Three niche prompt packs in one bundle: Etsy & Shopify Seller, UGC & Creator and Real Estate Agent. 150 prompts, $49.",
+      "cta": "Get the bundle: $49",
+      "includes": [
+        "etsy-shopify-seller-prompt-pack",
+        "ugc-creator-prompt-pack",
+        "real-estate-agent-prompt-pack"
+      ],
+      "images": {
+        "cover_1200": "grafiki/niche-trio-bundle-cover-1200x1200.png",
+        "og_1200x630": "grafiki/niche-trio-bundle-og-1200x630.png"
+      },
+      "page": "/niche-trio-bundle",
+      "confirm": [
+        "Price: $49 for the bundle vs. $72 for the three packs at regular price ($57 at launch price) [CONFIRM savings wording]"
+      ]
+    },
+    {
+      "order": 9,
+      "slug": "all-access-bundle",
+      "legacy_hostinger_slug": "all-access-every-pack",
+      "name": "All-Access Bundle",
+      "type": "bundle",
+      "price_usd": 99,
+      "launch_price_usd": null,
+      "checkout_price_usd": 99,
+      "prompt_count": null,
+      "tagline": "Every pack in the store. One price.",
+      "short_description": "Every prompt pack in the store, in one download, for $99.",
+      "seo_title": "All-Access Bundle: Every AI Prompt Pack | AI Prompt Agent",
+      "meta_description": "Every AI Prompt Agent pack in one bundle: Basic, Pro, MEGA, three niche packs and Photo to Video. $99, instant download.",
+      "cta": "Get the bundle: $99",
+      "includes": [
+        "basic-prompt-pack",
+        "pro-prompt-pack",
+        "mega-prompt-pack",
+        "etsy-shopify-seller-prompt-pack",
+        "ugc-creator-prompt-pack",
+        "real-estate-agent-prompt-pack",
+        "photo-to-video-prompt-pack"
+      ],
+      "images": {
+        "cover_1200": "grafiki/all-access-bundle-cover-1200x1200.png",
+        "og_1200x630": "grafiki/all-access-bundle-og-1200x630.png"
+      },
+      "page": "/all-access-bundle",
+      "confirm": [
+        "[CONFIRM] Final contents. This list assumes every pack on the new store. Total prompts: 750 if the packs do not overlap; do not print the total until confirmed.",
+        "Price: $99 vs. $228 if bought separately at regular prices (19 + 39 + 79 + 3 x 24 + 19) [CONFIRM savings wording]",
+        "No promise of future packs unless the owner decides to add one [CONFIRM]"
+      ]
+    }
+  ]
+}

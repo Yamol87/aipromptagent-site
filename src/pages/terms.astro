@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import { siteConfig } from '../config/site';
+import { deliveryLine, languageLine } from '../data/policies';
+---
+
+<Base
+  title="Terms of Service | AI Prompt Agent"
+  description="Placeholder terms for AI Prompt Agent digital prompt packs. Not legal advice. TODO before launch."
+>
+  <article class="page-intro">
+    <div class="wrap prose">
+      <p class="todo-banner">TODO: legal review before launch. This page is placeholder text, not legal advice.</p>
+      <h1>Terms of Service</h1>
+      <p>Last updated: placeholder. These terms will be replaced after counsel reviews them.</p>
+      <h2>The products</h2>
+      <p>
+        AI Prompt Agent sells digital prompt packs. {deliveryLine} {languageLine} Prices are in US dollars. There is no subscription on these packs.
+      </p>
+      <h2>License</h2>
+      <p>
+        You may use the prompts for your own work and your clients’ work, subject to the terms of the AI tool you paste them into. You may not resell, republish or redistribute the prompt files themselves.
+      </p>
+      <h2>No guarantees about results</h2>
+      <p>
+        Prompts help you draft faster. AI output varies. You review and edit it before you publish. The packs do not guarantee sales, followers, rankings or income.
+      </p>
+      <h2>Checkout</h2>
+      <p>
+        Payment is handled by Stripe through a Payment Link. After payment you return to the thank-you page, and the download link is sent by email.
+      </p>
+      <h2>Refunds</h2>
+      <p>See the <a href="/refund/">Refund Policy</a>.</p>
+      <h2>Trademarks</h2>
+      <p>
+        ChatGPT, Claude, Gemini and any marketplace or tool names are trademarks of their owners. AI Prompt Agent is not affiliated with, endorsed by, or a partner of those companies.
+      </p>
+      <h2>Contact</h2>
+      <p>
+        Email <a href={`mailto:${siteConfig.supportEmail}`}>{siteConfig.supportEmail}</a>.
+        Operator legal name and address: TODO.
+      </p>
+    </div>
+  </article>
+</Base>

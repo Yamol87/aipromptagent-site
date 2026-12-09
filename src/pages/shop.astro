@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import PackCard from '../components/PackCard.astro';
+import { categories, products } from '../data/catalog';
+import { itemListJsonLd } from '../lib/seo';
+
+const title = 'Shop prompt packs | AI Prompt Agent';
+const description =
+  'Basic, Pro, MEGA, niche packs, Photo to Video, the Niche Trio and All-Access. One-time payment, instant PDF and text download. Prices in USD.';
+---
+
+<Base title={title} description={description} jsonLd={itemListJsonLd(products)}>
+  <section class="page-intro">
+    <div class="wrap">
+      <p class="eyebrow">Shop</p>
+      <h1>All prompt packs</h1>
+      <p class="lead">One-time payment. Instant download. Filter by the kind of work you do.</p>
+      <div class="filters" data-filters>
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+        {categories.map((category) => (
+          <button class="filter" type="button" data-filter={category.id} aria-pressed="false">
+            {category.label}
+          </button>
+        ))}
+      </div>
+    </div>
+  </section>
+  <section class="section" style="padding-top: 0;">
+    <div class="wrap">
+      <div class="pack-grid">
+        {products.map((product) => <PackCard product={product} />)}
+      </div>
+    </div>
+  </section>
+</Base>

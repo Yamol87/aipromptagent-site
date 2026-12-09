@@ -1,0 +1,31 @@
+---
+import { highlightPrompt } from '../lib/text';
+import { getProduct } from '../data/catalog';
+import type { ExamplePrompt } from '../data/catalog';
+
+interface Props {
+  example: ExamplePrompt;
+  compact?: boolean;
+  showResult?: boolean;
+}
+
+const { example, compact = false, showResult = false } = Astro.props;
+const pack = getProduct(example.packSlug);
+---
+
+<article class:list={['prompt-card', { 'is-compact': compact }]}>
+  <div class="prompt-top">
+    <div>
+      <p class="prompt-kicker"><a href={`/packs/${pack.slug}/`}>{pack.name}</a></p>
+      <p class="prompt-title">{example.title}</p>
+    </div>
+    <button class="copy-btn" type="button" data-copy={encodeURIComponent(example.body)}>Copy</button>
+  </div>
+  {showResult && <p class="prompt-result">{example.result}</p>}
+  <pre class="prompt-body" set:html={highlightPrompt(example.body)} />
+  <p class="prompt-more">
+    <a href={`/packs/${pack.slug}/`}>
+      {pack.promptCount != null ? `${pack.promptCount} prompts in this pack` : 'See everything in this bundle'}
+    </a>
+  </p>
+</article>

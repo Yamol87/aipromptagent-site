@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import { siteConfig } from '../config/site';
+import { refundLong, refundShort } from '../data/policies';
+
+// TODO(legal): Final legal review before launch. Wording mirrors the existing
+// refund policy (effective October 17, 2026). Do not add a money-back guarantee
+// or a 30-day refund window unless counsel approves it.
+---
+
+<Base
+  title="Refund Policy | AI Prompt Agent"
+  description="Digital prompt packs are delivered instantly. Faulty or missing files are fixed, replaced or refunded. All other sales are final once the download is available."
+>
+  <!-- TODO(legal): final review of refund wording before launch -->
+  <article class="page-intro">
+    <div class="wrap prose">
+      <h1>Refund Policy</h1>
+      <p>{refundShort}</p>
+      <p>{refundLong}</p>
+      <p>
+        Email <a href={`mailto:${siteConfig.supportEmail}`}>{siteConfig.supportEmail}</a> and include the pack name and what went wrong with the file.
+      </p>
+    </div>
+  </article>
+</Base>

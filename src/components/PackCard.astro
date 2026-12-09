@@ -1,0 +1,37 @@
+---
+import type { CatalogProduct } from '../data/catalog';
+import Price from './Price.astro';
+
+interface Props {
+  product: CatalogProduct;
+  eager?: boolean;
+}
+
+const { product, eager = false } = Astro.props;
+const count = product.promptCount != null ? `${product.promptCount} prompts` : 'Every current pack';
+---
+
+<article class="pack-card" data-category={product.category}>
+  <a href={`/packs/${product.slug}/`}>
+    <picture>
+      <source srcset={product.coverWebp} type="image/webp" />
+      <img
+        src={product.coverPng}
+        alt={`${product.name} cover`}
+        width="1200"
+        height="1200"
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
+      />
+    </picture>
+  </a>
+  <div class="pack-body">
+    <h3><a href={`/packs/${product.slug}/`}>{product.name}</a></h3>
+    <p class="tagline">{product.tagline}</p>
+    <p class="meta">{count}{product.freeUpdates ? ' · Free updates for 12 months' : ''}</p>
+    <Price product={product} />
+    <a class="btn btn-primary block" href={`/packs/${product.slug}/`}>
+      {product.type === 'bundle' ? 'See the bundle' : 'See the prompts'}
+    </a>
+  </div>
+</article>
