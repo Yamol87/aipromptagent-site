@@ -7,7 +7,7 @@ export const siteConfig = {
   url: 'https://aipromptagent.ai',
   locale: 'en-US',
   supportEmail: 'support@aipromptagent.ai',
-  title: 'AI Prompt Packs for ChatGPT | AI Prompt Agent',
+  title: 'AI Prompt Packs for ChatGPT & Claude | AI Prompt Agent',
   description:
     'AI prompt packs and ChatGPT prompts for real work, including AI agent prompts. Fill in the blanks, paste, and get a usable draft in minutes. From $19.',
   /** Featured pack for the homepage buy button. */
@@ -23,12 +23,7 @@ export const siteConfig = {
     enabled: true,
     measurementId: 'G-M3Z0SYK6TZ',
   },
-  /**
-   * Newsletter and free-prompt signup POST here.
-   * Leave the REPLACE_ME placeholder until the form provider is chosen.
-   * Placeholder endpoints render as "Coming soon" and do not submit.
-   */
-  emailSignupEndpoint: 'https://example.com/REPLACE_ME_EMAIL_SIGNUP',
+  /** Newsletter and free-prompt signup: configured in src/config/forms.ts (one value). */
   /**
    * Pro, MEGA and All-Access include file updates for this many months.
    * All-Access also includes future packs (see catalog notes).
