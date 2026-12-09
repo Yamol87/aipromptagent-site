@@ -8,6 +8,9 @@ export const bestFor: Record<string, string> = {
   'photo-to-video-prompt-pack': 'Short clips from one photo',
   'niche-trio-bundle': 'All three niche packs',
   'all-access-bundle': 'Every current pack, plus future packs',
+  'ai-command-center-starter': 'One prompt builds your AI ops dashboard',
+  'ai-command-center-pro': 'Dashboard kit with themes, mobile layout and live data',
+  'ai-command-center-ultimate': 'Dashboard kit with 4 boards, weekly report and KPI charts',
 };
 
 export const jobs = [

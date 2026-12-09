@@ -15,4 +15,7 @@ export const stripePaymentLinks: Record<string, string> = {
   'photo-to-video-prompt-pack': 'https://buy.stripe.com/aFa00kfZcfn23KI0IqaR206',
   'niche-trio-bundle': 'https://buy.stripe.com/eVq28s14ideU4OMezgaR207',
   'all-access-bundle': 'https://buy.stripe.com/14AcN6aES6Qw1CAbn4aR208',
+  'ai-command-center-starter': 'https://buy.stripe.com/fZu9AU8wKfn2che0IqaR209',
+  'ai-command-center-pro': 'https://buy.stripe.com/4gM28s3cqa2Iepmaj0aR20a',
+  'ai-command-center-ultimate': 'https://buy.stripe.com/7sY14obIWeiYftq4YGaR20b',
 };
