@@ -561,9 +561,6 @@ h3 { margin: 0 0 8px; font-size: 24px; line-height: 1.25; letter-spacing: -0.03e
 
 .signup { display: flex; flex-direction: column; gap: 8px; }
 .signup .form-status { flex-basis: 100%; }
-@media (min-width: 720px) {
-  .signup.row { flex-direction: row; flex-wrap: wrap; align-items: center; }
-}
 .signup input[type="email"] {
   min-height: 48px;
   width: 100%;
@@ -651,3 +648,24 @@ body.has-dock { padding-bottom: 84px; }
 .upsell-card h3 a:hover { color: var(--accent); }
 
 [hidden] { display: none !important; }
+
+/* Email signup (Brevo / MailerLite) */
+.signup-fields { display: flex; flex-direction: column; gap: 8px; position: relative; }
+@media (min-width: 720px) {
+  .signup.row .signup-fields { flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .signup.row .signup-fields input[type="email"] { flex: 1 1 260px; width: auto; }
+}
+.signup-consent {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+  max-width: 560px;
+}
+.signup-consent input { margin-top: 3px; accent-color: var(--accent); }
+.signup-consent a { color: inherit; text-decoration: underline; }
+.signup-frame { position: absolute; width: 0; height: 0; border: 0; visibility: hidden; }
+.signup.row .signup-fields { max-width: 680px; }
+.signup.row .signup-fields .btn { flex: 0 0 auto; }

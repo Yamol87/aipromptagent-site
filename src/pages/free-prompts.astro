@@ -2,8 +2,8 @@
 import Base from '../layouts/Base.astro';
 import PromptCard from '../components/PromptCard.astro';
 import { allExamplesRoundRobin, getProduct } from '../data/catalog';
-import { siteConfig, isPlaceholderUrl } from '../config/site';
 import { jsonForScript } from '../lib/text';
+import SignupForm from '../components/SignupForm.astro';
 
 const ordered = allExamplesRoundRobin();
 const visible = ordered.slice(0, 3);
@@ -16,10 +16,9 @@ const locked = ordered.slice(3).map((example) => {
   };
 });
 const fromPacks = [...new Set(visible.map((example) => getProduct(example.packSlug).name))];
-const placeholder = isPlaceholderUrl(siteConfig.emailSignupEndpoint);
-const title = 'Free ChatGPT Prompts to Try | AI Prompt Agent';
+const title = 'Free ChatGPT Prompts for Business | AI Prompt Agent';
 const description =
-  'Free AI prompts from the packs. Copy 3 ChatGPT prompts, then leave your email for the other 18.';
+  'Free ChatGPT prompts for business: copy 3 prompts now. Etsy, real estate, UGC, sales and small business. Paste into ChatGPT, Claude or Gemini.';
 const crumbs = [
   { name: 'Home', path: '/' },
   { name: 'Free prompts', path: '/free-prompts/' },
@@ -47,23 +46,17 @@ const crumbs = [
       <div class="surface" style="padding: 28px;">
         <h2>Email me the other {locked.length} prompts</h2>
         <p class="lead">
-          They come from the same packs. No spam. Unsubscribe anytime. The list is not connected until the signup endpoint is set.
+          They come from the same packs. Enter your email to see them here, and we will also email you a copy. No spam. Unsubscribe anytime.
         </p>
-        <form
-          class="signup row"
-          method="post"
-          action={siteConfig.emailSignupEndpoint}
-          data-signup
-          data-unlock="true"
-          data-lead="free_prompts"
-          data-placeholder={placeholder ? 'true' : 'false'}
-        >
-          <label class="sr-only" for="free-email">Email</label>
-          <input id="free-email" name="email" type="email" required autocomplete="email" placeholder="Email address" />
-          <input class="honeypot" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
-          <button class="btn btn-primary" type="submit">Email me the prompts</button>
-          <p class="form-status" data-status role="status"></p>
-        </form>
+        <SignupForm
+          id="free"
+          lead="free_prompts"
+          unlock
+          layout="row"
+          buttonText="Email me the prompts"
+          buttonStyle="primary"
+          successText="Thanks. The extra prompts are below. Check your inbox and click the confirmation link to get them by email too. If you do not see it, look in Spam."
+        />
       </div>
       <div id="locked-prompts-panel" class="prompt-stack" hidden style="margin-top: 24px;"></div>
       <script id="locked-prompts" type="application/json" set:html={jsonForScript(locked)} />

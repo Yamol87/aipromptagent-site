@@ -1,0 +1,50 @@
+# AI Prompt Agent
+
+> AI Prompt Agent sells ready-to-use prompt packs for ChatGPT, Claude and Gemini. Each pack is a set of fill-in-the-blank prompts, delivered instantly as a PDF and a plain-text file, for a one-time payment (no subscription). Packs cover small business, Etsy and Shopify sellers, UGC creators, real estate agents and photo-to-video. English only, written for the United States. Prices in USD.
+
+Key facts, current as of {{BUILD_DATE}}:
+- Prices: Basic $19, Pro $39, MEGA $79, Photo to Video $19, Niche Trio $49, All-Access $99.
+- Niche packs (Etsy & Shopify Seller, UGC & Creator, Real Estate Agent): {{NICHE_SENTENCE}}
+- Pro, MEGA and All-Access include free file updates for 12 months. MEGA includes everything in Basic and Pro. All-Access includes every current pack plus future packs.
+- Files: PDF and TXT. A Notion version is not available yet.
+- Payment by Stripe. Support: support@aipromptagent.ai. Prompts help draft faster and do not guarantee sales, followers or income. The site is not affiliated with OpenAI, Anthropic, Google, Etsy, Shopify or any other tool it mentions.
+
+## Prompt packs
+
+- [Basic Prompt Pack ($19)](https://aipromptagent.ai/packs/basic-prompt-pack/): 50 prompts for small business and side hustles: social content, hooks, marketing, email.
+- [Pro Prompt Pack ($39)](https://aipromptagent.ai/packs/pro-prompt-pack/): 150 advanced prompts for cold outreach, sales emails, landing pages, ads and AI agent prompts. Free updates for 12 months.
+- [MEGA Prompt Pack ($79)](https://aipromptagent.ai/packs/mega-prompt-pack/): 400 prompts, a full prompt library that includes Basic and Pro. Free updates for 12 months.
+- [Etsy & Shopify Seller Prompt Pack ({{NICHE_SHORT}})](https://aipromptagent.ai/packs/etsy-shopify-seller-prompt-pack/): 50 prompts for listing titles, 13 tags, descriptions, photos, emails and customer replies.
+- [UGC & Creator Prompt Pack ({{NICHE_SHORT}})](https://aipromptagent.ai/packs/ugc-creator-prompt-pack/): 50 prompts for UGC scripts and hooks, brand pitches, content strategy and platform playbooks.
+- [Real Estate Agent Prompt Pack ({{NICHE_SHORT}})](https://aipromptagent.ai/packs/real-estate-agent-prompt-pack/): 50 prompts for listing descriptions, lead generation, social video, client emails and negotiation. Includes a guide on compliant AI use for agents.
+- [Photo to Video Prompt Pack ($19)](https://aipromptagent.ai/packs/photo-to-video-prompt-pack/): 50 image-to-video prompts for Runway, Kling, Luma, Pika and Google Flow, with camera moves, a fix-it table and workflows.
+- [Niche Trio Bundle ($49)](https://aipromptagent.ai/packs/niche-trio-bundle/): the Etsy & Shopify Seller, UGC & Creator and Real Estate Agent packs together, 150 prompts. $72 if bought separately at regular prices.
+- [All-Access Bundle ($99)](https://aipromptagent.ai/packs/all-access-bundle/): every pack in the store plus future packs, free updates for 12 months. $228 if the current packs are bought separately at regular prices.
+
+## Start here
+
+- [Shop all packs](https://aipromptagent.ai/shop/): the full catalog with prices.
+- [Free prompts](https://aipromptagent.ai/free-prompts/): free copy-paste ChatGPT prompts taken from the packs.
+- [Compare the packs](https://aipromptagent.ai/#compare): table of prompts, best use, updates and price per pack.
+- [FAQ](https://aipromptagent.ai/#faq): delivery, supported AI tools, beginners, refunds.
+
+## Guides
+
+- [ChatGPT prompts for Etsy listings](https://aipromptagent.ai/blog/chatgpt-prompts-for-etsy-listings/): titles under 140 characters, 13 tags of 20 characters, descriptions.
+- [ChatGPT prompts for real estate listing descriptions](https://aipromptagent.ai/blog/chatgpt-prompts-for-real-estate-listing-descriptions/): listing, open house and follow-up prompts with a Fair Housing review prompt.
+- [ChatGPT prompts for UGC creators](https://aipromptagent.ai/blog/chatgpt-prompts-for-ugc-creators/): 30-second scripts, hook variations, shot lists, brand pitch emails.
+- [Photo to video AI prompts](https://aipromptagent.ai/blog/photo-to-video-ai-prompts/): 8 image-to-video prompt examples and fixes for warping and flicker.
+- [AI agent prompts for small business](https://aipromptagent.ai/blog/ai-agent-prompts-for-small-business/): 6 system prompts and a template with safety rules.
+- [ChatGPT prompts for beginners](https://aipromptagent.ai/blog/chatgpt-prompts-for-beginners/): a 4-part prompt formula and 8 beginner prompts.
+- [Fill in the blanks, then edit the draft](https://aipromptagent.ai/blog/fill-in-the-blanks/): how to use a prompt pack.
+
+## Policies
+
+- [Refund policy](https://aipromptagent.ai/refund/): files that are faulty or missing are fixed, replaced or refunded.
+- [Terms of service](https://aipromptagent.ai/terms/)
+- [Privacy policy](https://aipromptagent.ai/privacy/)
+
+## Optional
+
+- [Full description of the site for LLMs](https://aipromptagent.ai/llms-full.txt): every pack, price, FAQ and policy in one file.
+- [Sitemap](https://aipromptagent.ai/sitemap-index.xml)

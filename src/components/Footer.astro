@@ -1,10 +1,10 @@
 ---
 import { products } from '../data/catalog';
-import { siteConfig, isPlaceholderUrl } from '../config/site';
+import { siteConfig } from '../config/site';
+import SignupForm from './SignupForm.astro';
 import { refundShort } from '../data/policies';
 
 const year = 2026;
-const placeholder = isPlaceholderUrl(siteConfig.emailSignupEndpoint);
 ---
 
 <footer class="footer">
@@ -42,20 +42,7 @@ const placeholder = isPlaceholderUrl(siteConfig.emailSignupEndpoint);
       </ul>
       <h2 class="spaced">Newsletter</h2>
       <p>Get new prompts and updates. No spam. Unsubscribe anytime.</p>
-      <form
-        class="signup"
-        method="post"
-        action={siteConfig.emailSignupEndpoint}
-        data-signup
-        data-lead="newsletter"
-        data-placeholder={placeholder ? 'true' : 'false'}
-      >
-        <label class="sr-only" for="footer-email">Email</label>
-        <input id="footer-email" name="email" type="email" required autocomplete="email" placeholder="Email address" />
-        <input class="honeypot" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
-        <button class="btn btn-secondary" type="submit">Subscribe</button>
-        <p class="form-status" data-status role="status"></p>
-      </form>
+      <SignupForm id="footer" lead="newsletter" buttonText="Subscribe" buttonStyle="secondary" />
     </div>
   </div>
   <div class="wrap">

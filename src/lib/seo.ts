@@ -2,31 +2,55 @@ import type { CatalogProduct } from '../data/catalog';
 import { absoluteUrl } from '../data/catalog';
 import { siteConfig } from '../config/site';
 
+const orgId = `${siteConfig.url}/#organization`;
+const siteId = `${siteConfig.url}/#website`;
+
 export function productJsonLd(product: CatalogProduct): Record<string, unknown> {
+  const url = absoluteUrl(`/packs/${product.slug}/`);
   const offer: Record<string, unknown> = {
     '@type': 'Offer',
-    url: absoluteUrl(`/packs/${product.slug}/`),
+    '@id': `${url}#offer`,
+    url,
     priceCurrency: 'USD',
     price: product.checkoutPrice.toFixed(2),
     availability: product.checkoutReady
       ? 'https://schema.org/InStock'
       : 'https://schema.org/PreOrder',
-    seller: { '@type': 'Organization', name: siteConfig.name },
+    itemCondition: 'https://schema.org/NewCondition',
+    seller: { '@id': orgId },
   };
-  if (product.showLaunchPrice) offer.priceValidUntil = siteConfig.launchPriceEndsOn;
+  if (product.showLaunchPrice) {
+    offer.priceValidUntil = siteConfig.launchPriceEndsOn;
+    // Strikethrough "was" price during the launch window only. Removed automatically after it.
+    offer.priceSpecification = [
+      {
+        '@type': 'UnitPriceSpecification',
+        priceType: 'https://schema.org/ListPrice',
+        price: product.regularPrice.toFixed(2),
+        priceCurrency: 'USD',
+      },
+    ];
+  }
 
-  return {
+  const node: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'Product',
+    '@id': `${url}#product`,
     name: product.name,
     description: product.shortDescription,
     image: [absoluteUrl(product.ogPng), absoluteUrl(product.coverPng)],
     sku: product.slug,
-    inLanguage: siteConfig.locale,
-    url: absoluteUrl(`/packs/${product.slug}/`),
+    url,
     brand: { '@type': 'Brand', name: siteConfig.name },
+    category: 'Digital product > AI prompt pack',
     offers: offer,
   };
+  if (product.includes.length > 0) {
+    node.isRelatedTo = product.includes.map((slug) => ({
+      '@id': `${absoluteUrl(`/packs/${slug}/`)}#product`,
+    }));
+  }
+  return node;
 }
 
 export function itemListJsonLd(products: CatalogProduct[]): Record<string, unknown> {
@@ -59,25 +83,45 @@ export function organizationJsonLd(): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    '@id': `${siteConfig.url}/#organization`,
+    '@id': orgId,
     name: siteConfig.name,
     url: siteConfig.url,
+    description:
+      'AI Prompt Agent sells copy-paste prompt packs for ChatGPT, Claude and Gemini: small business, Etsy and Shopify sellers, UGC creators, real estate agents and photo-to-video. One-time payment, instant PDF and TXT download.',
     email: siteConfig.supportEmail,
-    logo: absoluteUrl('/icon-512.png'),
+    logo: { '@type': 'ImageObject', '@id': `${siteConfig.url}/#logo`, url: absoluteUrl('/icon-512.png'), width: 512, height: 512 },
+    image: absoluteUrl('/images/og/og-default-1200x630.png'),
+    contactPoint: {
+      '@type': 'ContactPoint',
+      contactType: 'customer support',
+      email: siteConfig.supportEmail,
+      areaServed: 'US',
+      availableLanguage: 'English',
+    },
     areaServed: 'US',
+    knowsAbout: [
+      'AI prompts',
+      'ChatGPT prompts',
+      'prompt packs',
+      'Etsy listing prompts',
+      'real estate listing prompts',
+      'UGC script prompts',
+      'image to video prompts',
+    ],
   };
 }
 
 export function websiteJsonLd(): Record<string, unknown> {
+  // No SearchAction: the site has no search.
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    '@id': `${siteConfig.url}/#website`,
+    '@id': siteId,
     name: siteConfig.name,
     url: siteConfig.url,
     inLanguage: siteConfig.locale,
     description: siteConfig.description,
-    publisher: { '@id': `${siteConfig.url}/#organization` },
+    publisher: { '@id': orgId },
   };
 }
 
@@ -92,4 +136,58 @@ export function breadcrumbJsonLd(items: { name: string; path: string }[]): Recor
       item: absoluteUrl(item.path),
     })),
   };
+}
+
+export function blogPostingJsonLd(post: {
+  slug: string;
+  title: string;
+  description: string;
+  published: Date;
+  modified?: Date;
+  keywords?: string[];
+  image?: string;
+}): Record<string, unknown> {
+  const url = absoluteUrl(`/blog/${post.slug}/`);
+  const day = (d: Date) => d.toISOString().slice(0, 10);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    '@id': `${url}#article`,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    headline: post.title.slice(0, 110),
+    description: post.description,
+    inLanguage: siteConfig.locale,
+    image: [absoluteUrl(post.image ?? '/images/og/og-default-1200x630.png')],
+    datePublished: day(post.published),
+    dateModified: day(post.modified ?? post.published),
+    author: { '@type': 'Organization', '@id': orgId, name: siteConfig.name, url: siteConfig.url },
+    publisher: { '@id': orgId },
+    isPartOf: { '@id': siteId },
+    ...(post.keywords && post.keywords.length > 0 ? { keywords: post.keywords.join(', ') } : {}),
+    articleSection: 'AI prompts',
+  };
+}
+
+function plain(markdown: string): string {
+  return markdown
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/[*_`]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/** Reads the "## FAQ" section (### question, then answer paragraphs) from a post's markdown. */
+export function faqFromMarkdown(body: string | undefined): { question: string; answer: string }[] {
+  if (!body) return [];
+  const match = body.match(/^## FAQ\s*\n([\s\S]*?)(?=^## |(?![\s\S]))/m);
+  if (!match) return [];
+  return match[1]
+    .split(/^### /m)
+    .map((chunk) => chunk.trim())
+    .filter(Boolean)
+    .map((chunk) => {
+      const [question, ...rest] = chunk.split('\n');
+      return { question: plain(question), answer: plain(rest.join(' ')) };
+    })
+    .filter((item) => item.question && item.answer);
 }

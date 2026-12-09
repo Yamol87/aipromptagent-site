@@ -15,6 +15,7 @@ import {
 import { faqJsonLd, productJsonLd } from '../../lib/seo';
 import { deliveryLine, languageLine, refundShort } from '../../data/policies';
 import { packFaqs } from '../../data/pack-faq';
+import { guideForPack } from '../../data/guides';
 
 export function getStaticPaths() {
   return products.map((product) => ({
@@ -29,6 +30,7 @@ const examples = bundlePreviewExamples(product);
 const included = product.includes.map((slug) => getProduct(slug));
 const related = relatedProducts(product);
 const faqs = packFaqs(product.slug);
+const guide = guideForPack[product.slug];
 ---
 
 <Base
@@ -78,6 +80,7 @@ const faqs = packFaqs(product.slug);
         <BuyButton product={product} />
       </div>
       <p class="checkout-note">{refundShort}</p>
+      {guide && <p class="meta"><a href={`/blog/${guide.slug}/`}>{guide.label}</a></p>}
     </div>
   </article>
 

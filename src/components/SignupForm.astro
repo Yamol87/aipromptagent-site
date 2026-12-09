@@ -1,0 +1,97 @@
+---
+/**
+ * Email signup form for Brevo (default) or MailerLite. One config: src/config/forms.ts.
+ * Submits into a hidden iframe so the visitor stays on the page and sees a success message.
+ * Spam protection: honeypot field (hidden from people) + provider double opt-in.
+ */
+import { formsConfig, isSignupConnected, signupAction, signupProvider } from '../config/forms';
+
+interface Props {
+  /** Unique id prefix for the input ids (e.g. "free", "footer"). */
+  id: string;
+  /** GA4 lead source label. */
+  lead: string;
+  /** Reveal the locked prompts on /free-prompts/ after a successful submit. */
+  unlock?: boolean;
+  /** Layout: stacked (footer) or inline row (free-prompts). */
+  layout?: 'stack' | 'row';
+  buttonText: string;
+  buttonStyle?: 'primary' | 'secondary';
+  /** Extra success text (double opt-in reminder is always shown). */
+  successText?: string;
+}
+
+const {
+  id,
+  lead,
+  unlock = false,
+  layout = 'stack',
+  buttonText,
+  buttonStyle = 'primary',
+  successText = '',
+} = Astro.props;
+
+const connected = isSignupConnected();
+const frameName = `signup-target-${id}`;
+const success =
+  successText ||
+  'Thanks. Check your inbox and click the confirmation link to finish signing up. If you do not see it, look in Spam.';
+---
+
+<form
+  class:list={['signup', { row: layout === 'row' }]}
+  method="post"
+  action={connected ? signupAction : undefined}
+  target={frameName}
+  data-signup
+  data-unlock={unlock ? 'true' : undefined}
+  data-lead={lead}
+  data-success={success}
+  data-placeholder={connected ? 'false' : 'true'}
+>
+  <div class="signup-fields">
+    <label class="sr-only" for={`${id}-email`}>Email</label>
+    <input
+      id={`${id}-email`}
+      name={signupProvider.emailField}
+      type="email"
+      required
+      autocomplete="email"
+      placeholder="Email address"
+    />
+    <!-- Honeypot: invisible to people, filled by bots. Submissions with a value are dropped. -->
+    <input
+      class="honeypot"
+      type="text"
+      name={signupProvider.honeypotField ?? 'company'}
+      value=""
+      tabindex="-1"
+      autocomplete="off"
+      aria-hidden="true"
+    />
+    {
+      signupProvider.locale && formsConfig.provider === 'brevo' && (
+        <input type="hidden" name="locale" value={signupProvider.locale} />
+      )
+    }
+    {
+      Object.entries(signupProvider.hidden).map(([name, value]) => (
+        <input type="hidden" name={name} value={value} />
+      ))
+    }
+    <button class:list={['btn', buttonStyle === 'primary' ? 'btn-primary' : 'btn-secondary']} type="submit">
+      {buttonText}
+    </button>
+  </div>
+  <label class="signup-consent" for={`${id}-consent`}>
+    <input id={`${id}-consent`} type="checkbox" name="consent" value="1" required />
+    <span>
+      I agree to receive emails from AI Prompt Agent (free prompts and occasional updates). I can unsubscribe at
+      any time. See the <a href="/privacy/">Privacy Policy</a>.
+    </span>
+  </label>
+  <p class="form-status" data-status role="status" aria-live="polite">
+    {connected ? '' : 'Coming soon. This signup is not connected yet.'}
+  </p>
+  <iframe class="signup-frame" name={frameName} title="Signup response" tabindex="-1" aria-hidden="true"></iframe>
+</form>

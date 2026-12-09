@@ -38,32 +38,33 @@ document.addEventListener('click', async (event) => {
 });
 
 function placeholderEndpoint(action: string) {
-  return /REPLACE_ME|example\.com|TODO/i.test(action);
+  return !action || /REPLACE_ME|example\.com|TODO/i.test(action);
 }
 
-document.addEventListener('submit', async (event) => {
+// Email signup (Brevo / MailerLite). The form posts into a hidden iframe so the page does not navigate.
+document.addEventListener('submit', (event) => {
   const form = event.target;
   if (!(form instanceof HTMLFormElement) || !form.matches('[data-signup]')) return;
-  event.preventDefault();
-  if (form.querySelector<HTMLInputElement>('[name="company"]')?.value) return;
-  const status =
-    form.querySelector<HTMLElement>('[data-status]') ??
-    form.parentElement?.querySelector<HTMLElement>('[data-status]') ??
-    null;
-  const endpoint = form.action;
-  if (placeholderEndpoint(endpoint) || form.dataset.placeholder === 'true') {
+  const status = form.querySelector<HTMLElement>('[data-status]');
+  const honeypot = form.querySelector<HTMLInputElement>('input.honeypot');
+
+  // Bot filled the invisible field: drop the submission silently.
+  if (honeypot?.value) {
+    event.preventDefault();
+    return;
+  }
+  if (form.dataset.placeholder === 'true' || placeholderEndpoint(form.getAttribute('action') ?? '')) {
+    event.preventDefault();
     if (status) status.textContent = 'Coming soon. This signup is not connected yet.';
     return;
   }
-  try {
-    await fetch(endpoint, { method: 'POST', body: new FormData(form) });
+  // Connected: let the browser submit natively into the hidden iframe (the provider does not allow reading the response).
+  window.setTimeout(() => {
     track('generate_lead', { method: form.dataset.lead || 'signup' });
-    if (status) status.textContent = 'Thanks. The extra prompts are below.';
+    if (status) status.textContent = form.dataset.success || 'Thanks. Check your inbox to confirm your signup.';
     if (form.dataset.unlock === 'true') revealLockedPrompts();
     form.reset();
-  } catch {
-    if (status) status.textContent = 'Something went wrong. Email support@aipromptagent.ai.';
-  }
+  }, 0);
 });
 
 function revealLockedPrompts() {

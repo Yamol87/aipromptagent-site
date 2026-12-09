@@ -1,9 +1,11 @@
 ---
+import { isSignupConnected } from '../config/forms';
 import Base from '../layouts/Base.astro';
 import { siteConfig } from '../config/site';
 ---
 
 <Base
+  noindex
   title="Privacy Policy | AI Prompt Agent"
   description="Placeholder privacy policy for AI Prompt Agent. Not legal advice. TODO before launch."
   crumbs={[
@@ -22,7 +24,9 @@ import { siteConfig } from '../config/site';
       </p>
       <h2>Email</h2>
       <p>
-        If you use the newsletter or free-prompt form, your email is sent to the signup endpoint configured for this site, so we can send prompt updates. You can unsubscribe at any time. Until that endpoint is connected, the form does not transmit your address.
+        {isSignupConnected()
+          ? 'If you use the newsletter or free-prompt form, your email address is sent to Brevo, our email service provider, so we can send you the free prompts and occasional updates. We use double opt-in: you only join the list after you click the confirmation link in the email we send you. You can unsubscribe at any time with the link in every email, or by writing to us.'
+          : 'If you use the newsletter or free-prompt form, your email is sent to our email service provider so we can send you the free prompts and occasional updates. You can unsubscribe at any time. Until that service is connected, the form does not transmit your address.'}
       </p>
       <h2>Analytics</h2>
       <p>
