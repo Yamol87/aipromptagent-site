@@ -1,0 +1,56 @@
+---
+/**
+ * "Try a prompt": fill three blanks of a real Basic-pack prompt and watch the
+ * finished prompt update live. Works without JS (shows the template with blanks).
+ */
+import { examplesFor, getProduct } from '../data/catalog';
+import { highlightPrompt } from '../lib/text';
+
+const example = examplesFor('basic-prompt-pack').find((item) => item.id === 'basic-prompt-pack-quote-follow-up-email');
+if (!example) throw new Error('PromptDemo: sample prompt basic-prompt-pack-quote-follow-up-email not found');
+const pack = getProduct(example.packSlug);
+
+const fields = [
+  { key: 'SERVICE', label: 'What you quoted for', value: 'a logo set' },
+  { key: 'BUSINESS NAME', label: 'Your business name', value: 'Northline Studio' },
+  { key: 'AMOUNT', label: 'Quote amount', value: '$480' },
+];
+
+function escapeHtml(text: string) {
+  return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+// Server render: blanks pre-filled with the sample values, remaining blanks highlighted.
+let filled = highlightPrompt(example.body);
+for (const field of fields) {
+  filled = filled.split(`<span class="ph">[${field.key}]</span>`).join(
+    `<mark class="fill" data-slot="${field.key}">${escapeHtml(field.value)}</mark>`,
+  );
+}
+let plain = example.body;
+for (const field of fields) plain = plain.split(`[${field.key}]`).join(field.value);
+---
+
+<div class="demo" data-prompt-demo data-template={encodeURIComponent(example.body)}>
+  <form class="demo-fields" aria-labelledby="demo-title" onsubmit="return false">
+    <p class="eyebrow">Fill the blanks</p>
+    {fields.map((field) => (
+      <label class="demo-field">
+        <span>{field.label} <code>[{field.key}]</code></span>
+        <input type="text" name={field.key} value={field.value} maxlength="60" autocomplete="off" data-slot-input={field.key} />
+      </label>
+    ))}
+    <p class="demo-hint">One blank, <span class="ph">[ONE DIFFERENCE]</span>, is left for you, just like in the pack.</p>
+  </form>
+  <article class="demo-output prompt-card">
+    <div class="prompt-top">
+      <div>
+        <p class="prompt-kicker"><a href={`/packs/${pack.slug}/`}>{pack.name}</a></p>
+        <p class="prompt-title">{example.title}</p>
+      </div>
+      <button class="copy-btn" type="button" data-copy={encodeURIComponent(plain)} data-demo-copy>Copy</button>
+    </div>
+    <pre class="prompt-body" data-demo-output set:html={filled} />
+    <p class="prompt-more"><a href={`/packs/${pack.slug}/`}>{pack.promptCount} prompts like this in the {pack.name}</a></p>
+  </article>
+</div>

@@ -1,0 +1,56 @@
+---
+import { promoVideo } from '../config/media';
+import { formatUsd, getProduct } from '../data/catalog';
+
+const tiers = promoVideo.tiers.map((slug) => getProduct(slug));
+const { landscape, portrait } = promoVideo;
+---
+
+{promoVideo.enabled && (
+  <section class="section promo" id="see-it-in-action" aria-labelledby="promo-title">
+    <div class="wrap">
+      <div class="section-head promo-head" data-reveal>
+        <p class="eyebrow">{promoVideo.eyebrow}</p>
+        <h2 id="promo-title">{promoVideo.title}</h2>
+        <p>{promoVideo.body}</p>
+      </div>
+      <div class="promo-frame" data-reveal>
+        <div class="promo-glow" aria-hidden="true"></div>
+        <div class="promo-media">
+          <picture>
+            <source media={promoVideo.mobileQuery} srcset={portrait.poster} width={portrait.width} height={portrait.height} />
+            <img src={landscape.poster} alt="" width={landscape.width} height={landscape.height} loading="lazy" decoding="async" />
+          </picture>
+          <video
+            class="promo-video"
+            data-lazy-video
+            data-src={landscape.src}
+            data-src-mobile={portrait.src}
+            data-mobile-query={promoVideo.mobileQuery}
+            muted
+            loop
+            playsinline
+            controls
+            preload="none"
+            aria-label={promoVideo.label}
+          >
+            <a href={landscape.src}>Download the promo video (MP4)</a>
+          </video>
+        </div>
+      </div>
+      <div class="promo-cta" data-reveal>
+        <p class="promo-cta-lead">Get the dashboard kit that builds it:</p>
+        <ul class="promo-tiers">
+          {tiers.map((tier) => (
+            <li>
+              <a class="btn btn-ghost" href={`/packs/${tier.slug}/`}>
+                {tier.name.replace('AI Command Center — ', '').replace('AI Command Center ', '')} · {formatUsd(tier.checkoutPrice)}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p class="promo-more"><a class="text-link" href="/shop/#tools">See all Command Center kits</a></p>
+      </div>
+    </div>
+  </section>
+)}
