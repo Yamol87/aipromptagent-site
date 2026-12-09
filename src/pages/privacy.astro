@@ -1,7 +1,9 @@
 ---
 import { isSignupConnected } from '../config/forms';
 import Base from '../layouts/Base.astro';
-import { siteConfig } from '../config/site';
+import { gaMeasurementId, siteConfig } from '../config/site';
+
+const gaId = gaMeasurementId();
 ---
 
 <Base
@@ -30,9 +32,32 @@ import { siteConfig } from '../config/site';
       </p>
       <h2>Analytics</h2>
       <p>
-        {siteConfig.ga4.enabled
-          ? `This site loads Google Analytics 4 (${siteConfig.ga4.measurementId}) to understand which pages are used. You can block it with your browser.`
-          : 'Analytics is currently turned off in the site config.'}
+        {gaId
+          ? `This site can use Google Analytics 4 (${gaId}) to understand which pages are used. It is off by default: Google Analytics is not loaded, and no analytics data is sent to Google, unless you click Accept in the cookie banner.`
+          : 'Analytics is turned off. This site does not load Google Analytics or any other analytics script.'}
+      </p>
+      <h2 id="cookies">Cookies</h2>
+      {gaId ? (
+        <>
+          <p>
+            This site has no customer accounts, no login cookies and no advertising cookies. The only cookies it can set are Google Analytics cookies (names starting with <code>_ga</code>), and only if you accept them.
+          </p>
+          <ul>
+            <li><strong>Before you choose:</strong> nothing is loaded from Google and no analytics cookies are set. We use Google Consent Mode v2 with every storage type set to denied by default.</li>
+            <li><strong>If you click Accept:</strong> Google Analytics 4 loads and sets its first-party analytics cookies on aipromptagent.ai to count visits.</li>
+            <li><strong>If you click Reject:</strong> Google Analytics is never loaded, and any <code>_ga</code> cookies already set are removed.</li>
+            <li><strong>Your choice is remembered</strong> in your browser's local storage (key <code>aip-consent</code>), which is not a cookie and is never sent to us. Clear your browser data to be asked again.</li>
+            <li><strong>Change your mind any time</strong> with the Cookie settings link in the footer of every page.</li>
+          </ul>
+          <p><button type="button" class="btn btn-ghost" data-cookie-settings>Open cookie settings</button></p>
+        </>
+      ) : (
+        <p>
+          This site does not set tracking, advertising or analytics cookies, and it has no customer accounts or login cookies.
+        </p>
+      )}
+      <p>
+        When you click a buy button you go to Stripe's hosted checkout on Stripe's own domain (stripe.com). Stripe sets its own cookies there for payment processing and fraud prevention; those are covered by Stripe's privacy and cookie policies, not by this site.
       </p>
       <h2>Contact</h2>
       <p>
