@@ -1,6 +1,6 @@
 export const home = {
   eyebrow: 'Prompt packs',
-  headline: 'Prompts that make AI do real work.',
+  headline: 'AI Prompt Packs that make AI do real work.',
   subheadline:
     'Copy-paste prompt packs for ChatGPT, Claude and Gemini. Fill in the blanks, paste, and get a usable first draft in minutes.',
   trust: 'Instant download · One-time payment · No subscription',
