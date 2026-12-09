@@ -1,0 +1,149 @@
+[
+  {
+    "id": "basic-prompt-pack-side-hustle-shortlist",
+    "packSlug": "basic-prompt-pack",
+    "title": "Side-hustle shortlist",
+    "result": "A ranked list of 5 side hustles matched to your skills, time and budget, each with who pays, how to find the first customer, startup cost and a first action for this week.",
+    "body": "Act as a practical business advisor. I have [HOURS PER WEEK] hours per week, [BUDGET] to spend, and these skills: [YOUR SKILLS]. I live in [CITY/COUNTRY].\n\nSuggest 5 side hustles I could start within 30 days. For each one give me:\n1. Who pays and why\n2. How to find the first customer\n3. Startup cost (realistic range)\n4. The one action to take this week\n\nRank them by speed to first dollar and explain the ranking in one sentence each. Be realistic: do not promise income, and flag anything that needs a license or permit."
+  },
+  {
+    "id": "basic-prompt-pack-short-video-hooks",
+    "packSlug": "basic-prompt-pack",
+    "title": "Short-video hooks",
+    "result": "15 scroll-stopping opening lines in five styles, plus 30-second beat-by-beat script outlines for the three strongest.",
+    "body": "Write 15 short-video hooks (12 words or fewer) about [TOPIC] for [AUDIENCE] on [TIKTOK/REELS/SHORTS].\n\nUse five styles, three hooks each: curiosity gap, contrarian take, numbered list, common-mistake warning, before/after.\n\nThen pick the 3 strongest and write a 30-second script outline for each: hook (0-3s), setup, payoff, call to action. Keep the tone [CASUAL/EXPERT/FUNNY] and use plain words a beginner understands."
+  },
+  {
+    "id": "basic-prompt-pack-quote-follow-up-email",
+    "packSlug": "basic-prompt-pack",
+    "title": "Quote follow-up email",
+    "result": "A short, friendly follow-up email that restates the value, removes friction and ends with one clear question, plus two alternative subject lines.",
+    "body": "Write a follow-up email to a potential customer who asked for a quote for [SERVICE] 3 days ago and has not replied.\n\nContext: my business is [BUSINESS NAME], quote amount [AMOUNT], what makes us different: [ONE DIFFERENCE].\n\nRules: under 120 words, friendly and not pushy, no guilt-tripping, restate the main benefit in one sentence, make it easy to say yes or no, end with one question. Give 2 alternative subject lines."
+  },
+  {
+    "id": "etsy-shopify-seller-prompt-pack-listing-title-and-13-tags",
+    "packSlug": "etsy-shopify-seller-prompt-pack",
+    "title": "Listing title and 13 tags",
+    "result": "Three title options (max 140 characters) and 13 tags of 20 characters or fewer, grouped by buyer intent.",
+    "body": "You are an Etsy SEO specialist. Write listing copy for this product:\nProduct: [PRODUCT TYPE AND MATERIAL]\nStyle: [STYLE]\nMain buyer and occasion: [BUYER / OCCASION]\nKeywords I already target: [KEYWORDS]\n\nGive me:\n1. Three title options (max 140 characters), with the strongest keywords in the first 40 characters\n2. Exactly 13 tags, each 20 characters or fewer, as multi-word phrases a real buyer would search\n3. A one-line note on why each title works\n\nDo not use trademarked brand names or claims I cannot back up (e.g. 'best', 'guaranteed')."
+  },
+  {
+    "id": "etsy-shopify-seller-prompt-pack-product-description-that-sells",
+    "packSlug": "etsy-shopify-seller-prompt-pack",
+    "title": "Product description that sells",
+    "result": "A scannable product description: opening hook, benefits, materials and size details, care and shipping notes.",
+    "body": "Write a product description for [PRODUCT NAME] for my [ETSY/SHOPIFY] shop.\n\nFacts: materials [MATERIALS], size [SIZE], made by [HAND/PRINT-ON-DEMAND], production time [DAYS], shipping [DETAILS].\nIdeal buyer: [BUYER]. Mood: [MOOD].\n\nStructure: a one-sentence hook, 4 benefit bullets (benefit first, detail second), a short 'details' block, care instructions, and a 2-sentence closing with a gentle call to action. Keep it under 180 words. Use only the facts I gave you."
+  },
+  {
+    "id": "etsy-shopify-seller-prompt-pack-calm-reply-to-a-negative-review",
+    "packSlug": "etsy-shopify-seller-prompt-pack",
+    "title": "Calm reply to a negative review",
+    "result": "A short, professional public reply that takes ownership, offers a fix and keeps the tone warm.",
+    "body": "A customer left a [1-3] star review on my shop: '[PASTE REVIEW]'.\nWhat actually happened: [YOUR VERSION OF EVENTS].\nWhat I can offer: [REPLACEMENT / REFUND / NOTHING].\n\nWrite a public reply under 90 words that thanks them, acknowledges their experience without blaming them, states the fix in one sentence and invites them to contact me through messages. Then write a private follow-up message of under 80 words. Tone: warm and professional. Do not admit liability beyond what I told you."
+  },
+  {
+    "id": "mega-prompt-pack-content-repurposing-engine",
+    "packSlug": "mega-prompt-pack",
+    "title": "Content repurposing engine",
+    "result": "From one article or transcript: an X thread, a LinkedIn post, three 30-second video scripts, a newsletter intro and five quotable lines.",
+    "body": "Here is my source content:\n\n[PASTE ARTICLE, TRANSCRIPT OR NOTES]\n\nRepurpose it into:\n1. An X thread (8 posts, first post is the hook)\n2. One LinkedIn post (under 200 words)\n3. Three 30-second short-video scripts with on-screen text\n4. A newsletter intro paragraph\n5. Five quotable one-liners\n\nVoice: [VOICE NOTES, e.g. direct, dry humor, no emojis]. Use only facts that are in the source. If something needs a number or example I did not give you, mark it [ADD DETAIL]."
+  },
+  {
+    "id": "mega-prompt-pack-meta-ad-variations-with-a-test-plan",
+    "packSlug": "mega-prompt-pack",
+    "title": "Meta ad variations with a test plan",
+    "result": "Six ad variants across three angles (primary text, headline, description), who each angle suits and a simple A/B test plan.",
+    "body": "Write 6 Meta ad variations for [PRODUCT] priced at [PRICE], aimed at [AUDIENCE].\n\nUse 3 angles, 2 variations each: (1) the pain it removes, (2) the result it gives, (3) the objection it answers: [OBJECTION].\nFor each variation: primary text (max 125 characters before the fold), headline (max 40 characters), description (max 30 characters).\n\nAfter the ads, give a simple test plan: which 2 variations to run first, what to change one at a time, and what result to look at before deciding. No fake urgency, no invented testimonials."
+  },
+  {
+    "id": "mega-prompt-pack-seo-content-brief-us",
+    "packSlug": "mega-prompt-pack",
+    "title": "SEO content brief (US)",
+    "result": "A ready-to-write brief: search intent, three title tags, H2/H3 outline, questions to answer, internal link ideas and a meta description.",
+    "body": "Create an SEO content brief for the keyword '[KEYWORD]' for readers in the United States.\n\nInclude:\n- Search intent (informational, commercial, transactional) and what the reader wants after reading\n- 3 title tag options (under 60 characters)\n- Meta description (under 155 characters)\n- H2/H3 outline with a one-line note under each heading\n- 8 questions readers ask (People Also Ask style) to answer in the article\n- Internal link ideas for [MY SITE / PAGES]\n- An experience-and-expertise checklist: what first-hand detail I should add\n\nDo not invent statistics or cite sources you cannot name."
+  },
+  {
+    "id": "photo-to-video-prompt-pack-product-orbit",
+    "packSlug": "photo-to-video-prompt-pack",
+    "title": "Product orbit",
+    "result": "A 5-second clip where the camera slowly orbits your product while light glides across its surface. The product stays sharp and rigid.",
+    "body": "Animate this product photo of [PRODUCT] on [SURFACE]. Camera: slow 90-degree orbit to the right at product height, smooth and steady. Motion: only the camera and the light move; a soft highlight glides across the product surface from left to right. The product stays rigid, sharp and unchanged. Background stays calm with a gentle depth-of-field shift. Duration 5 seconds, 9:16.\nNegative prompt: warping, melting, extra objects, text changes, flicker, shaky camera."
+  },
+  {
+    "id": "photo-to-video-prompt-pack-room-walkthrough",
+    "packSlug": "photo-to-video-prompt-pack",
+    "title": "Room walkthrough",
+    "result": "A slow dolly-in on a single interior photo with straight lines held, soft curtain movement and natural window light.",
+    "body": "Animate this interior photo of a [ROOM TYPE]. Camera: slow dolly-in at eye level, 5 to 8 percent forward travel, perfectly level. Motion: light curtain movement near the window, subtle shifts in daylight, dust-free and calm. Straight walls, door frames and furniture edges must stay straight and fixed. No people appear. Duration 6 seconds, 16:9.\nNegative prompt: warped walls, moving furniture, new objects, people, flicker."
+  },
+  {
+    "id": "photo-to-video-prompt-pack-coffee-steam-loop",
+    "packSlug": "photo-to-video-prompt-pack",
+    "title": "Coffee steam loop",
+    "result": "A seamless 5-second loop with rising steam and a gentle macro push-in, ready for a menu board or Reel.",
+    "body": "Animate this photo of [DRINK OR DISH] on [TABLE SETTING]. Camera: very slow macro push-in, then settle, designed to loop. Motion: soft steam rising and curling, a slight shimmer on the surface, background lights gently breathing. Food and cup stay perfectly still and sharp. Start and end frames should match for a seamless loop. Duration 5 seconds, 9:16.\nNegative prompt: extra steam clouds, shape changes, garbled text on cup, jump at loop point."
+  },
+  {
+    "id": "pro-prompt-pack-linkedin-outreach-three-angles",
+    "packSlug": "pro-prompt-pack",
+    "title": "LinkedIn outreach, three angles",
+    "result": "Three connection-request notes under 280 characters, each testing a different angle (problem, outcome, peer), plus one follow-up DM.",
+    "body": "You are a senior B2B copywriter. Write 3 LinkedIn connection-request notes (each under 280 characters) and one follow-up DM for [PROSPECT ROLE] at a [COMPANY TYPE] company.\n\nMy offer: [OFFER IN ONE SENTENCE]\nProof I can truthfully reference: [PROOF OR 'none yet']\nSpecific detail about them: [RECENT POST / ROLE CHANGE / COMPANY NEWS]\n\nRules: mention the specific detail, no flattery, no 'quick call' or 'pick your brain', end with one low-friction question. Make each note test a different angle: (1) the problem, (2) the outcome, (3) a peer comparison. If I have no proof, do not invent any."
+  },
+  {
+    "id": "pro-prompt-pack-4-email-sales-sequence",
+    "packSlug": "pro-prompt-pack",
+    "title": "4-email sales sequence",
+    "result": "A four-email sequence (intro, value, objection handler, last call) with subject lines and send timing.",
+    "body": "Write a 4-email sales sequence for [PRODUCT/SERVICE] aimed at [BUYER ROLE] who has just [TRIGGER, e.g. downloaded a guide / requested a demo].\n\nEmail 1 (day 0): welcome and one clear next step.\nEmail 2 (day 2): a useful tip tied to their problem: [PROBLEM].\nEmail 3 (day 4): address the top objection: [OBJECTION], honestly and without pressure.\nEmail 4 (day 7): last call with a simple deadline or next step.\n\nFor each email give 2 subject lines, a body under 130 words, and one CTA. Tone: [TONE]. Do not invent statistics, testimonials or guarantees; use [ADD PROOF] where proof would help."
+  },
+  {
+    "id": "pro-prompt-pack-landing-page-draft",
+    "packSlug": "pro-prompt-pack",
+    "title": "Landing page draft",
+    "result": "A complete landing page draft: 5 headline options, subheadline, problem, solution, three benefits, FAQ and CTA, with placeholders where real proof belongs.",
+    "body": "Write a landing page for [PRODUCT] aimed at [AUDIENCE] in the US.\n\nStructure: 5 headline options (max 8 words), subheadline, the problem in 3 sentences, the solution in 3 sentences, 3 benefits (each as benefit first, feature second), a 'who it is for / not for' block, 4 FAQs that answer real objections, and a closing CTA.\n\nPrice: [PRICE]. Delivery: [HOW IT IS DELIVERED].\nConstraints: plain, confident language; no hype words; no invented numbers, reviews or logos. Wherever proof would normally go, insert [ADD PROOF]."
+  },
+  {
+    "id": "real-estate-agent-prompt-pack-listing-description",
+    "packSlug": "real-estate-agent-prompt-pack",
+    "title": "Listing description",
+    "result": "A 150-word MLS-ready description with a strong opening, feature highlights and a compliance-aware tone.",
+    "body": "Write an MLS listing description (max 150 words) for this property.\n\nAddress area: [NEIGHBORHOOD]\nType: [HOME TYPE], [BEDS] bed / [BATHS] bath, [SQ FT] sq ft\nKey features: [FEATURES]\nRecent updates: [UPDATES]\nNearby: [LANDMARKS, only verifiable facts]\n\nOpen with the single most compelling feature. Use concrete details over adjectives. Follow Fair Housing guidelines: do not describe the type of person who should live here and do not mention race, religion, family status, disability or similar. Then give 3 social caption versions of the same listing."
+  },
+  {
+    "id": "real-estate-agent-prompt-pack-expired-listing-outreach",
+    "packSlug": "real-estate-agent-prompt-pack",
+    "title": "Expired-listing outreach",
+    "result": "A respectful first-touch email and a follow-up text that offer a fresh plan rather than criticizing the previous agent.",
+    "body": "Write a first-touch email and a follow-up text to a homeowner whose listing at [ADDRESS AREA] expired on [DATE].\n\nMy approach: [WHAT I WOULD DO DIFFERENTLY, e.g. pricing review, new photos, targeted marketing].\nMy relevant experience: [TRUE FACTS ONLY].\n\nRules: respectful and empathetic, do not criticize the previous agent, do not promise a sale price or timeline, one clear next step (a 15-minute market review). Email under 130 words, text under 40 words. Include my brokerage disclaimer placeholder [BROKERAGE DISCLAIMER]."
+  },
+  {
+    "id": "real-estate-agent-prompt-pack-open-house-follow-up-sequence",
+    "packSlug": "real-estate-agent-prompt-pack",
+    "title": "Open-house follow-up sequence",
+    "result": "A same-day thank-you, a day-3 value email and a day-7 check-in, each short and personal.",
+    "body": "Write a 3-message follow-up sequence for visitors who attended my open house at [PROPERTY TYPE] in [NEIGHBORHOOD].\n\nMessage 1 (same day, text): thanks and one question about what they liked.\nMessage 2 (day 3, email): a useful local market note about [TOPIC] and an offer to send similar homes in [PRICE RANGE].\nMessage 3 (day 7, email): a gentle check-in with an easy way to say 'not now'.\n\nTone: warm and professional. Each under 90 words. Do not pressure, do not state market predictions as facts."
+  },
+  {
+    "id": "ugc-creator-prompt-pack-30-second-ugc-script",
+    "packSlug": "ugc-creator-prompt-pack",
+    "title": "30-second UGC script",
+    "result": "A shootable script with hook, problem, demo, proof placeholder and CTA, including shot notes and on-screen text.",
+    "body": "Write a 30-second UGC video script for [PRODUCT] by a creator who [HAS USED IT FOR X TIME / JUST TRIED IT].\n\nAudience: [AUDIENCE]. Main benefit: [BENEFIT]. Platform: [TIKTOK/REELS].\n\nFormat as a table with columns: time, what I say, what the camera shows, on-screen text. Include: hook (0-3s), problem, demo, one honest limitation (so it feels real), call to action. Natural spoken language, no ad-speak. Do not invent results; use [MY REAL RESULT] where I should add one."
+  },
+  {
+    "id": "ugc-creator-prompt-pack-brand-pitch-email",
+    "packSlug": "ugc-creator-prompt-pack",
+    "title": "Brand pitch email",
+    "result": "A concise pitch with a subject line, why you fit the brand, three concrete content ideas and a clear next step.",
+    "body": "Write a pitch email from me, a [NICHE] UGC creator, to the partnerships team at [BRAND].\n\nWhat I noticed about the brand: [SPECIFIC OBSERVATION].\nMy audience / content style: [DETAILS, only true facts].\nWhat I would deliver: [DELIVERABLES].\n\nInclude: a subject line under 50 characters, two sentences on why I fit, 3 specific content ideas for their product, my rate range [RATE or 'on request'], and one next step. Under 170 words. No fake metrics."
+  },
+  {
+    "id": "ugc-creator-prompt-pack-counter-offer-with-usage-rights",
+    "packSlug": "ugc-creator-prompt-pack",
+    "title": "Counter-offer with usage rights",
+    "result": "A polite counter that protects your rate and defines usage rights, duration and revisions.",
+    "body": "A brand offered me [OFFER] for [DELIVERABLES]. The deal includes [USAGE RIGHTS, e.g. paid ads for 12 months] and [REVISIONS].\nMy standard rate for this is [MY RATE] and I charge extra for [USAGE / EXCLUSIVITY / RUSH].\n\nWrite a polite email counter under 150 words. Keep the relationship warm, explain the rate in one sentence, propose a clear option A (their scope, my rate) and option B (reduced scope, their budget), and define usage duration, platforms and number of revisions. Add a short checklist of terms I should have in writing."
+  }
+]

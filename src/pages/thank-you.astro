@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import { siteConfig } from '../config/site';
+---
+
+<Base
+  title="Thank you | AI Prompt Agent"
+  description="Your payment went through. Check your email for the download link."
+  noindex
+>
+  <section class="page-intro">
+    <div class="wrap">
+      <p class="eyebrow">Order</p>
+      <h1>Thanks. Check your email for the download link.</h1>
+      <p class="lead">
+        The pack is on its way to the inbox you used at checkout. It is a PDF and a plain-text file. A Notion version is coming soon.
+      </p>
+      <p>
+        Didn’t get it after a few minutes? Check spam, then email
+        <a href={`mailto:${siteConfig.supportEmail}`}>{siteConfig.supportEmail}</a>.
+      </p>
+      <p><a class="btn btn-secondary" href="/shop/">Back to the packs</a></p>
+    </div>
+  </section>
+</Base>

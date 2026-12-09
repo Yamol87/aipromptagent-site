@@ -1,0 +1,146 @@
+---
+import Base from '../../layouts/Base.astro';
+import BuyButton from '../../components/BuyButton.astro';
+import Price from '../../components/Price.astro';
+import PromptCard from '../../components/PromptCard.astro';
+import { getPackCopy } from '../../data/pack-copy';
+import {
+  bundlePreviewExamples,
+  categoryLabel,
+  getProduct,
+  products,
+  relatedProducts,
+} from '../../data/catalog';
+import { productJsonLd } from '../../lib/seo';
+import { deliveryLine, languageLine, refundShort } from '../../data/policies';
+
+export function getStaticPaths() {
+  return products.map((product) => ({
+    params: { slug: product.slug },
+    props: { product },
+  }));
+}
+
+const { product } = Astro.props;
+const copy = getPackCopy(product.slug);
+const examples = bundlePreviewExamples(product);
+const included = product.includes.map((slug) => getProduct(slug));
+const related = relatedProducts(product);
+---
+
+<Base
+  title={product.seoTitle}
+  description={product.metaDescription}
+  image={product.ogPng}
+  ogType="product"
+  jsonLd={productJsonLd(product)}
+>
+  <article class="wrap pack-layout">
+    <div class="pack-cover">
+      <picture>
+        <source srcset={product.coverWebp} type="image/webp" />
+        <img
+          src={product.coverPng}
+          alt={`${product.name} cover`}
+          width="1200"
+          height="1200"
+          fetchpriority="high"
+        />
+      </picture>
+    </div>
+    <div>
+      <p class="crumbs">
+        <a href="/shop/">Shop</a> / {categoryLabel(product.category)}
+      </p>
+      <h1>{product.name}</h1>
+      <p class="lead">{product.tagline}</p>
+      <Price product={product} />
+      <p class="meta">
+        {product.promptCount != null ? `${product.promptCount} prompts. ` : 'Every current pack. '}
+        {deliveryLine} {languageLine}
+        {product.freeUpdates ? ' Free updates for 12 months.' : ''}
+      </p>
+      <div style="margin-top: 20px;">
+        <BuyButton product={product} />
+      </div>
+      <p class="checkout-note">{refundShort}</p>
+    </div>
+  </article>
+
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <h2>Who it’s for</h2>
+        <ul class="list">
+          {copy.audience.map((item) => <li>{item}</li>)}
+        </ul>
+      </div>
+      <div>
+        <h2>What’s inside</h2>
+        <ul class="list">
+          {copy.includes.map((item) => <li>{item}</li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  {included.length > 0 && (
+    <section class="section" style="padding-top: 0;">
+      <div class="wrap">
+        <h2>Included packs</h2>
+        <ul class="list">
+          {included.map((item) => (
+            <li>
+              <a href={`/packs/${item.slug}/`}>{item.name}</a>
+              {item.promptCount != null ? ` (${item.promptCount} prompts)` : ''}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  <section class="section" style="padding-top: 0;">
+    <div class="wrap">
+      <h2>How to use</h2>
+      <ol class="list">
+        {copy.steps.map((step) => <li>{step}</li>)}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0;">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Free preview</h2>
+        <p>Three prompts you can copy and use before you buy.</p>
+      </div>
+      <div class="prompt-stack">
+        {examples.map((example) => <PromptCard example={example} showResult />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0;">
+    <div class="wrap narrow">
+      <h2>Before you buy</h2>
+      <ul class="list">
+        {copy.finePrint.map((item) => <li>{item}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0;">
+    <div class="wrap">
+      <h2>More packs</h2>
+      <div class="related">
+        {related.map((item) => (
+          <a class="category-tile" href={`/packs/${item.slug}/`}>
+            <h3>{item.name}</h3>
+            <p>{item.tagline}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

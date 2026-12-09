@@ -1,0 +1,30 @@
+---
+import type { CatalogProduct } from '../data/catalog';
+
+interface Props {
+  product: CatalogProduct;
+  block?: boolean;
+  quiet?: boolean;
+}
+
+const { product, block = false, quiet = false } = Astro.props;
+const className = `btn btn-primary${block ? ' block' : ''}`;
+---
+
+{product.checkoutReady ? (
+  <a class={className} href={product.stripePaymentLink}>
+    {product.cta}
+  </a>
+) : (
+  <button class={`${className} is-disabled`} type="button" disabled>
+    <span>{product.cta}</span>
+    <span class="btn-flag">Coming soon</span>
+  </button>
+)}
+{!quiet && (
+  <p class="checkout-note">
+    {product.checkoutReady
+      ? 'Secure checkout by Stripe.'
+      : 'Checkout is not connected yet. The Stripe Payment Link for this pack is still a placeholder.'}
+  </p>
+)}

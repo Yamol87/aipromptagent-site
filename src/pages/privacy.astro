@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import { siteConfig } from '../config/site';
+---
+
+<Base
+  title="Privacy Policy | AI Prompt Agent"
+  description="Placeholder privacy policy for AI Prompt Agent. Not legal advice. TODO before launch."
+>
+  <article class="page-intro">
+    <div class="wrap prose">
+      <p class="todo-banner">TODO: legal review before launch. This page is placeholder text, not legal advice.</p>
+      <h1>Privacy Policy</h1>
+      <p>Last updated: placeholder. The site does not create customer accounts.</p>
+      <h2>Payments</h2>
+      <p>
+        Stripe processes checkout. Card details are entered on Stripe, not on this site. We receive what Stripe shares with the seller, such as the email used for the download.
+      </p>
+      <h2>Email</h2>
+      <p>
+        If you use the newsletter or free-prompt form, your email is sent to the signup endpoint configured for this site, so we can send prompt updates. You can unsubscribe at any time. Until that endpoint is connected, the form does not transmit your address.
+      </p>
+      <h2>Analytics</h2>
+      <p>
+        {siteConfig.ga4.enabled
+          ? `This site loads Google Analytics 4 (${siteConfig.ga4.measurementId}) to understand which pages are used. You can block it with your browser.`
+          : 'Analytics is currently turned off in the site config.'}
+      </p>
+      <h2>Contact</h2>
+      <p>
+        Email <a href={`mailto:${siteConfig.supportEmail}`}>{siteConfig.supportEmail}</a>.
+        Operator legal name, address and any state privacy disclosures: TODO.
+      </p>
+    </div>
+  </article>
+</Base>
