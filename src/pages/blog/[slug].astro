@@ -1,16 +1,19 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import Price from '../../components/Price.astro';
+import { products } from '../../data/catalog';
+import { blogPostingJsonLd, faqFromMarkdown, faqJsonLd } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
   return posts.map((post) => ({
     params: { slug: post.id },
-    props: { post },
+    props: { post, all: posts },
   }));
 }
 
-const { post } = Astro.props;
+const { post, all } = Astro.props;
 const { Content } = await render(post);
 const date = post.data.pubDate.toLocaleDateString('en-US', {
   year: 'numeric',
@@ -18,12 +21,33 @@ const date = post.data.pubDate.toLocaleDateString('en-US', {
   day: 'numeric',
   timeZone: 'UTC',
 });
+const pack = post.data.packSlug ? products.find((item) => item.slug === post.data.packSlug) : undefined;
+const related = post.data.related
+  .map((slug) => all.find((item) => item.id === slug))
+  .filter((item): item is NonNullable<typeof item> => Boolean(item));
+const faq = faqFromMarkdown(post.body);
+const keywords = [post.data.targetKeyword, ...post.data.secondaryKeywords].filter(
+  (item): item is string => Boolean(item),
+);
+const jsonLd = [
+  blogPostingJsonLd({
+    slug: post.id,
+    title: post.data.title,
+    description: post.data.description,
+    published: post.data.pubDate,
+    modified: post.data.updatedDate,
+    keywords,
+  }),
+  ...(faq.length > 0 ? [faqJsonLd(faq)] : []),
+];
 ---
 
 <Base
-  title={`${post.data.title} | AI Prompt Agent`}
+  title={post.data.seoTitle ?? `${post.data.title} | AI Prompt Agent`}
   description={post.data.description}
   ogType="article"
+  article={{ published: post.data.pubDate, modified: post.data.updatedDate }}
+  jsonLd={jsonLd}
   crumbs={[
     { name: 'Home', path: '/' },
     { name: 'Blog', path: '/blog/' },
@@ -36,6 +60,25 @@ const date = post.data.pubDate.toLocaleDateString('en-US', {
       <h1>{post.data.title}</h1>
       <p class="meta"><time datetime={post.data.pubDate.toISOString().slice(0, 10)}>{date}</time></p>
       <Content />
+      {pack && (
+        <aside class="post-cta" aria-label="Related prompt pack">
+          <h2>{pack.name}</h2>
+          <p>{pack.tagline}</p>
+          <Price product={pack} />
+          <p><a class="btn btn-primary" href={`/packs/${pack.slug}/`}>See the {pack.type === 'bundle' ? 'bundle' : 'pack'}</a></p>
+        </aside>
+      )}
+      {related.length > 0 && (
+        <section aria-label="Related guides">
+          <h2>Related guides</h2>
+          <ul class="list">
+            {related.map((item) => (
+              <li><a href={`/blog/${item.id}/`}>{item.data.title}</a></li>
+            ))}
+            <li><a href="/free-prompts/">Free ChatGPT prompts to try</a></li>
+          </ul>
+        </section>
+      )}
     </div>
   </article>
 </Base>
