@@ -1,6 +1,6 @@
 ---
 title: Fill in the blanks, then edit the draft
-description: A simple way to use a prompt pack. Pick one job, replace the brackets, paste, and edit before you publish.
+description: A simple way to use AI prompts from a prompt pack. Pick one job, replace the brackets, paste into ChatGPT, and edit before you publish.
 pubDate: 2026-12-01
 ---
 

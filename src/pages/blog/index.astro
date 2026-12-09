@@ -8,8 +8,12 @@ const posts = (await getCollection('blog')).sort(
 ---
 
 <Base
-  title="Blog | AI Prompt Agent"
-  description="Short notes on how to use prompt packs: fill in the blanks, paste, and edit the draft before you publish."
+  title="How to Use AI Prompts | AI Prompt Agent"
+  description="Notes on using AI prompt packs: fill in the blanks, paste into ChatGPT, and edit the draft before you publish."
+  crumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Blog', path: '/blog/' },
+  ]}
 >
   <section class="page-intro">
     <div class="wrap">

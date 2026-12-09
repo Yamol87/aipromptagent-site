@@ -22,6 +22,8 @@ export function productJsonLd(product: CatalogProduct): Record<string, unknown> 
     description: product.shortDescription,
     image: [absoluteUrl(product.ogPng), absoluteUrl(product.coverPng)],
     sku: product.slug,
+    inLanguage: siteConfig.locale,
+    url: absoluteUrl(`/packs/${product.slug}/`),
     brand: { '@type': 'Brand', name: siteConfig.name },
     offers: offer,
   };
@@ -57,9 +59,37 @@ export function organizationJsonLd(): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': `${siteConfig.url}/#organization`,
     name: siteConfig.name,
     url: siteConfig.url,
     email: siteConfig.supportEmail,
     logo: absoluteUrl('/icon-512.png'),
+    areaServed: 'US',
+  };
+}
+
+export function websiteJsonLd(): Record<string, unknown> {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${siteConfig.url}/#website`,
+    name: siteConfig.name,
+    url: siteConfig.url,
+    inLanguage: siteConfig.locale,
+    description: siteConfig.description,
+    publisher: { '@id': `${siteConfig.url}/#organization` },
+  };
+}
+
+export function breadcrumbJsonLd(items: { name: string; path: string }[]): Record<string, unknown> {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.name,
+      item: absoluteUrl(item.path),
+    })),
   };
 }
