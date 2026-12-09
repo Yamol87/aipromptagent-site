@@ -5,7 +5,8 @@ import '@fontsource/inter/latin-600.css';
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { siteConfig } from '../config/site';
+import ConsentBanner from '../components/ConsentBanner.astro';
+import { gaMeasurementId, siteConfig } from '../config/site';
 import { absoluteUrl, defaultOg } from '../data/catalog';
 import { breadcrumbJsonLd } from '../lib/seo';
 
@@ -20,6 +21,10 @@ interface Props {
   /** Blog posts: adds article:published_time / modified_time. */
   article?: { published: Date; modified?: Date };
   imageAlt?: string;
+  /** Homepage: transparent header laid over a full-bleed hero image. */
+  overlayHeader?: boolean;
+  /** Preload the LCP hero image (AVIF srcset). */
+  preloadImage?: { srcset: string; sizes: string; type: string };
 }
 
 const {
@@ -32,7 +37,10 @@ const {
   crumbs = [],
   article,
   imageAlt = 'AI Prompt Agent: AI prompt packs for ChatGPT, Claude and Gemini',
+  overlayHeader = false,
+  preloadImage,
 } = Astro.props;
+const gaId = gaMeasurementId();
 
 const canonical = absoluteUrl(Astro.url.pathname);
 const imageUrl = absoluteUrl(image);
@@ -47,6 +55,7 @@ const jsonLdBlocks = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -78,47 +87,51 @@ const jsonLdBlocks = [
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {preloadImage && (
+      <link rel="preload" as="image" type={preloadImage.type} imagesrcset={preloadImage.srcset} imagesizes={preloadImage.sizes} fetchpriority="high" />
+    )}
     {jsonLdBlocks.map((block) => (
       <script type="application/ld+json" set:html={JSON.stringify(block)} />
     ))}
     <script is:inline>
       window.aipQueue = window.aipQueue || [];
+      window.aipGaReady = false;
       window.aipTrack = function (name, params) {
-        if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+        if (window.aipGaReady && typeof window.gtag === 'function') window.gtag('event', name, params || {});
         else window.aipQueue.push([name, params || {}]);
       };
     </script>
-    {siteConfig.ga4.enabled && siteConfig.ga4.measurementId && (
-      <script is:inline define:vars={{ measurementId: siteConfig.ga4.measurementId }}>
-        window.addEventListener('load', function () {
-          var script = document.createElement('script');
-          script.async = true;
-          script.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
-          script.onload = function () {
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){window.dataLayer.push(arguments);}
-            window.gtag = gtag;
-            gtag('js', new Date());
-            gtag('config', measurementId);
-            var queued = window.aipQueue || [];
-            window.aipQueue = [];
-            queued.forEach(function (item) { gtag('event', item[0], item[1]); });
-          };
-          document.head.appendChild(script);
+    {gaId && (
+      <script is:inline>
+        /* Google Consent Mode v2: everything denied until the visitor accepts. gtag.js is NOT loaded here. */
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('consent', 'default', {
+          ad_storage: 'denied',
+          ad_user_data: 'denied',
+          ad_personalization: 'denied',
+          analytics_storage: 'denied',
+          functionality_storage: 'denied',
+          personalization_storage: 'denied',
+          security_storage: 'granted',
         });
+        window.gtag('set', 'ads_data_redaction', true);
       </script>
     )}
   </head>
-  <body>
+  <body class:list={[{ 'overlay-header': overlayHeader }]}>
     <a class="skip" href="#content">Skip to content</a>
     <Header />
     <main id="content">
       <slot />
     </main>
     <Footer />
+    {gaId && <ConsentBanner gaId={gaId} />}
     <p class="sr-only" aria-live="polite" id="copy-status"></p>
     <script>
       import '../scripts/site.ts';
+      import '../scripts/motion.ts';
+      import '../scripts/consent.ts';
     </script>
   </body>
 </html>

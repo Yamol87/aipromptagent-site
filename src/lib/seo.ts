@@ -1,3 +1,4 @@
+import { publishedSocialProfiles } from '../config/social';
 import type { CatalogProduct } from '../data/catalog';
 import { absoluteUrl } from '../data/catalog';
 import { siteConfig } from '../config/site';
@@ -99,6 +100,7 @@ export function organizationJsonLd(): Record<string, unknown> {
       availableLanguage: 'English',
     },
     areaServed: 'US',
+    ...(publishedSocialProfiles.length > 0 ? { sameAs: publishedSocialProfiles.map((profile) => profile.url) } : {}),
     knowsAbout: [
       'AI prompts',
       'ChatGPT prompts',

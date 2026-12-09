@@ -1,0 +1,34 @@
+---
+/**
+ * Full-bleed background image (AVIF + WebP, responsive). Decorative: alt is empty
+ * because the section's text carries the meaning.
+ */
+interface Props {
+  name: 'hero-earth' | 'dawn-orbit' | 'starfield';
+  eager?: boolean;
+  parallax?: number;
+  position?: string;
+}
+
+const { name, eager = false, parallax = 0.15, position = 'center' } = Astro.props;
+const widths = [768, 1280, 1920];
+const srcset = (ext: string) => widths.map((w) => `/images/space/${name}-${w}.${ext} ${w}w`).join(', ');
+---
+
+<div class="space-bg" aria-hidden="true">
+  <picture>
+    <source type="image/avif" srcset={srcset('avif')} sizes="100vw" />
+    <source type="image/webp" srcset={srcset('webp')} sizes="100vw" />
+    <img
+      src={`/images/space/${name}-1280.webp`}
+      alt=""
+      width="1920"
+      height="1080"
+      loading={eager ? 'eager' : 'lazy'}
+      fetchpriority={eager ? 'high' : 'auto'}
+      decoding={eager ? 'sync' : 'async'}
+      data-parallax={parallax}
+      style={`object-position: ${position};`}
+    />
+  </picture>
+</div>

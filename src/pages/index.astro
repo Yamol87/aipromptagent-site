@@ -9,34 +9,58 @@ import {
   categories,
   featuredProduct,
   formatUsd,
-  heroBackground,
   heroExamples,
   products,
 } from '../data/catalog';
 import BuyButton from '../components/BuyButton.astro';
+import SpaceImage from '../components/SpaceImage.astro';
+import PromptDemo from '../components/PromptDemo.astro';
+import PromoVideo from '../components/PromoVideo.astro';
 import { faqJsonLd, organizationJsonLd, websiteJsonLd } from '../lib/seo';
 import { refundShort } from '../data/policies';
 import { bestFor, jobs } from '../data/compare';
 import { highlightPrompt } from '../lib/text';
 
 const faqLd = faqJsonLd(faqs);
+const headlineWords = home.headline.split(' ');
 ---
 
 <Base
   title={siteConfig.title}
   description={siteConfig.description}
   jsonLd={[organizationJsonLd(), websiteJsonLd(), faqLd]}
+  overlayHeader
+  preloadImage={{
+    type: 'image/avif',
+    srcset: '/images/space/hero-earth-768.avif 768w, /images/space/hero-earth-1280.avif 1280w, /images/space/hero-earth-1920.avif 1920w',
+    sizes: '100vw',
+  }}
 >
-  <section class="hero">
-    <div class="hero-grid">
+  <section class="hero" aria-labelledby="hero-title">
+    <SpaceImage name="hero-earth" eager parallax={0.25} position="65% 70%" />
+    <canvas class="hero-stars" data-starfield aria-hidden="true"></canvas>
+    <svg class="hero-orbit" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="orbit-fade" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#8cb6ff" stop-opacity="0" />
+          <stop offset="0.55" stop-color="#8cb6ff" stop-opacity="0.55" />
+          <stop offset="1" stop-color="#ffffff" stop-opacity="0.15" />
+        </linearGradient>
+      </defs>
+      <path class="orbit-path" d="M -100 820 Q 800 380 1700 520" fill="none" stroke="url(#orbit-fade)" stroke-width="1" />
+      <path class="orbit-comet" d="M -100 820 Q 800 380 1700 520" fill="none" stroke="#cfe0ff" stroke-width="2" stroke-linecap="round" pathLength="1000" />
+    </svg>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
       <div class="hero-copy">
         <p class="eyebrow">{home.eyebrow}</p>
-        <hr class="rule" />
-        <h1>{home.headline}</h1>
+        <h1 id="hero-title" class="hero-title">{headlineWords.map((word, index) => (
+          <><span class="w" style={`--i:${index}`}>{word}</span>{index < headlineWords.length - 1 ? ' ' : ''}</>
+        ))}</h1>
         <p class="lead">{home.subheadline}</p>
         <div class="hero-actions">
           <BuyButton product={featuredProduct} quiet />
-          <a class="btn btn-secondary" href="#packs">{home.shopCta}</a>
+          <a class="btn btn-ghost" href="#packs">{home.shopCta}</a>
         </div>
         <div class="hero-notes">
           <p class="checkout-note">
@@ -44,21 +68,34 @@ const faqLd = faqJsonLd(faqs);
               ? 'Secure checkout by Stripe.'
               : 'Checkout is not connected yet. The Stripe Payment Link is still a placeholder.'}
           </p>
-          <p><a class="text-link" href="/free-prompts/">{home.freeCta}</a></p>
           <p class="trust">{home.trust}</p>
-          <p class="hero-note">{featuredProduct.name}. One-time payment.</p>
+          <p class="hero-note">{featuredProduct.name}. One-time payment. <a class="text-link" href="/free-prompts/">{home.freeCta}</a></p>
         </div>
       </div>
-      <div class="hero-samples">
-        <h2 class="sr-only">Sample prompts</h2>
-        <img
-          class="hero-art"
-          src={heroBackground.webp}
-          alt=""
-          width="1920"
-          height="1080"
-          decoding="async"
-        />
+    </div>
+    <a class="hero-scroll" href="#try" aria-label="Scroll to the prompt demo"><span aria-hidden="true"></span></a>
+  </section>
+
+  <PromoVideo />
+
+  <section class="section" id="try" aria-labelledby="demo-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Try a prompt</p>
+        <h2 id="demo-title">Fill in the blanks. Watch it become a real prompt.</h2>
+        <p>This is a real prompt from the Basic pack. Type your details, then copy it into ChatGPT, Claude or Gemini.</p>
+      </div>
+      <div class="demo-stage" data-reveal><PromptDemo /></div>
+    </div>
+  </section>
+
+  <section class="section section-tight" id="samples" aria-labelledby="samples-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2 id="samples-title">Sample prompts</h2>
+        <p>One prompt from each core pack. Copy any of them now.</p>
+      </div>
+      <div class="sample-grid" data-reveal>
         {heroExamples().map((example) => <PromptCard example={example} compact />)}
       </div>
     </div>
@@ -69,7 +106,7 @@ const faqLd = faqJsonLd(faqs);
       <p class="eyebrow">{home.sample.kicker}</p>
       <h2>One prompt, filled in.</h2>
       <p class="lead">{home.sample.disclaimer} {home.sample.tool}, {home.sample.date}.</p>
-      <article class="prompt-card">
+      <article class="prompt-card" data-reveal>
         <div class="prompt-top">
           <p class="prompt-title">{home.sample.title}</p>
           <button class="copy-btn" type="button" data-copy={encodeURIComponent(home.sample.prompt)}>Copy</button>
@@ -82,12 +119,12 @@ const faqLd = faqJsonLd(faqs);
     </div>
   </section>
 
-  <section class="section" id="jobs" style="padding-top: 0;">
+  <section class="section" id="jobs" data-flush>
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <h2>Start from the work you do.</h2>
       </div>
-      <div class="category-grid">
+      <div class="category-grid" data-reveal>
         {jobs.map((job) => (
           <a class="category-tile" href={job.href}>
             <h3>{job.label}</h3>
@@ -100,11 +137,11 @@ const faqLd = faqJsonLd(faqs);
 
   <section class="section" id="what-are-prompts">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <h2>{home.what.title}</h2>
         {home.what.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
       </div>
-      <table class="compare">
+      <table class="compare" data-reveal>
         <thead>
           <tr>
             <th scope="col">Vague prompt</th>
@@ -122,8 +159,8 @@ const faqLd = faqJsonLd(faqs);
     </div>
   </section>
 
-  <section class="section" style="padding-top: 0;">
-    <div class="wrap value-grid">
+  <section class="section" data-flush>
+    <div class="wrap value-grid" data-reveal>
       {home.values.map((item) => (
         <article class="value">
           <h3>{item.title}</h3>
@@ -135,10 +172,10 @@ const faqLd = faqJsonLd(faqs);
 
   <section class="section" id="how-it-works">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <h2>{home.stepsTitle}</h2>
       </div>
-      <div class="step-grid">
+      <div class="step-grid" data-reveal>
         {home.steps.map((step, index) => (
           <article class="step">
             <p class="step-num">0{index + 1}</p>
@@ -150,12 +187,22 @@ const faqLd = faqJsonLd(faqs);
     </div>
   </section>
 
+  <section class="space-section" aria-labelledby="try-before-title">
+    <SpaceImage name="dawn-orbit" position="70% 50%" />
+    <div class="space-shade" aria-hidden="true"></div>
+    <div class="wrap space-content" data-reveal>
+      <h2 id="try-before-title">{home.sampleTitle}</h2>
+      <p class="lead">{home.sampleBody}</p>
+      <a class="btn btn-ghost" href="#packs">Browse the packs</a>
+    </div>
+  </section>
+
   <section class="section" id="categories">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <h2>Shop by category</h2>
       </div>
-      <div class="category-grid">
+      <div class="category-grid" data-reveal>
         {categories.map((category) => (
           <a class="category-tile" href={`/shop/#${category.id}`}>
             <h3>{category.label}</h3>
@@ -168,7 +215,7 @@ const faqLd = faqJsonLd(faqs);
 
   <section class="section" id="compare">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <h2>Compare the packs.</h2>
         <p>Same rule for every row: one-time payment, English only. Prompt packs are PDF and plain text; AI Command Center is a ZIP with HTML templates and Markdown prompts. Trio is $49 versus $72. All-Access is $99 versus $228.</p>
       </div>
@@ -213,11 +260,11 @@ const faqLd = faqJsonLd(faqs);
 
   <section class="section" id="packs">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <h2>{home.packsTitle}</h2>
         <p>{home.packsSubtitle}</p>
       </div>
-      <div class="pack-grid">
+      <div class="pack-grid" data-reveal>
         {products.map((product, index) => <PackCard product={product} eager={index < 3} />)}
       </div>
     </div>
@@ -225,10 +272,10 @@ const faqLd = faqJsonLd(faqs);
 
   <section class="section" id="inside">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <h2>{home.insideTitle}</h2>
       </div>
-      <div class="inside-grid">
+      <div class="inside-grid" data-reveal>
         {home.inside.map((item) => (
           <article class="inside-item">
             <h3>{item.title}</h3>
@@ -240,21 +287,14 @@ const faqLd = faqJsonLd(faqs);
     </div>
   </section>
 
-  <section class="section band">
-    <div class="wrap">
-      <h2>{home.sampleTitle}</h2>
-      <p class="lead">{home.sampleBody}</p>
-      <a class="btn btn-secondary" href="#packs">Browse the packs</a>
-    </div>
-  </section>
 
   <section class="section" id="faq">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <h2>FAQ</h2>
         <p>{refundShort}</p>
       </div>
-      <div class="faq">
+      <div class="faq" data-reveal>
         {faqs.map((item) => (
           <details>
             <summary>{item.question}</summary>
@@ -265,11 +305,16 @@ const faqLd = faqJsonLd(faqs);
     </div>
   </section>
 
-  <section class="section band">
-    <div class="wrap">
-      <h2>{home.closingTitle}</h2>
+  <section class="space-section space-closing" aria-labelledby="closing-title">
+    <SpaceImage name="starfield" position="50% 40%" />
+    <div class="space-shade" aria-hidden="true"></div>
+    <div class="wrap space-content" data-reveal>
+      <h2 id="closing-title">{home.closingTitle}</h2>
       <p class="lead">{home.closingBody}</p>
-      <a class="btn btn-primary" href="#packs">{home.shopCta}</a>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#packs">{home.shopCta}</a>
+        <a class="btn btn-ghost" href="/free-prompts/">{home.freeCta}</a>
+      </div>
     </div>
   </section>
 </Base>
