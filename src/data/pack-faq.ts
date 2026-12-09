@@ -18,7 +18,7 @@ export function packFaqs(slug: string): FaqItem[] {
   return [
     {
       question: 'What do I get after I buy?',
-      answer: `${deliveryLine} The download link is emailed after payment. Pay once and keep the files.`,
+      answer: `${deliveryLine} Your download link is shown on the Stripe confirmation and on your email receipt. Pay once and keep the files.`,
     },
     {
       question: 'Which AI tools do these prompts work with?',

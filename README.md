@@ -52,7 +52,7 @@ Delivery copy is English only: a PDF and a plain-text file by email after paymen
 
 Each pack has a `stripePaymentLink` in `src/config/payments.ts`. Placeholders look like `https://buy.stripe.com/REPLACE_ME_<slug>`. While a link still contains `REPLACE_ME`, the button stays disabled and reads “Coming soon”. It does not open a broken checkout.
 
-When you replace a link, set that Payment Link’s price to the pack’s current checkout price and set the success URL to `https://aipromptagent.ai/thank-you/?pack=<slug>` (for example `https://aipromptagent.ai/thank-you/?pack=pro-prompt-pack`). The thank-you page names that pack, offers the next pack, and shows a download button only if that slug has a `downloadUrl` in `src/config/delivery.ts`.
+The links in `src/config/payments.ts` are live. Checkout stays on Stripe: the download link is shown on Stripe’s confirmation page and on the email receipt. These links do not redirect to `/thank-you` yet. Keep `src/config/delivery.ts` empty. `/thank-you` is ready for later; if a Payment Link is given a success URL, use `https://aipromptagent.ai/thank-you/?pack=<slug>` (for example `https://aipromptagent.ai/thank-you/?pack=pro-prompt-pack`).
 
 ## Signup forms
 

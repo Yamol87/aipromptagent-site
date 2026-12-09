@@ -5,7 +5,7 @@ export const faqs = [
   {
     question: 'What do I get after I buy?',
     answer:
-      'A PDF and a plain-text file with every prompt. After payment, Stripe returns you to a thank-you page, and the download link arrives by email. Pay once and keep the files. A Notion version is coming soon. English only.',
+      'A PDF and a plain-text file with every prompt. Your download link is shown on the Stripe confirmation and on your email receipt. Pay once and keep the files. A Notion version is coming soon. English only.',
   },
   {
     question: 'Which AI tools do the prompts work with?',

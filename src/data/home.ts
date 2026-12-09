@@ -37,7 +37,7 @@ export const home = {
   stepsTitle: 'How it works',
   steps: [
     { title: 'Choose a pack.', body: 'Pick the one that matches your work.' },
-    { title: 'Download instantly.', body: 'You get a PDF and a text file right after checkout. The download link also arrives by email.' },
+    { title: 'Download instantly.', body: 'You get a PDF and a text file. The download link is on the Stripe confirmation and on your email receipt.' },
     { title: 'Paste and refine.', body: 'Fill in the brackets, paste into your AI tool and edit the result.' },
   ],
   packsTitle: 'Choose your pack.',
