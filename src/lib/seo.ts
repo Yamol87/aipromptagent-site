@@ -19,6 +19,24 @@ export function productJsonLd(product: CatalogProduct): Record<string, unknown> 
       : 'https://schema.org/PreOrder',
     itemCondition: 'https://schema.org/NewCondition',
     seller: { '@id': orgId },
+    // GSC merchant listings fix (10.12.2026): digital delivery, free, instant; sales final per /refund/.
+    validFrom: '2026-12-09',
+    shippingDetails: {
+      '@type': 'OfferShippingDetails',
+      shippingRate: { '@type': 'MonetaryAmount', value: '0', currency: 'USD' },
+      shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'US' },
+      deliveryTime: {
+        '@type': 'ShippingDeliveryTime',
+        handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 0, unitCode: 'DAY' },
+        transitTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 0, unitCode: 'DAY' },
+      },
+    },
+    hasMerchantReturnPolicy: {
+      '@type': 'MerchantReturnPolicy',
+      applicableCountry: 'US',
+      returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
+      merchantReturnLink: absoluteUrl('/refund/'),
+    },
   };
   if (product.showLaunchPrice) {
     offer.priceValidUntil = siteConfig.launchPriceEndsOn;
