@@ -3,22 +3,162 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tevilo — dokumenty / legal</title>
-<meta name="robots" content="noindex,follow">
+<title>Tevilo — nauka 26 języków A1–B1 | Fiszki, lekcje, tryb Kids 4+</title>
+<meta name="description" content="Tevilo: aplikacja do nauki 26 języków (702 pary językowe), poziomy A1–B1, szybkie lekcje i fiszki, praca offline. Tryb Kids 4+ w 100% za darmo i bez reklam. Wkrótce w Google Play.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://aipromptagent.ai/tevilo/">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tevilo — nauka języków bez reklam">
+<meta property="og:description" content="26 języków, 702 pary, fiszki i lekcje offline. Tryb Kids 4+ za darmo. Wkrótce w Google Play.">
+<meta property="og:url" content="https://aipromptagent.ai/tevilo/">
+<meta property="og:image" content="https://aipromptagent.ai/tevilo/assets/icon.svg">
+<meta name="theme-color" content="#6C3CE1">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Tevilo","operatingSystem":"Android","applicationCategory":"EducationalApplication","description":"Aplikacja do nauki 26 języków, poziomy A1–B1, fiszki, lekcje offline, tryb Kids 4+ bez reklam.","url":"https://aipromptagent.ai/tevilo/","publisher":{"@type":"Organization","name":"CZAPDUR FIRMA OGÓLNOBUDOWLANA MATEUSZ DURAJ"},"offers":{"@type":"Offer","price":"0","priceCurrency":"PLN"}}</script>
 <style>
-:root{--p:#6C3CE1;--t:#1E1B2E;--m:#6B6880;--bg:#F6F3FF}*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--t);background:var(--bg)}header{background:var(--p);color:#fff;padding:28px 20px}header .w,main{max-width:760px;margin:0 auto}header .b{font-weight:800;font-size:22px}h1{margin:6px 0 0;font-size:28px}main{background:#fff;padding:24px 22px 40px;border-radius:0 0 18px 18px}ul{padding-left:20px}li{margin:8px 0}a{color:var(--p)}footer{max-width:760px;margin:0 auto;padding:18px 20px;color:var(--m);font-size:14px}
+:root{--p:#6C3CE1;--p2:#8B5CF6;--d:#1E1B2E;--m:#6B6880;--bg:#F6F3FF;--w:#fff;--ok:#12a150;--r:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--d);background:var(--bg)}
+a{color:var(--p)}img{max-width:100%;height:auto}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;color:#fff;text-decoration:none}
+.logo img{width:38px;height:38px;border-radius:10px}
+.lang{display:flex;gap:4px;background:rgba(255,255,255,.18);border-radius:999px;padding:3px}
+.lang button{border:0;background:transparent;color:#fff;font:600 14px system-ui;padding:6px 14px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--p)}
+.hero{background:linear-gradient(160deg,#4a22b8 0%,var(--p) 45%,var(--p2) 100%);color:#fff;padding-bottom:70px;overflow:hidden}
+.hero .g{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding-top:30px}
+h1{font-size:clamp(32px,5.2vw,52px);line-height:1.1;margin:0 0 16px;letter-spacing:-.02em}
+.lead{font-size:19px;opacity:.95;margin:0 0 24px;max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff;border-radius:14px;padding:10px 20px;text-decoration:none;border:1px solid rgba(255,255,255,.35)}
+.badge small{display:block;font-size:12px;opacity:.8;line-height:1.2}.badge b{font-size:19px;line-height:1.2}
+.badge svg{width:28px;height:28px;flex:none}
+.btn2{color:#fff;text-decoration:none;font-weight:600;border:1px solid rgba(255,255,255,.55);padding:12px 20px;border-radius:14px}
+.phones{display:flex;justify-content:center;gap:14px}
+.phones img{width:46%;max-width:230px;border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.phones img:nth-child(2){margin-top:36px}
+.pill{display:inline-block;background:rgba(255,255,255,.18);border-radius:999px;padding:4px 12px;font-size:14px;margin-bottom:14px;font-weight:600}
+section{padding:64px 0}
+h2{font-size:clamp(26px,3.6vw,36px);line-height:1.2;margin:0 0 12px;letter-spacing:-.01em}
+.sub{color:var(--m);margin:0 0 34px;max-width:640px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--w);border-radius:var(--r);padding:24px;box-shadow:0 6px 24px rgba(108,60,225,.08)}
+.card .i{font-size:30px}.card h3{margin:8px 0 6px;font-size:19px}.card p{margin:0;color:var(--m);font-size:15.5px}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.shots figure{margin:0;text-align:center}.shots img{width:100%;border-radius:18px;box-shadow:0 10px 30px rgba(30,27,46,.15)}
+.shots figcaption{font-size:14px;color:var(--m);margin-top:8px}
+.kids{background:#fff}
+.kids .k{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.kids ul{padding:0;list-style:none;margin:0}.kids li{padding:6px 0 6px 30px;position:relative}.kids li:before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+.kids img{max-width:280px;display:block;margin:0 auto;border-radius:22px;box-shadow:0 14px 40px rgba(30,27,46,.2)}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.plan{background:#fff;border-radius:var(--r);padding:28px;border:2px solid transparent;box-shadow:0 6px 24px rgba(108,60,225,.08);position:relative}
+.plan.pro{border-color:var(--p)}.plan .tag{position:absolute;top:-13px;right:20px;background:var(--p);color:#fff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:999px}
+.plan h3{margin:0 0 4px}.amt{font-size:34px;font-weight:800;margin:6px 0 2px}.amt small{font-size:16px;font-weight:500;color:var(--m)}
+.plan ul{padding:0;margin:14px 0 0;list-style:none}.plan li{padding:4px 0 4px 26px;position:relative;font-size:15.5px}.plan li:before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+.note{color:var(--m);font-size:14.5px;margin-top:16px}
+.final{background:linear-gradient(160deg,#4a22b8,var(--p));color:#fff;text-align:center;border-radius:28px;padding:48px 24px}
+.final p{opacity:.92;margin:0 auto 22px;max-width:520px}.final .cta{justify-content:center}
+footer{padding:36px 0 48px;color:var(--m);font-size:14.5px;text-align:center}
+footer nav{justify-content:center;gap:18px;flex-wrap:wrap;padding:0 0 12px}
+html[lang=pl] [data-l=en],html[lang=en] [data-l=pl]{display:none!important}
+@media(max-width:820px){.hero .g,.kids .k{grid-template-columns:1fr}.phones{order:-1;margin-top:10px}.phones img{max-width:160px}.shots{grid-template-columns:repeat(2,1fr)}section{padding:46px 0}}
 </style>
 </head>
 <body>
-<header><div class="w"><div class="b">Tevilo</div><h1>Dokumenty · Legal</h1></div></header>
+<header class="hero">
+<div class="w">
+<nav aria-label="Tevilo"><a class="logo" href="./"><img src="assets/icon.svg" width="38" height="38" alt="Tevilo"> Tevilo</a>
+<div class="lang" role="group" aria-label="Language / Język"><button type="button" data-set="pl" aria-pressed="true">PL</button><button type="button" data-set="en" aria-pressed="false">EN</button></div></nav>
+<div class="g">
+<div>
+<span class="pill" data-l="pl">26 języków · 702 pary · A1–B1</span><span class="pill" data-l="en">26 languages · 702 pairs · A1–B1</span>
+<h1 data-l="pl">Ucz się języków codziennie, bez reklam i bez stresu.</h1><h1 data-l="en">Learn languages every day — no ads, no stress.</h1>
+<p class="lead" data-l="pl">Tevilo to polska aplikacja do nauki 26 języków: krótkie lekcje, fiszki z wymową i quizy. Działa offline, a tryb Kids 4+ jest w 100% darmowy.</p>
+<p class="lead" data-l="en">Tevilo is a Polish app for learning 26 languages: short lessons, flashcards with audio and quizzes. Works offline, and Kids 4+ mode is 100% free.</p>
+<div class="cta">
+<span class="badge" role="img" aria-label="Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l9.4-9.8z"/><path fill="#FBBC04" d="M16.2 8.8 13 12l3.2 3.2 3.9-2.2c1.1-.6 1.1-1.6 0-2.2z"/><path fill="#4285F4" d="M3.6 2.2c.4-.4 1-.4 1.7 0l10.9 6.6L13 12z"/><path fill="#EA4335" d="M3.6 21.8c.4.4 1 .4 1.7 0l10.9-6.6L13 12z"/></svg><span><small data-l="pl">Wkrótce w</small><small data-l="en">Coming soon to</small><b>Google Play</b></span></span>
+<a class="btn2" href="mailto:hello@aipromptagent.ai?subject=Tevilo">hello@aipromptagent.ai</a>
+</div>
+</div>
+<div class="phones"><img src="assets/01-home.svg" width="540" height="960" alt="Tevilo — ekran główny / home screen"><img src="assets/04-flashcard.svg" width="540" height="960" alt="Tevilo — fiszki / flashcards"></div>
+</div></div>
+</header>
+
 <main>
-<p>Polityka prywatności i regulamin aplikacji Tevilo (Android).</p>
-<ul>
-<li><a href="./privacy-policy.html">Polityka prywatności</a> · Privacy Policy</li>
-<li><a href="./terms.html">Regulamin</a> · Terms of Use</li>
-</ul>
-<p>Kontakt · Contact: <a href="mailto:hello@aipromptagent.ai">hello@aipromptagent.ai</a></p>
+<section id="funkcje"><div class="w">
+<h2 data-l="pl">Wszystko, czego potrzebujesz do nauki</h2><h2 data-l="en">Everything you need to learn</h2>
+<p class="sub" data-l="pl">Prosta aplikacja, w której nauka mieści się w kilku minutach dziennie.</p><p class="sub" data-l="en">A simple app that fits learning into a few minutes a day.</p>
+<div class="feat">
+<div class="card"><div class="i">🌍</div><h3 data-l="pl">26 języków, 702 pary</h3><h3 data-l="en">26 languages, 702 pairs</h3><p data-l="pl">Wybierz język, którego chcesz się uczyć — interfejs działa w 27 językach, więc uczysz się od swojego.</p><p data-l="en">Pick the language you want to learn — the interface comes in 27 languages, so you learn from your own.</p></div>
+<div class="card"><div class="i">📈</div><h3 data-l="pl">Poziomy A1–B1</h3><h3 data-l="en">Levels A1–B1</h3><p data-l="pl">Jednostki ułożone według skali CEFR — od pierwszych słów po swobodne rozmowy.</p><p data-l="en">Units follow the CEFR scale — from your first words to comfortable conversations.</p></div>
+<div class="card"><div class="i">⚡</div><h3 data-l="pl">Szybkie lekcje i fiszki</h3><h3 data-l="en">Quick lessons and flashcards</h3><p data-l="pl">Krótkie lekcje, quizy, wymowa i powtórki w systemie Leitnera — wystarczy 10 minut dziennie.</p><p data-l="en">Short lessons, quizzes, audio pronunciation and Leitner-style reviews — 10 minutes a day is enough.</p></div>
+<div class="card"><div class="i">📴</div><h3 data-l="pl">Pełna praca offline</h3><h3 data-l="en">Works fully offline</h3><p data-l="pl">Cała treść jest w aplikacji. Ucz się w pociągu, w samolocie i bez zasięgu.</p><p data-l="en">All content ships inside the app. Study on a train, a plane, or anywhere without signal.</p></div>
+<div class="card"><div class="i">🔒</div><h3 data-l="pl">Prywatnie, bez kont</h3><h3 data-l="en">Private, no accounts</h3><p data-l="pl">Bez logowania i bez reklam. Postępy zapisują się lokalnie na Twoim telefonie.</p><p data-l="en">No sign-up and no ads. Your progress is stored locally on your phone.</p></div>
+<div class="card"><div class="i">🧒</div><h3 data-l="pl">Tryb Kids 4+</h3><h3 data-l="en">Kids 4+ mode</h3><p data-l="pl">Osobny, bezpieczny tryb dla dzieci: bez reklam, bez zakupów, w całości za darmo.</p><p data-l="en">A separate, safe mode for children: no ads, no purchases, entirely free.</p></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="w">
+<h2 data-l="pl">Zobacz Tevilo w akcji</h2><h2 data-l="en">See Tevilo in action</h2>
+<p class="sub" data-l="pl">Prawdziwe ekrany z aplikacji.</p><p class="sub" data-l="en">Real screens from the app.</p>
+<div class="shots">
+<figure><img loading="lazy" src="assets/01-home.svg" width="540" height="960" alt="Ekran główny / Home"><figcaption data-l="pl">Cel dnia, seria i XP</figcaption><figcaption data-l="en">Daily goal, streak and XP</figcaption></figure>
+<figure><img loading="lazy" src="assets/03-lesson.svg" width="540" height="960" alt="Lekcja / Lesson"><figcaption data-l="pl">Krótkie lekcje i quizy</figcaption><figcaption data-l="en">Short lessons and quizzes</figcaption></figure>
+<figure><img loading="lazy" src="assets/04-flashcard.svg" width="540" height="960" alt="Fiszki / Flashcards"><figcaption data-l="pl">Fiszki z wymową</figcaption><figcaption data-l="en">Flashcards with audio</figcaption></figure>
+<figure><img loading="lazy" src="assets/06-kids-home.svg" width="540" height="960" alt="Kids 4+"><figcaption data-l="pl">Tryb Kids 4+</figcaption><figcaption data-l="en">Kids 4+ mode</figcaption></figure>
+</div></div></section>
+
+<section class="kids"><div class="w k">
+<div>
+<h2 data-l="pl">Kids 4+ — w 100% za darmo i bez reklam</h2><h2 data-l="en">Kids 4+ — 100% free and ad-free</h2>
+<ul data-l="pl"><li>Zero reklam i zero zakupów w trybie dziecięcym</li><li>Obrazkowe fiszki z wymową i gwiazdki za postępy</li><li>Ustawienia chronione bramką dla rodzica</li><li>Brak kont, brak logowania, praca offline</li></ul>
+<ul data-l="en"><li>No ads and no purchases in kids mode</li><li>Picture flashcards with audio and stars for progress</li><li>Settings protected by a parent gate</li><li>No accounts, no sign-in, works offline</li></ul>
+</div>
+<div><img loading="lazy" src="assets/06-kids-home.svg" width="540" height="960" alt="Tevilo Kids 4+"></div>
+</div></section>
+
+<section id="cennik"><div class="w">
+<h2 data-l="pl">Prosty cennik</h2><h2 data-l="en">Simple pricing</h2>
+<p class="sub" data-l="pl">Zacznij za darmo. Pro odblokowuje całą naukę.</p><p class="sub" data-l="en">Start for free. Pro unlocks the full course.</p>
+<div class="price">
+<div class="plan"><h3 data-l="pl">Darmowy + Kids 4+</h3><h3 data-l="en">Free + Kids 4+</h3><div class="amt">0 zł</div>
+<ul data-l="pl"><li>Poziom A1 w każdym języku</li><li>Tryb Kids 4+ — bez limitów, na zawsze</li><li>Fiszki z wymową, quizy</li><li>Bez reklam, bez kont</li></ul>
+<ul data-l="en"><li>Level A1 in every language</li><li>Kids 4+ mode — unlimited, forever</li><li>Flashcards with audio, quizzes</li><li>No ads, no accounts</li></ul></div>
+<div class="plan pro"><span class="tag" data-l="pl">7 dni za darmo</span><span class="tag" data-l="en">7 days free</span><h3>Tevilo Pro</h3>
+<div class="amt">14,99 zł <small data-l="pl">/ mies.</small><small data-l="en">/ month</small></div>
+<div class="amt" style="font-size:24px">139,00 zł <small data-l="pl">/ rok (≈ 11,58 zł/mies.)</small><small data-l="en">/ year (≈ 11.58 PLN/mo)</small></div>
+<ul data-l="pl"><li>Wszystkie jednostki i poziomy</li><li>Powtórki bez dziennego limitu</li><li>7-dniowy bezpłatny okres próbny</li><li>Anulujesz w każdej chwili w Google Play</li></ul>
+<ul data-l="en"><li>All units and levels</li><li>Unlimited daily reviews</li><li>7-day free trial</li><li>Cancel anytime in Google Play</li></ul></div>
+</div>
+<p class="note" data-l="pl">Subskrypcja odnawia się automatycznie, o ile nie anulujesz jej w Google Play przed końcem okresu próbnego lub rozliczeniowego. Szczegóły w <a href="/tevilo/terms.html">regulaminie</a>.</p>
+<p class="note" data-l="en">The subscription renews automatically unless you cancel it in Google Play before the end of the trial or billing period. See the <a href="/tevilo/terms.html">terms</a>.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="w"><div class="final">
+<h2 data-l="pl">Wkrótce w Google Play</h2><h2 data-l="en">Coming soon to Google Play</h2>
+<p data-l="pl">Tevilo na Androida jest już w drodze. Napisz do nas, a damy Ci znać o premierze.</p><p data-l="en">Tevilo for Android is on its way. Write to us and we'll let you know at launch.</p>
+<div class="cta"><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2c-.3.3-.5.8-.5 1.4v16.8c0 .6.2 1.1.5 1.4l9.4-9.8z"/><path fill="#FBBC04" d="M16.2 8.8 13 12l3.2 3.2 3.9-2.2c1.1-.6 1.1-1.6 0-2.2z"/><path fill="#4285F4" d="M3.6 2.2c.4-.4 1-.4 1.7 0l10.9 6.6L13 12z"/><path fill="#EA4335" d="M3.6 21.8c.4.4 1 .4 1.7 0l10.9-6.6L13 12z"/></svg><span><small data-l="pl">Wkrótce w</small><small data-l="en">Coming soon to</small><b>Google Play</b></span></span>
+<a class="btn2" href="mailto:hello@aipromptagent.ai?subject=Tevilo%20%E2%80%94%20premiera">hello@aipromptagent.ai</a></div>
+</div></div></section>
 </main>
-<footer>© 2026 Mateusz Duraj. Wszystkie prawa zastrzeżone.</footer>
+
+<footer><div class="w">
+<nav aria-label="Legal"><a href="/tevilo/privacy-policy.html"><span data-l="pl">Polityka prywatności</span><span data-l="en">Privacy Policy</span></a><a href="/tevilo/terms.html"><span data-l="pl">Regulamin</span><span data-l="en">Terms of Use</span></a><a href="mailto:hello@aipromptagent.ai">hello@aipromptagent.ai</a></nav>
+<div>CZAPDUR FIRMA OGÓLNOBUDOWLANA MATEUSZ DURAJ · NIP 7352615394</div>
+<div>© 2026 Mateusz Duraj</div>
+</div></footer>
+
+<script>
+(function(){var d=document.documentElement,b=document.querySelectorAll('[data-set]');
+function set(l){d.lang=l;try{localStorage.setItem('tevilo-lang',l)}catch(e){}
+b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.set===l?'true':'false')});
+document.title=l==='en'?'Tevilo — learn 26 languages A1–B1 | Flashcards, lessons, Kids 4+':'Tevilo — nauka 26 języków A1–B1 | Fiszki, lekcje, tryb Kids 4+'}
+b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.set)})});
+var s=null;try{s=localStorage.getItem('tevilo-lang')}catch(e){}
+if(!s){s=(navigator.language||'pl').toLowerCase().indexOf('pl')===0?'pl':'en'}
+set(s)})();
+</script>
 </body>
 </html>
