@@ -1,0 +1,73 @@
+---
+import '@fontsource/jetbrains-mono/latin-400.css';
+import ViralPromptCard from './ViralPromptCard.astro';
+import { freePromptFaq, freePromptPage, freePrompts } from '../data/free-prompts';
+---
+
+<section class="viral" id="viral-prompts" data-viral-section>
+  <div class="wrap">
+    <p class="eyebrow">Free to copy</p>
+    <h2>{freePromptPage.suggested_section_heading}</h2>
+    <p class="lead">{freePromptPage.suggested_section_intro}</p>
+    <p class="viral-guides">
+      More on these jobs:
+      <a href="/blog/photo-to-video-ai-prompts/">photo to video AI prompts</a>,
+      <a href="/blog/ugc-script-template/">a UGC script template</a>,
+      and <a href="/blog/chatgpt-prompts-for-etsy-listings/">ChatGPT prompts for Etsy listings</a>.
+    </p>
+    <div class="filters" role="group" aria-label="Filter free prompts" data-viral-filters>
+      {freePromptPage.filters.map((filter, index) => (
+        <button
+          class="filter"
+          type="button"
+          data-viral-filter={filter.id}
+          aria-pressed={index === 0 ? 'true' : 'false'}
+        >
+          {filter.label}
+        </button>
+      ))}
+    </div>
+    <div class="viral-list" id="viral-prompt-list">
+      {freePrompts.map((item) => <ViralPromptCard item={item} />)}
+    </div>
+  </div>
+</section>
+
+<section class="viral viral-faq" id="free-prompt-faq" aria-labelledby="free-prompt-faq-title">
+  <div class="wrap">
+    <h2 id="free-prompt-faq-title">Questions about these free prompts</h2>
+    <div class="faq">
+      {freePromptFaq.map((item) => (
+        <details>
+          <summary>{item.question}</summary>
+          <p>{item.answer}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<script>
+  function bindViralFilters(root: HTMLElement) {
+    const section = root.closest('[data-viral-section]');
+    if (!section) return;
+    const buttons = [...root.querySelectorAll<HTMLButtonElement>('[data-viral-filter]')];
+    const cards = [...section.querySelectorAll<HTMLElement>('[data-viral-tags]')];
+
+    function apply(id: string) {
+      buttons.forEach((button) => {
+        button.setAttribute('aria-pressed', button.dataset.viralFilter === id ? 'true' : 'false');
+      });
+      cards.forEach((card) => {
+        const tags = (card.dataset.viralTags ?? '').split(/\s+/).filter(Boolean);
+        card.toggleAttribute('hidden', id !== 'all' && !tags.includes(id));
+      });
+    }
+
+    buttons.forEach((button) => {
+      button.addEventListener('click', () => apply(button.dataset.viralFilter || 'all'));
+    });
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-viral-filters]').forEach((root) => bindViralFilters(root));
+</script>

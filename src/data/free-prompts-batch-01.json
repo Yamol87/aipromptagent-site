@@ -1,0 +1,1221 @@
+{
+  "batch_id": "2026-12-12-batch-01",
+  "language": "en-US",
+  "count": 12,
+  "generated_at": "2026-12-12",
+  "source": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/prompts.json",
+  "page": {
+    "url": "https://aipromptagent.ai/free-prompts/",
+    "shop_url": "https://aipromptagent.ai/shop/",
+    "suggested_section_heading": "Viral prompts you can copy today",
+    "suggested_section_intro": "Twelve free, copy-and-paste prompts for ChatGPT, Claude, Gemini and top photo-to-video tools. Each one comes with an example output so you can see what to expect before you try it.",
+    "example_output_disclaimer": "Illustrative example output, condensed for readability. Your results will vary by input and AI tool.",
+    "filters": [
+      {
+        "id": "all",
+        "label": "All"
+      },
+      {
+        "id": "business",
+        "label": "Business"
+      },
+      {
+        "id": "ugc-content",
+        "label": "UGC & Content"
+      },
+      {
+        "id": "photo-to-video",
+        "label": "Photo-to-Video"
+      },
+      {
+        "id": "ecommerce",
+        "label": "Etsy & Shopify"
+      },
+      {
+        "id": "productivity",
+        "label": "Productivity"
+      },
+      {
+        "id": "trending",
+        "label": "Trending"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are these prompts really free?",
+        "a": "Yes. Copy any prompt on this page and paste it into ChatGPT, Claude, Gemini or a photo-to-video tool. No signup is needed to copy them."
+      },
+      {
+        "q": "Which AI tools do these prompts work with?",
+        "a": "The text prompts are written for ChatGPT, Claude and Gemini. The photo-to-video prompts are written for Runway, Kling, Luma and Google Flow. Each prompt lists its tools."
+      },
+      {
+        "q": "What does the Example Output show?",
+        "a": "It shows a condensed, illustrative result for a sample input, so you can see the structure you will get. Your own results will differ."
+      },
+      {
+        "q": "How do I use a prompt?",
+        "a": "Copy it, replace every [BRACKETED] field with your own details, and paste it into your AI tool. For photo-to-video prompts, upload your photo first."
+      },
+      {
+        "q": "Where can I find more prompts?",
+        "a": "The prompt packs in the shop contain larger, organized collections for business, UGC, e-commerce, real estate and photo-to-video."
+      }
+    ]
+  },
+  "verified_urls": {
+    "https://aipromptagent.ai/free-prompts/": 200,
+    "https://aipromptagent.ai/shop/": 200,
+    "https://aipromptagent.ai/packs/pro-prompt-pack/": 200,
+    "https://aipromptagent.ai/packs/ugc-creator-prompt-pack/": 200,
+    "https://aipromptagent.ai/packs/photo-to-video-prompt-pack/": 200,
+    "https://aipromptagent.ai/packs/ai-command-center-pro/": 200,
+    "https://aipromptagent.ai/packs/all-access-bundle/": 200,
+    "https://aipromptagent.ai/packs/etsy-shopify-seller-prompt-pack/": 200,
+    "https://aipromptagent.ai/packs/real-estate-agent-prompt-pack/": 200,
+    "https://aipromptagent.ai/packs/ai-command-center-starter/": 200,
+    "https://aipromptagent.ai/packs/ai-command-center-ultimate/": 200
+  },
+  "items": [
+    {
+      "order": 1,
+      "id": "brutal-landing-page-conversion-teardown",
+      "slug": "brutal-landing-page-conversion-teardown",
+      "title": "The Brutal Landing Page Teardown: Find Why Visitors Leave in 5 Seconds",
+      "category": "business",
+      "category_label": "Business",
+      "filter_tags": [
+        "business"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "hook": "Paste your landing page copy and get a cold, section-by-section teardown with rewritten headlines you can test today.",
+      "prompt_text": "Act as a senior conversion copywriter who has reviewed hundreds of small-business landing pages. Be direct and specific, not polite.\n\nHere is my landing page (paste the full copy, or describe each section top to bottom):\n[PASTE LANDING PAGE COPY OR SECTION-BY-SECTION DESCRIPTION]\n\nBusiness: [WHAT YOU SELL]\nIdeal visitor: [WHO LANDS HERE AND WHERE THEY COME FROM, e.g. Instagram ad, Google search]\nMain action I want: [e.g. book a call, buy, sign up]\n\nDo this in order:\n\n1. THE 5-SECOND TEST. Imagine the ideal visitor lands and skims for 5 seconds. Answer in 3 lines: What do they think this is? Who is it for? What should they do next? Mark each as CLEAR or UNCLEAR.\n\n2. SECTION-BY-SECTION TEARDOWN. For each section of the page, give a table with: Section | What it says now (short quote) | The problem | Severity (HIGH / MEDIUM / LOW).\n\n3. TOP 3 CONVERSION LEAKS. Name the 3 biggest reasons a visitor would leave without acting, most damaging first, and explain each in 2 sentences.\n\n4. REWRITE. Rewrite the headline (3 options, each under 12 words), the subheadline, the primary button text, and the first section under the fold. Keep every claim truthful: do not invent testimonials, numbers, guarantees or results. Where proof would help, write [ADD YOUR REAL PROOF].\n\n5. OBJECTION CHECK. List the 3 objections this visitor most likely has before acting, and say where on the page each one should be answered.\n\n6. QUICK-WIN CHECKLIST. 5 changes I can make in under an hour, in priority order.\n\nOutput everything in clean markdown with headings. No generic advice that could apply to any page.",
+      "example_input": "Business: online bookkeeping for Etsy sellers. Visitor: Etsy seller from an Instagram ad. Main action: book a free 15-minute intro call. Page copy starts: 'Welcome to ClearBooks! We are passionate about helping small businesses succeed. Our services include reconciliation, monthly reports and tax prep support...'",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. THE 5-SECOND TEST**\n- What is this? \"Something about bookkeeping\" - UNCLEAR (brand name first, offer second)\n- Who is it for? UNCLEAR - \"small businesses\" is everyone; Etsy sellers won't see themselves\n- What should I do? UNCLEAR - no button visible before the services list\n\n**2. SECTION-BY-SECTION TEARDOWN**\n| Section | What it says now | The problem | Severity |\n|---|---|---|---|\n| Hero | \"Welcome to ClearBooks!\" | Greeting, not a promise; wastes the most valuable line on the page | HIGH |\n| Hero | \"passionate about helping small businesses\" | About the business, not the visitor | HIGH |\n| Services | \"reconciliation, monthly reports...\" | Feature list with no outcome for an Etsy seller | MEDIUM |\n| CTA | \"Contact us\" (footer only) | Buried, vague, no reason to click now | HIGH |\n\n**3. TOP 3 CONVERSION LEAKS**\n1. The hero never names Etsy. A seller arriving from an Etsy-focused ad can't tell in 5 seconds that this is for them.\n2. There is no clear next step above the fold, so interested visitors scroll, hesitate and leave.\n3. The copy lists tasks instead of relief: sellers want \"know what you actually earned\", not \"reconciliation\".\n\n**4. REWRITE**\n- Headline A: Bookkeeping for Etsy sellers who hate spreadsheets\n- Headline B: Know what your Etsy shop really earned this month\n- Headline C: Stop guessing your profit. Let us close your Etsy books.\n- Subheadline: Monthly bookkeeping built around Etsy payouts, fees and refunds, so tax season stops being a surprise.\n- Button: Book my free 15-minute call\n- First section: \"Etsy fees, shipping labels, refunds. If your payouts never match your sales, you're not alone. We reconcile every payout so you see real profit. [ADD YOUR REAL PROOF]\"\n\n**5. OBJECTION CHECK**\n- \"Will they understand Etsy specifically?\" -> answer in the hero and first section\n- \"Is this worth it for a small shop?\" -> answer right before the booking button, with what the call covers\n- \"How much work is it for me?\" -> answer in a short 3-step \"how it works\" block\n\n**6. QUICK-WIN CHECKLIST**\n1. Replace \"Welcome to ClearBooks!\" with Headline A.\n2. Put \"Book my free 15-minute call\" above the fold.\n3. Swap \"small businesses\" for \"Etsy sellers\" everywhere.\n4. Turn the services list into 3 outcomes.\n5. Add a one-line \"what happens on the call\" note under the button.",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Etsy bookkeeping page · visitor from an Instagram ad",
+        "blocks": [
+          {
+            "heading": "5-SECOND TEST",
+            "lines": [
+              {
+                "key": "Clear offer?",
+                "text": "Brand name first, offer second",
+                "chip": "UNCLEAR"
+              },
+              {
+                "key": "Who is it for?",
+                "text": "“Small businesses” is everyone",
+                "chip": "UNCLEAR"
+              },
+              {
+                "key": "Next step?",
+                "text": "No button before the services list",
+                "chip": "UNCLEAR"
+              }
+            ]
+          },
+          {
+            "heading": "SECTION TEARDOWN",
+            "lines": [
+              {
+                "key": "Hero",
+                "text": "“Welcome to ClearBooks!” is a greeting, not a promise",
+                "chip": "HIGH"
+              },
+              {
+                "key": "CTA",
+                "text": "“Contact us”, footer only",
+                "chip": "HIGH"
+              },
+              {
+                "key": "Services",
+                "text": "Feature list, no outcome",
+                "chip": "MEDIUM"
+              }
+            ]
+          },
+          {
+            "heading": "REWRITE",
+            "lines": [
+              {
+                "key": "Headline",
+                "text": "Know what your Etsy shop really earned this month",
+                "chip": null
+              },
+              {
+                "key": "Button",
+                "text": "Book my free 15-minute call",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Find why visitors leave in 5 seconds",
+      "upsell_pack": "Pro Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/pro-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Pro Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "landing page audit prompt",
+        "conversion copywriting chatgpt prompt",
+        "landing page teardown ai",
+        "improve landing page conversion"
+      ],
+      "meta_description": "Paste your landing page copy and get a cold, section-by-section teardown with rewritten headlines you can test today.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/01-brutal-landing-page-conversion-teardown.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/01-brutal-landing-page-conversion-teardown.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/pinterest/01-brutal-landing-page-conversion-teardown.png"
+      }
+    },
+    {
+      "order": 2,
+      "id": "cold-outreach-objection-breaker",
+      "slug": "cold-outreach-objection-breaker",
+      "title": "Cold Outreach That Gets Replies: The Objection-Breaker Email + Follow-Up",
+      "category": "business",
+      "category_label": "Business",
+      "filter_tags": [
+        "business"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "hook": "Turn one cold prospect into a short, human email plus two follow-ups, each built around the objection that usually kills the reply.",
+      "prompt_text": "You are a B2B outreach writer who believes cold emails should read like a note from a sharp, respectful peer. No hype, no fake familiarity, no \"hope this finds you well\".\n\nMy offer: [WHAT YOU SELL AND THE PROBLEM IT SOLVES]\nProspect: [ROLE, COMPANY TYPE, INDUSTRY]\nWhat I know about this prospect (a real detail: recent post, hiring, new location, website issue): [SPECIFIC DETAIL]\nProof I can honestly mention (or \"none\"): [REAL CASE, CREDENTIAL OR RESULT]\nThe objection that usually stops replies: [e.g. \"we already have someone\", \"no budget\", \"send me info\", \"not now\"]\nCall to action I want: [e.g. 10-minute call, reply with a question]\n\nWrite:\n\n1. FIRST EMAIL (under 90 words)\n- Subject line: 3 options, lowercase, under 6 words, no clickbait.\n- Opening line that uses the specific detail naturally.\n- One sentence on the problem, in the prospect's words.\n- One line that pre-handles the main objection without sounding defensive.\n- A low-friction question as the CTA.\n- Signature placeholder: [YOUR NAME]\n\n2. FOLLOW-UP 1 (3-4 days later, under 60 words): add one new useful angle, do not guilt-trip about no reply.\n\n3. FOLLOW-UP 2 / BREAKUP (7 days later, under 45 words): polite close that makes it easy to say \"not now\" or \"not interested\".\n\n4. OBJECTION REPLIES: if they answer with the main objection, or with \"send me info\", give a 2-3 sentence reply for each that keeps the conversation going.\n\nRules: never invent clients, numbers, case studies or results. If proof is \"none\", use a clear observation or a question instead. Plain text, no emojis. Output as markdown.",
+      "example_input": "Offer: website accessibility audits for local dental practices. Prospect: office manager at a 3-location dental group. Detail: their online booking form has unlabeled fields and tiny grey text. Proof: none. Objection: 'we already have a web person'. CTA: reply 'yes' to get a free 5-point check.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**Subject lines**\n- your booking form\n- quick question about booking\n- booking on mobile\n\n**First email**\nHi [NAME],\n\nI was booking a cleaning on your site from my phone and noticed the booking form uses light grey placeholder text with no visible labels. For patients with low vision, that can make the form hard to finish, and they may just call a different office.\n\nI run short accessibility checks for dental practices and send a plain-language fix list your current web person can apply, so there's no need to switch vendors.\n\nWant me to send a free 5-point check of your booking page?\n\n[YOUR NAME]\n\n**Follow-up 1**\nHi [NAME], one more thought: accessibility issues on booking forms are often quick fixes, like adding labels and increasing text contrast. If it's useful, I can point out the top 3 on your page in a short note. Should I?\n\n**Follow-up 2 / breakup**\nHi [NAME], I'll close the loop here. If website accessibility comes up later, just reply \"later\" and I'll send the 5-point check then. Either way, thanks for reading.\n\n**Objection replies**\n- \"We already have a web person\": \"That's ideal. My check is written as a fix list for whoever manages your site, so your web person gets clear, prioritized notes instead of extra work. Want me to send it over?\"\n- \"Send me info\": \"Sure. The most useful thing I can send is a short check of your own booking page, since it shows exactly what applies to you. Okay if I send that instead of a generic brochure?\"",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Accessibility audits · dental group office manager",
+        "blocks": [
+          {
+            "heading": "FIRST EMAIL",
+            "lines": [
+              {
+                "key": "Subject",
+                "text": "your booking form",
+                "chip": null
+              },
+              {
+                "key": "Opener",
+                "text": "“I was booking a cleaning from my phone and noticed the form has no visible labels…”",
+                "chip": null
+              },
+              {
+                "key": "Ask",
+                "text": "“Want me to send a free 5-point check of your booking page?”",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "FOLLOW-UPS",
+            "lines": [
+              {
+                "key": "Follow-up 1",
+                "text": "Offers the top 3 quick fixes in a short note",
+                "chip": null
+              },
+              {
+                "key": "Follow-up 2",
+                "text": "Breakup note: “reply ‘later’ and I’ll send it then”",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "OBJECTION REPLY",
+            "lines": [
+              {
+                "key": "“We have a web person”",
+                "text": "“That’s ideal. My check is a fix list for whoever manages your site.”",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Cold emails that get replies",
+      "upsell_pack": "Pro Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/pro-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Pro Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "cold email prompt",
+        "chatgpt cold outreach",
+        "follow up email prompt",
+        "b2b cold email template ai"
+      ],
+      "meta_description": "Turn one cold prospect into a short, human email plus two follow-ups, each built around the objection that usually kills the reply.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/02-cold-outreach-objection-breaker.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/02-cold-outreach-objection-breaker.png"
+      }
+    },
+    {
+      "order": 3,
+      "id": "three-second-scroll-stopper-ugc-ad",
+      "slug": "three-second-scroll-stopper-ugc-ad",
+      "title": "The 3-Second Scroll-Stopper: A UGC Ad Script Built Around the First Frame",
+      "category": "ugc-content",
+      "category_label": "UGC & Content",
+      "filter_tags": [
+        "ugc-content"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "hook": "Get a 15-second UGC ad script where the first frame, first line and first on-screen text are designed together to stop the scroll.",
+      "prompt_text": "You are a UGC ad creative director. You design short ads where the first 3 seconds decide everything.\n\nProduct: [PRODUCT]\nWho buys it: [TARGET CUSTOMER]\nThe real problem it solves: [PROBLEM IN THE CUSTOMER'S WORDS]\nWhat I can honestly show or say about it: [REAL FEATURES / YOUR REAL EXPERIENCE]\nPlatform and format: [TIKTOK / REELS / SHORTS], vertical 9:16\nTone: [e.g. casual, funny, calm, skeptical]\n\nDeliver:\n\n1. FIVE FIRST-FRAME IDEAS. For each: the visual in the first frame, the spoken first line (max 9 words), and the on-screen text (max 6 words). Use 5 different angles: a problem in progress, a visual contrast, a bold honest statement, a \"wait for it\" action, and a direct callout to the target customer. Mark the strongest one.\n\n2. FULL 15-SECOND SCRIPT using the strongest first frame, as a table:\nTime | Visual / action | Spoken line | On-screen text\nRows: 0-3s (hook), 3-6s (problem), 6-10s (product in use), 10-13s (honest payoff), 13-15s (soft CTA).\n\n3. TWO ALTERNATE HOOKS to test on the same body.\n\n4. FILMING NOTES: phone setup, lighting, 3 props, and one sound or cut cue.\n\nRules: sound like a real person talking to a friend, not an ad. Never start with \"Hi guys\" or the brand name. Do not invent results, reviews, percentages or before/after claims. If proof is missing, write [ADD YOUR REAL EXPERIENCE]. Output in markdown.",
+      "example_input": "Product: reusable lint roller for pet hair. Target: dog and cat owners who wear black. Problem: 'my black hoodie is always covered in fur'. Real experience: 'it picks up fur without sticky sheets'. Platform: TikTok. Tone: casual, slightly funny.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. FIVE FIRST-FRAME IDEAS**\n| Angle | First frame | Spoken line | On-screen text |\n|---|---|---|---|\n| Problem in progress | Close-up of a black hoodie covered in dog hair | \"Black hoodie. Golden retriever. You do the math.\" | Black hoodie vs. golden |\n| Visual contrast | Split: furry left side, clean right side | \"Same hoodie. Ten seconds apart.\" | Same hoodie. 10 sec. |\n| Bold honest statement | Creator holding up a lint roller with a tired face | \"I threw out every sticky lint roller I owned.\" | No more sticky sheets |\n| \"Wait for it\" action | Hand slowly pressing roller onto fur-covered sleeve | \"Watch the fur just disappear.\" | Wait for it |\n| Direct callout | Creator pointing at camera, fur on shoulder | \"If you own a dog and wear black, look.\" | Dog owners, look |\n\nStrongest: **Problem in progress** - it shows the exact pain instantly and the line is funny without exaggerating.\n\n**2. FULL 15-SECOND SCRIPT**\n| Time | Visual / action | Spoken line | On-screen text |\n|---|---|---|---|\n| 0-3s | Close-up pan across black hoodie covered in dog hair | \"Black hoodie. Golden retriever. You do the math.\" | Black hoodie vs. golden |\n| 3-6s | Creator pulls hoodie on, sighs, picks at fur | \"Sticky sheets run out, tape is annoying, and the fur always comes back.\" | Every. Single. Day. |\n| 6-10s | Roller glides over sleeve, fur collects visibly | \"This one just rolls it off, no sticky sheets.\" | No sticky sheets |\n| 10-13s | Open the roller chamber, empty collected fur into trash | \"Then you empty it and use it again.\" | Reusable |\n| 13-15s | Creator in clean hoodie, dog walks into frame | \"Black hoodie season is officially back.\" | Linked below |\n\n**3. ALTERNATE HOOKS**\n- \"Same hoodie. Ten seconds apart.\"\n- \"Dog owners who wear black, this one's for you.\"\n\n**4. FILMING NOTES**\n- Phone: vertical, propped at chest height; start with a tight close-up on the fabric.\n- Lighting: window light from the side so the fur stands out on the black fabric.\n- Props: black hoodie, the roller, a lint-covered brush or blanket for texture.\n- Sound cue: a soft \"zip\" sound on the first roller pass at 6s, then a quick jump cut.",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Reusable pet-hair lint roller · TikTok · casual tone",
+        "blocks": [
+          {
+            "heading": "FIRST-FRAME IDEAS",
+            "lines": [
+              {
+                "key": "Problem",
+                "text": "“Black hoodie. Golden retriever. You do the math.”",
+                "chip": "PICKED"
+              },
+              {
+                "key": "Contrast",
+                "text": "“Same hoodie. Ten seconds apart.”",
+                "chip": null
+              },
+              {
+                "key": "Callout",
+                "text": "“If you own a dog and wear black, look.”",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "15-SECOND SCRIPT",
+            "lines": [
+              {
+                "key": "0–3s",
+                "text": "Close-up of a black hoodie covered in dog hair",
+                "chip": null
+              },
+              {
+                "key": "6–10s",
+                "text": "Roller glides over the sleeve, fur collects",
+                "chip": null
+              },
+              {
+                "key": "13–15s",
+                "text": "Clean hoodie, dog walks into frame",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "FILMING NOTES",
+            "lines": [
+              {
+                "key": "Light",
+                "text": "Window light from the side so fur stands out",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "The 3-second scroll-stopper ad",
+      "upsell_pack": "UGC Creator Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/ugc-creator-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full UGC Creator Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "ugc ad script prompt",
+        "tiktok hook generator",
+        "ugc video script chatgpt",
+        "scroll stopping hooks"
+      ],
+      "meta_description": "Get a 15-second UGC ad script where the first frame, first line and first on-screen text are designed together to stop the scroll.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/03-three-second-scroll-stopper-ugc-ad.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/03-three-second-scroll-stopper-ugc-ad.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/pinterest/03-three-second-scroll-stopper-ugc-ad.png"
+      }
+    },
+    {
+      "order": 4,
+      "id": "retention-script-reels-tiktok",
+      "slug": "retention-script-reels-tiktok",
+      "title": "The Retention Script: Keep Viewers Watching to the Last Second on Reels & TikTok",
+      "category": "ugc-content",
+      "category_label": "UGC & Content",
+      "filter_tags": [
+        "ugc-content"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "hook": "Turn any idea into a 30-45 second script with an open loop, mid-video re-hooks and an ending that flows back into the start.",
+      "prompt_text": "You are a short-form video strategist who writes for retention: every few seconds gives the viewer a reason to keep watching.\n\nVideo idea: [IDEA]\nNiche: [NICHE]\nAudience: [WHO WATCHES]\nLength: [30 / 45 SECONDS]\nFormat: [TALKING HEAD / VOICEOVER + B-ROLL / SCREEN RECORDING / SKIT]\nKey point or payoff: [WHAT THE VIEWER SHOULD GET]\n\nWrite:\n\n1. OPEN LOOP HOOK (0-3s): spoken line, on-screen text, first visual. The hook must promise a payoff that is only delivered near the end.\n\n2. BEAT-BY-BEAT SCRIPT as a table:\nTime | Spoken line | Visual / cut | On-screen text | Retention device\nRetention devices to use: open loop, pattern interrupt, \"but here's the thing\", visual change, mini payoff, countdown, re-hook.\n\n3. MID-VIDEO RE-HOOKS: 2 lines placed around the middle that restart attention for viewers who are about to swipe.\n\n4. ENDING + LOOP: a closing line that pays off the hook, and a last line that connects naturally back to the first line so the video loops.\n\n5. CAPTION + PINNED COMMENT: one caption under 150 characters and one pinned comment that invites replies.\n\nRules: no fake numbers, no invented stories presented as true. If a personal story is needed, write [YOUR REAL STORY]. Keep sentences short and speakable. Output in markdown.",
+      "example_input": "Idea: why my sourdough kept coming out flat. Niche: home baking. Audience: beginner bakers. Length: 30 seconds. Format: talking head + B-roll. Payoff: the dough was under-proofed because my kitchen was cold.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. OPEN LOOP HOOK (0-3s)**\n- Spoken: \"My sourdough was flat for three months, and the fix had nothing to do with the recipe.\"\n- On-screen: It wasn't the recipe.\n- Visual: creator drops a flat loaf on the counter with a thud.\n\n**2. BEAT-BY-BEAT SCRIPT**\n| Time | Spoken line | Visual / cut | On-screen text | Retention device |\n|---|---|---|---|---|\n| 0-3s | \"My sourdough was flat for three months, and the fix had nothing to do with the recipe.\" | Flat loaf thuds on counter | It wasn't the recipe. | Open loop |\n| 3-8s | \"I changed flour. I changed hydration. I changed my starter's feeding schedule.\" | Quick cuts: flour bag, wet dough, jar of starter | Tried everything | Pattern interrupt (fast cuts) |\n| 8-13s | \"Still flat. Every. Single. Time.\" | Three flat loaves lined up | Still flat | Mini payoff (relatable frustration) |\n| 13-18s | \"But here's the thing nobody mentioned: my kitchen was cold.\" | Thermometer on counter, creator shivering in hoodie | The real reason | Re-hook |\n| 18-23s | \"Cold dough proofs slowly. I was baking it before it was ready.\" | Time-lapse of dough barely rising | Under-proofed | Explanation beat |\n| 23-27s | \"So I moved it to the warmest spot in the house and waited until it jiggled.\" | Dough in oven with light on, finger poke test | Warm spot + patience | Visual change |\n| 27-30s | \"Same recipe. Look at the difference. And the reason it kept failing?\" | Tall loaf sliced open | Same recipe | Loop back to hook |\n\n**3. MID-VIDEO RE-HOOKS**\n- \"But here's the thing nobody mentioned...\"\n- \"And the fix was embarrassingly simple.\"\n\n**4. ENDING + LOOP**\n- Payoff: \"The fix had nothing to do with the recipe.\"\n- Loop line: \"...it was the temperature.\" -> cuts back to the flat loaf thud.\n\n**5. CAPTION + PINNED COMMENT**\n- Caption: Flat sourdough for months? Check your kitchen temperature before you change the recipe.\n- Pinned comment: Where do you proof your dough? Oven with the light on, or somewhere else?",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "“Why my sourdough kept coming out flat” · 30 seconds",
+        "blocks": [
+          {
+            "heading": "OPEN-LOOP HOOK · 0–3s",
+            "lines": [
+              {
+                "key": "Spoken",
+                "text": "“My sourdough was flat for three months, and the fix had nothing to do with the recipe.”",
+                "chip": null
+              },
+              {
+                "key": "On-screen",
+                "text": "It wasn’t the recipe.",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "BEAT-BY-BEAT",
+            "lines": [
+              {
+                "key": "3–8s",
+                "text": "Quick cuts: flour, wet dough, starter jar",
+                "chip": "PATTERN BREAK"
+              },
+              {
+                "key": "13–18s",
+                "text": "“My kitchen was cold.”",
+                "chip": "RE-HOOK"
+              },
+              {
+                "key": "23–27s",
+                "text": "Warm spot, finger poke test",
+                "chip": "VISUAL CHANGE"
+              },
+              {
+                "key": "27–30s",
+                "text": "Tall loaf sliced open",
+                "chip": "LOOP BACK"
+              }
+            ]
+          },
+          {
+            "heading": "LOOP LINE",
+            "lines": [
+              {
+                "key": "Ending",
+                "text": "“…it was the temperature.” Cut back to the flat-loaf thud",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Retention script: watch to the end",
+      "upsell_pack": "UGC Creator Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/ugc-creator-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full UGC Creator Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "tiktok script prompt",
+        "instagram reels script generator",
+        "video retention hooks",
+        "short form video script ai"
+      ],
+      "meta_description": "Turn any idea into a 30-45 second script with an open loop, mid-video re-hooks and an ending that flows back into the start.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/04-retention-script-reels-tiktok.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/04-retention-script-reels-tiktok.png"
+      }
+    },
+    {
+      "order": 5,
+      "id": "brand-pitch-dm-usage-rights-offer",
+      "slug": "brand-pitch-dm-usage-rights-offer",
+      "title": "Brand Pitch DM + Usage-Rights Offer: Land UGC Deals Without Sounding Desperate",
+      "category": "ugc-content",
+      "category_label": "UGC & Content",
+      "filter_tags": [
+        "ugc-content"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "hook": "Write a short brand DM, a follow-up and a clean usage-rights offer so brands know exactly what they're buying.",
+      "prompt_text": "You are a UGC creator coach who helps creators pitch brands like professionals: clear, specific and easy to say yes to.\n\nCreator: [YOUR NICHE, PLATFORM, CONTENT STYLE]\nBrand: [BRAND NAME]\nWhy this brand fits you (specific and real): [REASON]\nContent idea for this brand: [ONE CONCRETE VIDEO IDEA]\nDeliverables: [e.g. 1 video + 3 hooks + raw footage]\nYour base rate: [YOUR RATE OR \"ON REQUEST\"]\nUsage rights the brand might want: [e.g. organic reposting, paid ads for 30/90 days, whitelisting]\nPortfolio link: [LINK]\n\nWrite:\n\n1. INSTAGRAM / TIKTOK DM (under 60 words): friendly opener, specific reason, one content idea, one easy question. No flattery, no \"I love your brand so much\".\n\n2. EMAIL VERSION (under 120 words) with 3 subject lines.\n\n3. FOLLOW-UP DM (under 40 words) for 4-5 days later, adding value instead of \"just checking in\".\n\n4. USAGE-RIGHTS OFFER: a simple table the creator can send:\nUsage type | What the brand can do | Duration | Your fee\nInclude rows for organic reposting, paid ads, and whitelisting / spark ads. Put [YOUR FEE] placeholders instead of invented prices.\n\n5. REPLIES TO COMMON BRAND RESPONSES: \"What's your rate?\", \"Can we send product instead of paying?\", \"Can we use it in ads forever?\" - 2-3 sentences each, polite and firm.\n\nRules: never invent follower counts, past clients or results. Output in markdown.",
+      "example_input": "Creator: home coffee content on TikTok, cozy morning routine style. Brand: small specialty coffee roaster. Reason: I already brew their medium roast every morning. Idea: 'my 60-second pour-over morning' with the bag in frame. Deliverables: 1 video + 3 hooks + raw footage. Rate: on request. Usage: organic + paid ads 30 days. Link: [PORTFOLIO LINK]",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. DM (under 60 words)**\nHi [BRAND] team! I make cozy morning coffee videos on TikTok, and your medium roast is already part of my routine. Idea: a 60-second \"pour-over morning\" where the bag sits in frame the whole time, plus 3 hook variations for testing. Would you be open to seeing a quick concept outline?\n\n**2. EMAIL VERSION**\nSubject lines: pour-over idea for [BRAND] / a UGC concept for your medium roast / 60-second morning video idea\n\nHi [BRAND] team,\n\nI'm a UGC creator making cozy morning coffee content on TikTok. Your medium roast is already what I brew every day, which is why this idea felt natural.\n\nConcept: a 60-second \"pour-over morning\" video, filmed vertically, with your bag visible throughout and a calm voiceover about the routine.\n\nDeliverables: 1 finished video, 3 hook variations and raw footage.\n\nPortfolio: [PORTFOLIO LINK]\n\nWould a short outline be helpful?\n\n[YOUR NAME]\n\n**3. FOLLOW-UP DM**\nHi again! I sketched the 3 hook options for the pour-over video, starting with \"my quietest 60 seconds of the day\". Want me to send them over?\n\n**4. USAGE-RIGHTS OFFER**\n| Usage type | What the brand can do | Duration | Your fee |\n|---|---|---|---|\n| Base content | Receive the finished video for their own organic channels | Per agreement | [YOUR BASE RATE] |\n| Organic reposting | Repost on brand social accounts with creator credit | [30 / 90 DAYS] | [YOUR FEE] |\n| Paid ads | Use the video in paid ads on Meta / TikTok | 30 days | [YOUR FEE] |\n| Paid ads (extended) | Use the video in paid ads | 90 days | [YOUR FEE] |\n| Whitelisting / spark ads | Run ads from the creator's handle | [30 / 90 DAYS] | [YOUR FEE] |\n\n**5. REPLIES TO COMMON BRAND RESPONSES**\n- \"What's your rate?\": \"Happy to share. My rate depends on deliverables and usage, so could you confirm whether you'd like organic use only or paid ad rights too? I'll send a clear quote right after.\"\n- \"Can we send product instead of paying?\": \"Thank you for the offer! I keep gifted product separate from paid work, but I'm glad to talk about a smaller package that fits your budget.\"\n- \"Can we use it in ads forever?\": \"I license ad usage for a set period so both sides know what's covered. I'm happy to quote 30 days, 90 days, or a longer term if you need it.\"",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Cozy coffee creator pitching a small specialty roaster",
+        "blocks": [
+          {
+            "heading": "DM · UNDER 60 WORDS",
+            "lines": [
+              {
+                "key": "Opening",
+                "text": "“Your medium roast is already part of my routine.”",
+                "chip": null
+              },
+              {
+                "key": "Idea",
+                "text": "A 60-second “pour-over morning” with the bag in frame",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "USAGE-RIGHTS OFFER",
+            "lines": [
+              {
+                "key": "Base content",
+                "text": "Brand’s own organic channels",
+                "chip": "YOUR FEE"
+              },
+              {
+                "key": "Organic repost",
+                "text": "30 or 90 days, creator credited",
+                "chip": "YOUR FEE"
+              },
+              {
+                "key": "Paid ads",
+                "text": "30 or 90 days on Meta / TikTok",
+                "chip": "YOUR FEE"
+              },
+              {
+                "key": "Whitelisting",
+                "text": "Ads run from the creator’s handle",
+                "chip": "YOUR FEE"
+              }
+            ]
+          },
+          {
+            "heading": "REPLY TO “SEND PRODUCT INSTEAD”",
+            "lines": [
+              {
+                "key": "Reply",
+                "text": "“I keep gifted product separate from paid work, but I’m glad to talk about a smaller package.”",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Pitch brands, price the usage",
+      "upsell_pack": "UGC Creator Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/ugc-creator-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full UGC Creator Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "ugc pitch template",
+        "ugc usage rights",
+        "brand deal dm script",
+        "ugc creator email to brands"
+      ],
+      "meta_description": "Write a short brand DM, a follow-up and a clean usage-rights offer so brands know exactly what they're buying.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/05-brand-pitch-dm-usage-rights-offer.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/05-brand-pitch-dm-usage-rights-offer.png"
+      }
+    },
+    {
+      "order": 6,
+      "id": "luxury-product-macro-orbit",
+      "slug": "luxury-product-macro-orbit",
+      "title": "Luxury Product Macro Orbit: Turn One Photo Into a Premium Ad Shot",
+      "category": "photo-to-video",
+      "category_label": "Photo-to-Video",
+      "filter_tags": [
+        "photo-to-video"
+      ],
+      "target_tools": [
+        "Runway",
+        "Kling",
+        "Luma",
+        "Google Flow"
+      ],
+      "hook": "Animate a single product photo into a slow macro orbit with gliding highlights, without warping the label.",
+      "prompt_text": "Create a photo-to-video prompt for this product image.\n\nProduct: [PRODUCT, e.g. perfume bottle, watch, skincare jar]\nSurface and background in the photo: [e.g. black marble, cream linen]\nMood: [e.g. luxury, minimal, moody, fresh]\nAspect ratio: [9:16 / 1:1 / 16:9]\nDuration: [5-8] seconds\n\nWrite the final prompt in this structure, ready to paste into the video tool:\n\n1. SCENE LOCK: one sentence describing what must stay identical to the photo (product shape, label, logo, colors, proportions).\n2. CAMERA: a slow macro orbit of [DEGREES] degrees around the product, at [HEIGHT] height, smooth stabilized movement, slight push-in at the end.\n3. LIGHT: describe one moving light behavior (e.g. a soft highlight gliding across glass or metal, a rim light revealing edges).\n4. ATMOSPHERE: optional subtle background motion only (e.g. faint haze, soft bokeh shift). No new objects.\n5. LENS AND LOOK: macro lens feel, shallow depth of field, cinematic color grade matching the mood.\n6. END FRAME: product centered, label facing camera, sharp and readable.\n7. NEGATIVE PROMPT: warping, melting, label distortion, changed text, extra objects, flicker, jitter, hands, people.\n\nThen add:\n- A 4-beat storyboard table: Time | Camera | Light | What stays still\n- 3 tool tips: settings or wording to adjust if the label warps or the product changes shape.\n\nKeep the product honest: do not add features, ingredients or accessories that are not in the photo.",
+      "example_input": "Product: amber glass perfume bottle with gold cap. Surface: black marble with soft reflection. Mood: luxury, moody. Aspect ratio: 9:16. Duration: 6 seconds.",
+      "example_output_label": "STORYBOARD PREVIEW",
+      "example_output": "**FINAL PROMPT**\nScene lock: The amber glass perfume bottle with gold cap stays exactly as in the photo: same shape, label, logo, color and proportions.\nCamera: Slow macro orbit of 120 degrees from front-left to front-right, at bottle-shoulder height, smooth stabilized movement, ending with a slight push-in.\nLight: A soft warm highlight glides slowly across the glass from left to right, and a thin rim light traces the gold cap.\nAtmosphere: Faint haze drifts in the dark background; the marble reflection shifts subtly with the camera.\nLens and look: Macro lens feel, shallow depth of field, rich moody luxury color grade with deep blacks and warm amber tones.\nEnd frame: Bottle centered, label facing camera, sharp and readable.\nDuration 6 seconds, 9:16.\nNegative prompt: warping, melting, label distortion, changed text, extra objects, flicker, jitter, hands, people.\n\n**STORYBOARD**\n| Time | Camera | Light | What stays still |\n|---|---|---|---|\n| 0-1.5s | Starts front-left, begins slow orbit right | Soft highlight enters from the left edge of the glass | Bottle, label, cap, marble |\n| 1.5-3.5s | Continues orbit, passes the front | Highlight glides across the glass; rim light on gold cap | Label text sharp and unchanged |\n| 3.5-5s | Reaches front-right, begins slight push-in | Highlight fades toward the right edge | Background haze only drifts faintly |\n| 5-6s | Settles, centered | Even, soft key light | End frame: label facing camera, readable |\n\n**TOOL TIPS**\n- If the label warps: shorten the orbit (e.g. 60-90 degrees) and reduce motion strength.\n- If the bottle changes shape: add \"rigid glass object, no deformation\" to the scene lock.\n- If text gets garbled: keep the label facing camera for most of the clip and avoid fast moves near the end.",
+      "example_output_preview": {
+        "label": "STORYBOARD PREVIEW",
+        "sample_input": "Amber perfume bottle on black marble · 9:16 · 6 seconds",
+        "blocks": [
+          {
+            "heading": "SCENE LOCK",
+            "lines": [
+              {
+                "key": "Stays still",
+                "text": "Bottle, label, gold cap and marble stay exactly as in the photo",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "STORYBOARD",
+            "lines": [
+              {
+                "key": "0–1.5s",
+                "text": "Slow macro orbit begins; highlight enters from the left",
+                "chip": null
+              },
+              {
+                "key": "1.5–3.5s",
+                "text": "Orbit passes the front; rim light on the gold cap",
+                "chip": null
+              },
+              {
+                "key": "3.5–5s",
+                "text": "Slight push-in; highlight fades to the right",
+                "chip": null
+              },
+              {
+                "key": "5–6s",
+                "text": "Settles centered, label facing camera and readable",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "NEGATIVE PROMPT",
+            "lines": [
+              {
+                "key": "Avoid",
+                "text": "warping, melting, label distortion, flicker",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "One photo → premium product orbit",
+      "upsell_pack": "Photo-to-Video Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/photo-to-video-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Photo-to-Video Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "product photo to video ai",
+        "luxury product video prompt",
+        "kling product video prompt",
+        "runway image to video product"
+      ],
+      "meta_description": "Animate a single product photo into a slow macro orbit with gliding highlights, without warping the label.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/06-luxury-product-macro-orbit.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/06-luxury-product-macro-orbit.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/pinterest/06-luxury-product-macro-orbit.png",
+        "tiktok": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/tiktok/06-luxury-product-macro-orbit.png"
+      }
+    },
+    {
+      "order": 7,
+      "id": "cafe-food-steam-slowmo-loop",
+      "slug": "cafe-food-steam-slowmo-loop",
+      "title": "Seamless Steam Loop: Make Coffee & Food Photos Feel Fresh Out of the Kitchen",
+      "category": "photo-to-video",
+      "category_label": "Photo-to-Video",
+      "filter_tags": [
+        "photo-to-video"
+      ],
+      "target_tools": [
+        "Kling",
+        "Runway",
+        "Luma",
+        "Google Flow"
+      ],
+      "hook": "Turn a still coffee or food photo into a slow-motion steam loop that plays seamlessly on repeat for menus, Reels and ads.",
+      "prompt_text": "Create a photo-to-video prompt that turns this food or drink photo into a seamless slow-motion loop.\n\nSubject: [e.g. latte, bowl of ramen, fresh bread, pancakes with syrup]\nSetting in the photo: [e.g. wooden cafe table, morning window light]\nMotion you want: [e.g. steam rising, syrup dripping, cheese pull] - only motion that fits the photo\nLoop style: [SEAMLESS LOOP / ONE-WAY CLIP]\nAspect ratio: [9:16 / 1:1 / 4:5]\nDuration: [4-6] seconds\n\nWrite the final prompt ready to paste:\n\n1. SCENE LOCK: what must remain identical (dish, cup, plate, logo, text, colors, composition).\n2. CAMERA: locked off or extremely slow push-in, tripod feel.\n3. MOTION: describe the steam or food motion precisely: speed (slow motion), direction, softness, amount.\n4. LIGHT: subtle natural light behavior (e.g. warm window light shimmer).\n5. LOOP RULE: for a seamless loop, the motion must be continuous and gentle, and the first and last frames should match; avoid one-time events like a splash unless the loop style is one-way.\n6. LOOK: realistic food photography, natural colors, appetizing but not over-saturated.\n7. NEGATIVE PROMPT: extra steam clouds, smoke, morphing food, changing portions, garbled text, new objects, hands appearing, flicker, jump at loop point.\n\nThen add:\n- A storyboard table: Time | Camera | Motion | Loop note\n- A loop checklist with 4 checks before posting (e.g. watch the loop point 3 times, check the cup edges, check text).\n- 2 variations: one for a cozy cafe mood, one for a bright brunch ad.\n\nKeep it honest: do not add ingredients or toppings that are not in the photo.",
+      "example_input": "Subject: cappuccino in a white ceramic cup. Setting: wooden cafe table, morning window light from the left. Motion: steam rising. Loop style: seamless loop. Aspect ratio: 9:16. Duration: 5 seconds.",
+      "example_output_label": "STORYBOARD PREVIEW",
+      "example_output": "**FINAL PROMPT**\nScene lock: The white ceramic cappuccino cup, foam pattern, saucer and wooden table stay exactly as in the photo, with unchanged colors and composition.\nCamera: Locked off, tripod feel, no zoom.\nMotion: Thin, soft steam rises slowly from the foam in slow motion, curling gently upward and fading near the top of the frame. Steam amount stays subtle and consistent.\nLight: Warm morning window light from the left, with a very slight shimmer on the foam surface.\nLoop rule: Continuous gentle steam with no sudden bursts; first and last frames should match for a seamless loop.\nLook: Realistic cafe food photography, natural warm colors.\nDuration 5 seconds, 9:16.\nNegative prompt: extra steam clouds, smoke, morphing cup, changing foam pattern, garbled text, new objects, hands appearing, flicker, jump at loop point.\n\n**STORYBOARD**\n| Time | Camera | Motion | Loop note |\n|---|---|---|---|\n| 0-1s | Locked off | Thin steam begins rising from the center of the foam | Start frame = original photo |\n| 1-3s | Locked off | Steam curls slowly upward and slightly right, fading at the top | Keep steam soft, no bursts |\n| 3-4s | Locked off | Gentle continuous steam, light shimmer on foam | No change to cup or foam |\n| 4-5s | Locked off | Steam settles into the same pattern as the start | End frame matches start frame |\n\n**LOOP CHECKLIST**\n1. Play the clip 3 times in a row and watch the moment it restarts for a visible jump.\n2. Check the cup rim and handle: edges should stay straight and still.\n3. Check any text or logo on the cup for warping.\n4. Check that no hands, spoons or new objects appeared.\n\n**VARIATIONS**\n- Cozy cafe mood: add \"soft background blur, warm amber tones, gentle rain on a window behind, out of focus\".\n- Bright brunch ad: add \"bright airy daylight, clean white background tones, fresh morning feel\".",
+      "example_output_preview": {
+        "label": "STORYBOARD PREVIEW",
+        "sample_input": "Cappuccino on a wooden cafe table · 9:16 · 5 seconds",
+        "blocks": [
+          {
+            "heading": "SCENE LOCK",
+            "lines": [
+              {
+                "key": "Stays still",
+                "text": "Cup, foam pattern, saucer and table stay unchanged",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "STORYBOARD",
+            "lines": [
+              {
+                "key": "0–1s",
+                "text": "Locked-off camera; thin steam starts to rise",
+                "chip": "START = PHOTO"
+              },
+              {
+                "key": "1–3s",
+                "text": "Steam curls upward and fades near the top",
+                "chip": null
+              },
+              {
+                "key": "3–4s",
+                "text": "Gentle continuous steam, light shimmer on foam",
+                "chip": null
+              },
+              {
+                "key": "4–5s",
+                "text": "Steam settles into the opening pattern",
+                "chip": "END = START"
+              }
+            ]
+          },
+          {
+            "heading": "LOOP CHECK",
+            "lines": [
+              {
+                "key": "Test",
+                "text": "Play the clip 3× and watch the restart for a visible jump",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Coffee photo → seamless steam loop",
+      "upsell_pack": "Photo-to-Video Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/photo-to-video-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Photo-to-Video Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "coffee steam video ai",
+        "food photo to video",
+        "seamless loop ai video",
+        "ai video for restaurant menu"
+      ],
+      "meta_description": "Turn a still coffee or food photo into a slow-motion steam loop that plays seamlessly on repeat for menus, Reels and ads.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/07-cafe-food-steam-slowmo-loop.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/07-cafe-food-steam-slowmo-loop.png",
+        "tiktok": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/tiktok/07-cafe-food-steam-slowmo-loop.png"
+      }
+    },
+    {
+      "order": 8,
+      "id": "cinematic-real-estate-interior-push-in",
+      "slug": "cinematic-real-estate-interior-push-in",
+      "title": "Cinematic Interior Push-In: Turn One Room Photo Into a Listing Video Shot",
+      "category": "photo-to-video",
+      "category_label": "Photo-to-Video",
+      "filter_tags": [
+        "photo-to-video"
+      ],
+      "target_tools": [
+        "Runway",
+        "Kling",
+        "Luma",
+        "Google Flow"
+      ],
+      "hook": "Animate a single real estate or interior photo into a smooth cinematic push-in with natural light, keeping walls straight and the room honest.",
+      "prompt_text": "Create a photo-to-video prompt that turns this interior or real estate photo into a cinematic shot.\n\nRoom type: [e.g. living room, kitchen, bedroom, entryway]\nKey features visible: [e.g. large windows, fireplace, open shelving]\nTime of day / light in the photo: [e.g. bright daylight, golden hour, evening lamps]\nCamera move: [SLOW PUSH-IN / SLIDE LEFT TO RIGHT / GENTLE RISE]\nAspect ratio: [16:9 / 9:16]\nDuration: [5-8] seconds\n\nWrite the final prompt ready to paste:\n\n1. SCENE LOCK: architecture, walls, windows, doors, furniture and decor stay exactly as in the photo; straight lines remain straight.\n2. CAMERA: describe the chosen move with speed (slow), height (eye level), stabilization (gimbal-smooth), and where it ends.\n3. NATURAL MOTION: only subtle real-world motion (e.g. sheer curtains moving slightly, daylight shifting, tree shadows outside the window). No people appear.\n4. LIGHT: describe natural light behavior consistent with the photo.\n5. LOOK: cinematic real estate video, natural colors, realistic lens, no heavy filters.\n6. NEGATIVE PROMPT: warped walls, bent door frames, moving furniture, new objects, added windows, people, pets, flicker, fisheye distortion.\n\nThen add:\n- A storyboard table: Time | Camera position | Motion in scene | Geometry check\n- A short sequence plan: how to combine 3-4 animated room photos into a 20-second listing video (order of rooms, transition type, where to place a text overlay with address or price placeholder).\n- Honesty note: 2 lines on keeping the video truthful (no hiding flaws, no adding features).",
+      "example_input": "Room: bright living room with tall windows and a beige sofa. Light: daylight, late afternoon. Camera move: slow push-in. Aspect ratio: 16:9. Duration: 6 seconds.",
+      "example_output_label": "STORYBOARD PREVIEW",
+      "example_output": "**FINAL PROMPT**\nScene lock: The living room architecture, tall windows, walls, beige sofa and all decor stay exactly as in the photo; straight lines remain straight.\nCamera: Slow, gimbal-smooth push-in at eye level from the room entrance toward the windows, ending on a balanced wide view of the sofa and windows.\nNatural motion: Sheer curtains near the windows move very slightly, and late-afternoon daylight shifts softly across the floor. No people appear.\nLight: Warm late-afternoon daylight from the windows, soft and natural.\nLook: Cinematic real estate video, natural colors, realistic lens, no heavy filters.\nDuration 6 seconds, 16:9.\nNegative prompt: warped walls, bent door frames, moving furniture, new objects, added windows, people, pets, flicker, fisheye distortion.\n\n**STORYBOARD**\n| Time | Camera position | Motion in scene | Geometry check |\n|---|---|---|---|\n| 0-2s | At the entrance, eye level, begins slow push-in | Daylight steady, curtains still | Window frames vertical |\n| 2-4s | Moves forward smoothly toward the sofa | Curtains sway very slightly | Sofa edges unchanged |\n| 4-5s | Continues forward, slight reveal of window view | Soft light shifts across the floor | Walls straight, no bending |\n| 5-6s | Settles on balanced wide view | Curtains settle | Final frame matches room layout |\n\n**20-SECOND LISTING SEQUENCE**\n| Clip | Room | Length | Transition |\n|---|---|---|---|\n| 1 | Exterior / entryway | 4s | Fade in; overlay: [ADDRESS] |\n| 2 | Living room push-in | 6s | Soft crossfade |\n| 3 | Kitchen slide left to right | 5s | Soft crossfade |\n| 4 | Primary bedroom gentle rise | 5s | Fade out; overlay: [PRICE] / [CONTACT] |\n\n**HONESTY NOTE**\nDo not use motion, light or cropping to hide damage or flaws. Do not add features the property does not have, such as views, fireplaces or furniture.",
+      "example_output_preview": {
+        "label": "STORYBOARD PREVIEW",
+        "sample_input": "Bright living room with tall windows · 16:9 · 6 seconds",
+        "blocks": [
+          {
+            "heading": "SCENE LOCK",
+            "lines": [
+              {
+                "key": "Stays still",
+                "text": "Walls, windows, sofa and decor stay as in the photo; straight lines stay straight",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "STORYBOARD",
+            "lines": [
+              {
+                "key": "0–2s",
+                "text": "Eye-level push-in begins at the entrance",
+                "chip": null
+              },
+              {
+                "key": "2–4s",
+                "text": "Moves toward the sofa; curtains sway very slightly",
+                "chip": null
+              },
+              {
+                "key": "4–5s",
+                "text": "Late-afternoon light shifts across the floor",
+                "chip": null
+              },
+              {
+                "key": "5–6s",
+                "text": "Settles on a balanced wide view",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "HONESTY NOTE",
+            "lines": [
+              {
+                "key": "Rule",
+                "text": "Never hide flaws or add features the property doesn’t have",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Room photo → cinematic listing shot",
+      "upsell_pack": "Photo-to-Video Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/photo-to-video-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Photo-to-Video Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": {
+        "label": "Real Estate Agent Prompt Pack",
+        "url": "https://aipromptagent.ai/packs/real-estate-agent-prompt-pack/",
+        "status": 200
+      },
+      "seo_keywords": [
+        "real estate video ai",
+        "interior photo to video",
+        "listing video from photos",
+        "ai room walkthrough prompt"
+      ],
+      "meta_description": "Animate a single real estate or interior photo into a smooth cinematic push-in with natural light, keeping walls straight and the room honest.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/08-cinematic-real-estate-interior-push-in.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/08-cinematic-real-estate-interior-push-in.png",
+        "tiktok": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/tiktok/08-cinematic-real-estate-interior-push-in.png"
+      }
+    },
+    {
+      "order": 9,
+      "id": "etsy-shopify-listing-objection-faq",
+      "slug": "etsy-shopify-listing-objection-faq",
+      "title": "Etsy & Shopify Listing + Buyer-Objection FAQ: Answer Doubts Before They Ask",
+      "category": "ecommerce",
+      "category_label": "Etsy & Shopify",
+      "filter_tags": [
+        "ecommerce"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "hook": "Turn product facts into a clear listing and a buyer-objection FAQ that answers size, shipping, material and gift worries up front.",
+      "prompt_text": "You are an e-commerce listing writer for Etsy and Shopify. You write clear, specific listings that answer buyer doubts without hype.\n\nPlatform: [ETSY / SHOPIFY]\nProduct: [PRODUCT NAME]\nProduct facts (materials, size, colors, personalization, care, processing time, shipping): [LIST ALL FACTS]\nBuyer: [WHO BUYS IT AND WHY, e.g. gift for mom, home decor]\nCommon questions or complaints you get: [OPTIONAL]\nWords to avoid: [OPTIONAL]\n\nWrite:\n\n1. TITLE\n- Etsy: up to 140 characters, main keyword first, readable, no keyword stuffing.\n- Shopify: under 70 characters, clear product name + key attribute.\n\n2. FIRST PARAGRAPH (2-3 sentences): what it is, who it's for, and the main reason to choose it, based only on the facts.\n\n3. DETAILS BULLETS: 5-7 bullets covering materials, size, options, personalization, care.\n\n4. BUYER-OBJECTION FAQ: 5 questions a hesitant buyer would ask before purchase (e.g. sizing, shipping time, material quality, gift suitability, returns/personalization). Answer each in 1-2 sentences using only the facts. If a fact is missing, write [ADD: FACT NEEDED].\n\n5. TAGS / KEYWORDS: 13 Etsy tags (max 20 characters each) or 8 Shopify keywords.\n\n6. PHOTO PLAN: 5 listing photos, each with what it should show and which buyer doubt it answers.\n\nRules: no invented reviews, ratings, sales numbers, certifications or claims. Output in markdown.",
+      "example_input": "Platform: Etsy. Product: personalized leather journal. Facts: full-grain leather cover, 200 lined pages, A5 size (5.8 x 8.3 in), initials or name up to 12 characters debossed on front, colors: brown, tan, black; processing 3-5 business days. Buyer: gift for graduates, writers, coworkers.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. TITLE (Etsy)**\nPersonalized Leather Journal, Custom Name or Initials Notebook, A5 Leather Writing Journal, Graduation Gift for Him or Her, Writer Gift\n\n**2. FIRST PARAGRAPH**\nA full-grain leather journal made for daily notes, sketches and ideas. Add a name or initials on the front for a personal graduation, birthday or thank-you gift. Inside are 200 lined pages in a handy A5 size.\n\n**3. DETAILS**\n- Cover: full-grain leather\n- Size: A5, 5.8 x 8.3 in\n- Pages: 200 lined pages\n- Personalization: name or initials, up to 12 characters, debossed on the front\n- Colors: brown, tan, black\n- Processing time: 3-5 business days\n\n**4. BUYER-OBJECTION FAQ**\n| Question | Answer |\n|---|---|\n| How big is it? | It's A5 size, 5.8 x 8.3 inches, easy to carry in a bag or keep on a desk. |\n| What can I personalize? | A name or initials up to 12 characters, debossed on the front cover. Please double-check spelling before ordering. |\n| How long until it ships? | Each journal is prepared in 3-5 business days. [ADD: SHIPPING TIME] |\n| Is it a good gift? | Yes. Personalization makes it a thoughtful gift for graduates, writers and coworkers. [ADD: GIFT WRAP OPTION IF AVAILABLE] |\n| Can I return a personalized journal? | [ADD: YOUR RETURN POLICY FOR PERSONALIZED ITEMS] |\n\n**5. TAGS**\nleather journal, personalized journal, custom notebook, a5 journal, name journal, initials notebook, graduation gift, writer gift, gift for him, gift for her, leather notebook, debossed journal, coworker gift\n\n**6. PHOTO PLAN**\n| Photo | What it shows | Buyer doubt it answers |\n|---|---|---|\n| 1 | Front cover with sample name, all 3 colors | What will my personalization look like? |\n| 2 | Journal next to a phone or hand for scale | How big is it? |\n| 3 | Open journal showing lined pages | Are the pages good for writing? |\n| 4 | Close-up of leather texture and debossing | Is the material good quality? |\n| 5 | Journal in a gift setting with ribbon | Will it work as a gift? |",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Etsy · personalized leather journal · gift for graduates",
+        "blocks": [
+          {
+            "heading": "LISTING TITLE",
+            "lines": [
+              {
+                "key": "Title",
+                "text": "Personalized Leather Journal, Custom Name or Initials Notebook, A5 Leather Writing Journal…",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "BUYER-OBJECTION FAQ",
+            "lines": [
+              {
+                "key": "How big?",
+                "text": "A5, 5.8 × 8.3 in, easy to carry in a bag",
+                "chip": null
+              },
+              {
+                "key": "Personalize?",
+                "text": "Name or initials, up to 12 characters, debossed",
+                "chip": null
+              },
+              {
+                "key": "Ships when?",
+                "text": "Prepared in 3–5 business days",
+                "chip": null
+              },
+              {
+                "key": "Returns?",
+                "text": "[ADD: YOUR RETURN POLICY]",
+                "chip": "YOUR INPUT"
+              }
+            ]
+          },
+          {
+            "heading": "PHOTO PLAN",
+            "lines": [
+              {
+                "key": "5 photos",
+                "text": "Each one answers a single buyer doubt",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Etsy listings that answer doubts first",
+      "upsell_pack": "Pro Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/pro-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Pro Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": {
+        "label": "Etsy & Shopify Seller Prompt Pack",
+        "url": "https://aipromptagent.ai/packs/etsy-shopify-seller-prompt-pack/",
+        "status": 200
+      },
+      "seo_keywords": [
+        "etsy listing prompt",
+        "shopify product description chatgpt",
+        "etsy seo tags",
+        "product faq for shopify"
+      ],
+      "meta_description": "Turn product facts into a clear listing and a buyer-objection FAQ that answers size, shipping, material and gift worries up front.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/09-etsy-shopify-listing-objection-faq.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/09-etsy-shopify-listing-objection-faq.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/pinterest/09-etsy-shopify-listing-objection-faq.png"
+      }
+    },
+    {
+      "order": 10,
+      "id": "brain-dump-7-day-execution-matrix",
+      "slug": "brain-dump-7-day-execution-matrix",
+      "title": "Brain Dump to 7-Day Execution Matrix: Turn Mental Chaos Into a Ruthless Weekly Plan",
+      "category": "productivity",
+      "category_label": "Productivity",
+      "filter_tags": [
+        "productivity"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "hook": "Paste everything on your mind and get a 7-day plan with one priority per day, time blocks and a clear 'not this week' list.",
+      "prompt_text": "You are a blunt but supportive chief of staff. Your job is to turn a messy brain dump into a realistic 7-day execution plan.\n\nMy brain dump (paste everything: tasks, ideas, worries, errands, deadlines):\n[PASTE BRAIN DUMP]\n\nMy role / situation: [e.g. freelancer, small business owner, student, parent with a side project]\nHours I can realistically use per day: [e.g. weekdays 2 hours, weekend 4 hours]\nFixed commitments this week: [e.g. meetings, shifts, appointments with days]\nHard deadlines: [DEADLINES OR \"NONE\"]\nThe one outcome that would make this week a win: [GOAL]\n\nDo this:\n\n1. SORT THE DUMP: a table with columns Item | Type (TASK / PROJECT / IDEA / WORRY / ERRAND) | Impact on weekly goal (HIGH / MED / LOW) | Effort (S / M / L).\n\n2. PICK THE TOP 3 OUTCOMES for the week and explain in one line each why they matter most.\n\n3. 7-DAY EXECUTION MATRIX: a table with columns Day | One priority | Time block(s) | Small support tasks | Done when...\nRespect my available hours and fixed commitments. Put the hardest priority on the day with the most energy or time.\n\n4. NOT THIS WEEK: list items to deliberately postpone, and one line on why it's safe to wait.\n\n5. WORRY PARKING LOT: rewrite each worry as either a next action or \"no action needed now\".\n\n6. DAILY SHUTDOWN CHECK: 3 questions to answer at the end of each day.\n\nRules: be realistic, do not overload days. Do not invent deadlines I didn't give. Output in clean markdown tables.",
+      "example_input": "Brain dump: finish client proposal, invoice March clients, fix website contact form, dentist?, learn video editing, gym, birthday gift for sister Saturday, answer 20 emails, idea: newsletter, taxes paperwork, clean desk, call supplier about delayed order. Role: freelance designer. Hours: weekdays 3h focused, weekend 2h. Fixed: client call Tuesday 10am. Deadlines: proposal due Thursday. Weekly win: proposal sent and invoices paid.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. SORT THE DUMP**\n| Item | Type | Impact on weekly goal | Effort |\n|---|---|---|---|\n| Finish client proposal | TASK | HIGH | L |\n| Invoice March clients | TASK | HIGH | S |\n| Call supplier about delayed order | TASK | MED | S |\n| Fix website contact form | TASK | MED | M |\n| Answer 20 emails | TASK | MED | M |\n| Taxes paperwork | TASK | MED | L |\n| Birthday gift for sister (Saturday) | ERRAND | LOW | S |\n| Dentist? | ERRAND | LOW | S |\n| Gym | TASK | LOW | S |\n| Learn video editing | IDEA | LOW | L |\n| Newsletter idea | IDEA | LOW | M |\n| Clean desk | ERRAND | LOW | S |\n\n**2. TOP 3 OUTCOMES**\n1. Proposal sent by Thursday - it's the hard deadline and the biggest win.\n2. March invoices sent - directly tied to getting paid.\n3. Supplier call done - a delayed order can block client work.\n\n**3. 7-DAY EXECUTION MATRIX**\n| Day | One priority | Time block(s) | Small support tasks | Done when... |\n|---|---|---|---|---|\n| Monday | Draft proposal structure and pricing | 2h proposal + 1h admin | Invoice March clients | Outline + pricing drafted; invoices sent |\n| Tuesday | Write proposal draft | Client call 10am; 2h proposal | Call supplier; book dentist | Full first draft written |\n| Wednesday | Revise proposal | 2h proposal + 1h email | Answer emails in one batch | Draft reviewed and tightened |\n| Thursday | Send proposal | 1h final check + send | Fix contact form (if time) | Proposal sent before end of day |\n| Friday | Taxes paperwork | 2h paperwork + 1h email | Remaining emails; clean desk | Tax documents sorted into one folder |\n| Saturday | Birthday gift for sister | 1h errand | Gym | Gift bought |\n| Sunday | Weekly review + plan next week | 1h review | Decide on newsletter idea | Next week's top 3 chosen |\n\n**4. NOT THIS WEEK**\n- Learn video editing - useful later, no deadline.\n- Newsletter idea - park it in an ideas list.\n- Contact form fix can move to next week if Thursday gets tight, unless it's blocking inquiries.\n\n**5. WORRY PARKING LOT**\n- \"Dentist?\" -> Next action: book an appointment on Tuesday.\n- \"Supplier delayed order\" -> Next action: call supplier Tuesday afternoon.\n- \"20 emails\" -> Next action: one email batch on Wednesday and Friday.\n\n**6. DAILY SHUTDOWN CHECK**\n1. Did I finish today's one priority? If not, what's the next small step?\n2. What is tomorrow's one priority?\n3. Is anything new in my head that should go into the brain dump instead of keeping me up?",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Freelance designer · 12 messy to-dos · 3 hours per weekday",
+        "blocks": [
+          {
+            "heading": "TOP 3 OUTCOMES",
+            "lines": [
+              {
+                "key": "1",
+                "text": "Proposal sent by Thursday",
+                "chip": null
+              },
+              {
+                "key": "2",
+                "text": "March invoices sent",
+                "chip": null
+              },
+              {
+                "key": "3",
+                "text": "Supplier call done",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "7-DAY MATRIX",
+            "lines": [
+              {
+                "key": "Mon",
+                "text": "Draft proposal structure and pricing",
+                "chip": null
+              },
+              {
+                "key": "Thu",
+                "text": "Send the proposal",
+                "chip": null
+              },
+              {
+                "key": "Fri",
+                "text": "Taxes paperwork",
+                "chip": null
+              },
+              {
+                "key": "Sun",
+                "text": "Weekly review, choose next week’s top 3",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "NOT THIS WEEK",
+            "lines": [
+              {
+                "key": "Parked",
+                "text": "Learn video editing · newsletter idea",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Brain dump → 7-day execution plan",
+      "upsell_pack": "AI Command Center",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/ai-command-center-pro/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full AI Command Center",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "brain dump prompt",
+        "weekly planning chatgpt prompt",
+        "ai productivity planner",
+        "prioritize tasks with ai"
+      ],
+      "meta_description": "Paste everything on your mind and get a 7-day plan with one priority per day, time blocks and a clear 'not this week' list.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/10-brain-dump-7-day-execution-matrix.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/10-brain-dump-7-day-execution-matrix.png"
+      }
+    },
+    {
+      "order": 11,
+      "id": "year-end-2026-2027-ruthless-self-audit",
+      "slug": "year-end-2026-2027-ruthless-self-audit",
+      "title": "The 2026 -> 2027 Ruthless Self-Audit: Build Your Personal Operating System",
+      "category": "trending",
+      "category_label": "Trending · Year-End 2026",
+      "filter_tags": [
+        "trending"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "hook": "Run an honest year-end review of 2026 and leave with a one-page Personal Operating System for 2027, built only from what you tell it.",
+      "prompt_text": "You are a tough, fair personal strategist running my year-end review. Be honest and specific. No flattery, no motivational clichés.\n\nAnswer these questions honestly (short answers are fine):\n1. The 3 things I spent the most time on in 2026: [ANSWERS]\n2. What I'm proud of from 2026: [ANSWERS]\n3. What I started but didn't finish: [ANSWERS]\n4. What drained my energy: [ANSWERS]\n5. Habits that helped me / habits that hurt me: [ANSWERS]\n6. What I want 2027 to look like in one sentence: [ANSWER]\n7. Constraints in 2027 (time, money, responsibilities): [ANSWERS]\n\nThen produce:\n\nA. 2026 AUDIT (one screen)\n- Keep: what worked and should continue\n- Stop: what drained time or energy without payoff\n- Start: what was missing\n- Finish: unfinished projects worth completing, and unfinished projects worth dropping\n\nB. THE HARD TRUTH: the single pattern most likely to hold me back in 2027, in 3-4 direct sentences, based only on my answers.\n\nC. PERSONAL OPERATING SYSTEM FOR 2027 (one page)\n- North star for 2027 (one sentence)\n- 3 priorities, each with a \"why\" and a simple measure I can check monthly\n- Weekly rhythm: a simple table Day type | Focus (e.g. deep work days, admin day, rest day)\n- Daily minimum: the smallest action that keeps each priority alive on a bad day\n- Rules: 5 personal rules in \"I do / I don't\" format\n- Quarterly checkpoints: Q1-Q4, one question each\n\nD. FIRST 7 DAYS OF 2027: a short day-by-day starter plan.\n\nRules: use only what I wrote. Do not invent achievements, numbers or events. If an answer is vague, ask me one follow-up question at the end instead of guessing. Output in clean markdown.",
+      "example_input": "1. Client work, scrolling on my phone at night, planning a small online shop. 2. Kept all client deadlines; saved consistently. 3. Online shop (products chosen, never launched); fitness routine. 4. Night scrolling, too many small client revisions. 5. Helped: Sunday planning. Hurt: saying yes to every revision. 6. 'Launch the shop and have calmer evenings.' 7. Full-time client work, evenings only for the shop.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**A. 2026 AUDIT**\n| Keep | Stop | Start | Finish |\n|---|---|---|---|\n| Meeting every client deadline | Night scrolling | A fixed evening block for the shop | Online shop launch |\n| Saving consistently | Accepting unlimited revisions | A clear revision limit for clients | Fitness routine (restart small) |\n| Sunday planning | | | |\n\n**B. THE HARD TRUTH**\nYou keep your promises to clients, but not always to your own projects. The shop and the fitness routine didn't fail from lack of planning; they lost to evenings that disappeared into scrolling and extra revisions. If 2027 evenings stay unguarded, the shop will still be \"almost launched\" next December.\n\n**C. PERSONAL OPERATING SYSTEM FOR 2027**\n- **North star:** Launch the online shop while keeping evenings calm and client work reliable.\n- **Priorities:**\n| Priority | Why | Monthly check |\n|---|---|---|\n| Launch the online shop | It's the unfinished project you named | Is the shop live, or which launch step is done? |\n| Protect evenings | Calm evenings are part of your 2027 goal | How many evenings this month went to scrolling instead of rest or the shop? |\n| Keep client work healthy | It funds everything else | Did I hold my revision limit? |\n\n- **Weekly rhythm:**\n| Day type | Focus |\n|---|---|\n| Mon / Wed evenings | Shop work (one launch step each) |\n| Tue / Thu evenings | Rest, fitness, no shop tasks |\n| Sunday | Planning the week + review |\n\n- **Daily minimum:** Shop: write down the next launch step. Evenings: phone charges outside the bedroom. Fitness: 10 minutes of movement.\n- **Rules:**\n1. I do set a revision limit before starting client work.\n2. I don't open social apps after my evening cutoff.\n3. I do one shop task before any browsing.\n4. I don't start new projects before the shop launches.\n5. I do my Sunday planning every week.\n\n- **Quarterly checkpoints:**\n| Quarter | Question |\n|---|---|\n| Q1 | What is blocking the shop launch right now? |\n| Q2 | Is the shop live? If not, what is the smallest version that can launch? |\n| Q3 | Are my evenings calmer than in January? |\n| Q4 | What should I keep, stop, start and finish for 2028? |\n\n**D. FIRST 7 DAYS OF 2027**\n| Day | Starter action |\n|---|---|\n| 1 | List every remaining step to launch the shop |\n| 2 | Pick a phone charging spot outside the bedroom |\n| 3 | Write your client revision policy |\n| 4 | Complete the first launch step |\n| 5 | 10-minute workout |\n| 6 | Rest evening, no planning |\n| 7 | Sunday planning: choose next week's shop steps |",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Freelancer with a shop planned but never launched",
+        "blocks": [
+          {
+            "heading": "2026 AUDIT",
+            "lines": [
+              {
+                "key": "Keep",
+                "text": "Meeting every client deadline",
+                "chip": null
+              },
+              {
+                "key": "Stop",
+                "text": "Night scrolling",
+                "chip": null
+              },
+              {
+                "key": "Start",
+                "text": "A fixed evening block for the shop",
+                "chip": null
+              },
+              {
+                "key": "Finish",
+                "text": "Online shop launch",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "THE HARD TRUTH",
+            "lines": [
+              {
+                "key": "Verdict",
+                "text": "“You keep your promises to clients, but not always to your own projects.”",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "2027 OPERATING SYSTEM",
+            "lines": [
+              {
+                "key": "North star",
+                "text": "Launch the shop; keep evenings calm",
+                "chip": null
+              },
+              {
+                "key": "Day 1",
+                "text": "List every remaining step to launch the shop",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "2026 → 2027 ruthless self-audit",
+      "upsell_pack": "All-Access Bundle",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/all-access-bundle/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full All-Access Bundle",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "year end review prompt",
+        "chatgpt self audit prompt",
+        "2027 planning prompt",
+        "personal operating system ai"
+      ],
+      "meta_description": "Run an honest year-end review of 2026 and leave with a one-page Personal Operating System for 2027, built only from what you tell it.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/11-year-end-2026-2027-ruthless-self-audit.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/11-year-end-2026-2027-ruthless-self-audit.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/pinterest/11-year-end-2026-2027-ruthless-self-audit.png"
+      }
+    },
+    {
+      "order": 12,
+      "id": "2026-recap-end-credits-photo-video",
+      "slug": "2026-recap-end-credits-photo-video",
+      "title": "2026 Recap End Credits: Turn One Photo Into a Year-in-Review Movie Ending",
+      "category": "trending",
+      "category_label": "Trending · Year-End 2026",
+      "filter_tags": [
+        "photo-to-video",
+        "trending"
+      ],
+      "target_tools": [
+        "Kling",
+        "Runway",
+        "Google Flow",
+        "Luma"
+      ],
+      "hook": "Turn one favorite photo from 2026 into a cinematic 'end credits' clip with a slow pull-back and a title card for your year-in-review post.",
+      "prompt_text": "Create a photo-to-video prompt for a year-end recap clip inspired by movie end credits.\n\nPhoto: [DESCRIBE THE PHOTO: who or what is in it, setting, light]\nMood of 2026 for me: [e.g. adventurous, cozy, chaotic but good, proud]\nRecap style: [END CREDITS / VHS REWIND / SEASON FINALE]\nAspect ratio: [9:16 FOR TIKTOK/REELS / 4:5]\nDuration: [5-8] seconds\nTitle text for the ending (added later in an editor): [e.g. \"2026: THE END\" or \"See you in 2027\"]\n\nWrite:\n\n1. FINAL VIDEO PROMPT ready to paste, including:\n- Scene lock: people, faces, pets and objects stay identical to the photo; no new people.\n- Camera: slow cinematic pull-back or crane-up that reveals more of the scene, as if the movie is ending.\n- Motion: subtle natural movement only (e.g. hair in the breeze, light flicker, gentle background motion).\n- Light and look: match the recap style (end credits = warm film grain and soft fade; VHS rewind = slight tape texture and retro color; season finale = dramatic soft light and slow fade to black).\n- Ending: last second leaves clean empty space for a title card.\n- Negative prompt: face changes, identity drift, extra limbs, warped hands, new people, text artifacts, flicker.\n\n2. STORYBOARD table: Time | Camera | Motion | Edit note\n\n3. EDITING PLAN in CapCut or any editor: where to add the title text, a fade, and music timing. Do not ask the video model to render text.\n\n4. CAPTION + ON-SCREEN HOOK for the post (no invented stats).\n\nRules: keep real people recognizable and unchanged. Only use photos you have the right to use.",
+      "example_input": "Photo: me and my dog sitting on a porch at sunset, warm light. Mood: cozy, proud. Style: END CREDITS. Aspect ratio: 9:16. Duration: 6 seconds. Title: '2026: That's a Wrap'.",
+      "example_output_label": "STORYBOARD PREVIEW",
+      "example_output": "**FINAL VIDEO PROMPT**\nScene lock: The person and the dog on the porch stay exactly as in the photo: same faces, fur, clothing, pose and setting. No new people or animals.\nCamera: Slow cinematic pull-back and slight crane-up, starting from a medium shot and revealing more of the porch and sunset sky, like the closing shot of a movie.\nMotion: Subtle natural movement only: the dog's ears twitch gently, a light breeze moves hair and leaves, warm sunset light shifts softly.\nLight and look: Warm golden film look with soft film grain, gentle vignette, colors true to the photo.\nEnding: In the last second, the camera settles wide with clean sky space at the top for a title card added later.\nDuration 6 seconds, 9:16.\nNegative prompt: face changes, identity drift, extra limbs, warped hands, new people, text artifacts, flicker.\n\n**STORYBOARD**\n| Time | Camera | Motion | Edit note |\n|---|---|---|---|\n| 0-2s | Medium shot, begins slow pull-back | Dog's ears twitch, soft breeze | Optional small hook text: \"2026\" |\n| 2-4s | Continues pull-back and slight crane-up | Hair and leaves move gently | Keep faces clear |\n| 4-5s | Reveals porch and sunset sky | Warm light shifts softly | Music swells |\n| 5-6s | Settles wide | Motion calms | Fade slightly; add title \"2026: That's a Wrap\" in the sky area |\n\n**EDITING PLAN**\n1. Import the clip into your editor and trim to 6 seconds.\n2. Add the title text only in the editor, during 5-6s, centered in the sky area.\n3. Add a soft fade at the end (about 0.5s).\n4. Pick music with a gentle ending and align the final note with the title reveal.\n5. Optional: add light film grain overlay if the clip looks too clean.\n\n**CAPTION + ON-SCREEN HOOK**\n- On-screen hook: 2026, the closing scene\n- Caption: One photo, one sunset, one good boy. That's a wrap on 2026.",
+      "example_output_preview": {
+        "label": "STORYBOARD PREVIEW",
+        "sample_input": "Person and dog on a porch at sunset · 9:16 · 6 seconds",
+        "blocks": [
+          {
+            "heading": "SCENE LOCK",
+            "lines": [
+              {
+                "key": "Stays still",
+                "text": "Person and dog stay exactly as in the photo; no new people or animals",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "STORYBOARD",
+            "lines": [
+              {
+                "key": "0–2s",
+                "text": "Medium shot, slow pull-back; the dog’s ears twitch",
+                "chip": null
+              },
+              {
+                "key": "2–4s",
+                "text": "Pull-back with a slight crane-up",
+                "chip": null
+              },
+              {
+                "key": "4–5s",
+                "text": "Reveals the porch and sunset sky; music swells",
+                "chip": null
+              },
+              {
+                "key": "5–6s",
+                "text": "Settles wide; title added later in your editor",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "NEGATIVE PROMPT",
+            "lines": [
+              {
+                "key": "Avoid",
+                "text": "face changes, identity drift, extra limbs, flicker",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "One photo → 2026 end credits",
+      "upsell_pack": "Photo-to-Video Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/photo-to-video-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Photo-to-Video Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "2026 recap ai video",
+        "year in review video trend",
+        "ai end credits video",
+        "photo to video recap prompt"
+      ],
+      "meta_description": "Turn one favorite photo from 2026 into a cinematic 'end credits' clip with a slow pull-back and a title card for your year-in-review post.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/12-2026-recap-end-credits-photo-video.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/x/12-2026-recap-end-credits-photo-video.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/pinterest/12-2026-recap-end-credits-photo-video.png",
+        "tiktok": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-01/social-cards/tiktok/12-2026-recap-end-credits-photo-video.png"
+      }
+    }
+  ]
+}
