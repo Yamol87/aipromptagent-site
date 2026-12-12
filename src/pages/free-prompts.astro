@@ -1,9 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
 import PromptCard from '../components/PromptCard.astro';
-import { allExamplesRoundRobin, getProduct } from '../data/catalog';
-import { jsonForScript } from '../lib/text';
 import SignupForm from '../components/SignupForm.astro';
+import ViralPrompts from '../components/ViralPrompts.astro';
+import { allExamplesRoundRobin, getProduct } from '../data/catalog';
+import { freePromptFaq, freePromptItemListJsonLd } from '../data/free-prompts';
+import { faqJsonLd } from '../lib/seo';
+import { jsonForScript } from '../lib/text';
 
 const ordered = allExamplesRoundRobin();
 const visible = ordered.slice(0, 3);
@@ -18,14 +21,14 @@ const locked = ordered.slice(3).map((example) => {
 const fromPacks = [...new Set(visible.map((example) => getProduct(example.packSlug).name))];
 const title = 'Free ChatGPT Prompts for Business | AI Prompt Agent';
 const description =
-  'Free ChatGPT prompts for business: copy 3 prompts now. Etsy, real estate, UGC, sales and small business. Paste into ChatGPT, Claude or Gemini.';
+  'Free ChatGPT prompts for business: copy 3 now, plus 12 free prompts for UGC, photo-to-video, and Etsy & Shopify.';
 const crumbs = [
   { name: 'Home', path: '/' },
   { name: 'Free prompts', path: '/free-prompts/' },
 ];
 ---
 
-<Base title={title} description={description} crumbs={crumbs}>
+<Base title={title} description={description} jsonLd={[freePromptItemListJsonLd(), faqJsonLd(freePromptFaq)]} crumbs={crumbs}>
   <section class="page-intro">
     <div class="wrap">
       <p class="eyebrow">Free prompts</p>
@@ -62,4 +65,5 @@ const crumbs = [
       <script id="locked-prompts" type="application/json" set:html={jsonForScript(locked)} />
     </div>
   </section>
+  <ViralPrompts />
 </Base>

@@ -1,0 +1,97 @@
+---
+import { highlightPrompt } from '../lib/text';
+import { renderExampleMarkdown } from '../lib/example-markdown';
+import { chipClass, freePromptPage, verifiedPath, type FreePrompt } from '../data/free-prompts';
+
+interface Props {
+  item: FreePrompt;
+}
+
+const { item } = Astro.props;
+const tags = [...new Set(item.filter_tags)].join(' ');
+const index = String(item.order).padStart(2, '0');
+const packHref = verifiedPath(item.upsell_pack_url);
+const shopHref = verifiedPath(item.shop_url);
+const related = item.related_pack
+  ? { label: item.related_pack.label, href: verifiedPath(item.related_pack.url) }
+  : null;
+const exampleHtml = renderExampleMarkdown(item.example_output);
+---
+
+<article id={item.slug} class="viral-card" data-viral-tags={tags}>
+  <header class="viral-head">
+    <div class="viral-meta">
+      <span class="viral-index">{index}</span>
+      <span class="viral-cat">{item.category_label}</span>
+      <ul class="viral-tools">
+        {item.target_tools.map((tool) => (
+          <li class="viral-tool"><span class="dot" aria-hidden="true"></span>{tool}</li>
+        ))}
+      </ul>
+    </div>
+    <h3>{item.title}</h3>
+    <p class="viral-hook">{item.hook}</p>
+  </header>
+
+  <div class="viral-prompt">
+    <div class="viral-prompt-bar">
+      <span>Prompt</span>
+      <button
+        class="copy-btn viral-copy"
+        type="button"
+        data-copy={encodeURIComponent(item.prompt_text)}
+        data-copied-label="Copied ✓"
+        data-copied-ms="2000"
+      >
+        Copy prompt
+      </button>
+    </div>
+    <pre class="viral-code" set:html={highlightPrompt(item.prompt_text)} />
+  </div>
+
+  <details class="viral-example" open>
+    <summary>
+      <span class="viral-example-label">{item.example_output_label}</span>
+    </summary>
+    <p class="viral-sample">
+      <span class="k">Sample input</span>
+      {item.example_input}
+    </p>
+    {item.example_output_preview.blocks.map((block) => (
+      <section class="ex-block">
+        <h4>{block.heading}</h4>
+        <ul>
+          {block.lines.map((line) => (
+            <li class="ex-line">
+              <span class="ex-key">{line.key}</span>
+              <span class="ex-text">{line.text}</span>
+              {line.chip && <span class={chipClass(line.chip)}>{line.chip}</span>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <details class="viral-full">
+      <summary>
+        <span class="when-closed">Show full example output</span>
+        <span class="when-open">Hide full example output</span>
+      </summary>
+      <div class="viral-md" set:html={exampleHtml} />
+    </details>
+  </details>
+
+  <p class="viral-disclaimer">{freePromptPage.example_output_disclaimer}</p>
+
+  <footer class="viral-cta">
+    <a class="btn btn-primary" href={packHref}>{item.upsell_cta_label}</a>
+    <p class="viral-links">
+      <a href={shopHref}>Browse all packs</a>
+      {related && (
+        <>
+          <span aria-hidden="true"> · </span>
+          <a href={related.href}>{related.label}</a>
+        </>
+      )}
+    </p>
+  </footer>
+</article>
