@@ -1,0 +1,938 @@
+{
+  "batch_id": "2026-12-12-batch-03",
+  "language": "en-US",
+  "count": 10,
+  "generated_at": "2026-12-12",
+  "source": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/prompts.json",
+  "page": {
+    "url": "https://aipromptagent.ai/free-prompts/",
+    "shop_url": "https://aipromptagent.ai/shop/",
+    "suggested_section_heading": "More free prompts you can copy today",
+    "suggested_section_intro": "Ten more free, copy-and-paste prompts for ChatGPT, Claude, Gemini and top photo-to-video tools. Each one comes with an example output so you can see what to expect before you try it.",
+    "example_output_disclaimer": "Illustrative example output, condensed for readability. Your results will vary by input and AI tool.",
+    "filters": [
+      {
+        "id": "all",
+        "label": "All"
+      },
+      {
+        "id": "business",
+        "label": "Business"
+      },
+      {
+        "id": "ugc-content",
+        "label": "UGC & Content"
+      },
+      {
+        "id": "photo-to-video",
+        "label": "Photo-to-Video"
+      },
+      {
+        "id": "ecommerce",
+        "label": "Etsy & Shopify"
+      },
+      {
+        "id": "productivity",
+        "label": "Productivity"
+      },
+      {
+        "id": "trending",
+        "label": "Trending"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are these prompts really free?",
+        "a": "Yes. Copy any prompt on this page and paste it into ChatGPT, Claude, Gemini or a photo-to-video tool. No signup is needed to copy them."
+      },
+      {
+        "q": "Which AI tools do these prompts work with?",
+        "a": "The text prompts are written for ChatGPT, Claude and Gemini. The photo-to-video prompts are written for Runway, Kling, Luma and Google Flow. Each prompt lists its tools."
+      },
+      {
+        "q": "What does the Example Output show?",
+        "a": "It shows a condensed, illustrative result for a sample input, so you can see the structure you will get. Your own results will differ."
+      },
+      {
+        "q": "How do I use a prompt?",
+        "a": "Copy it, replace every [BRACKETED] field with your own details, and paste it into your AI tool. For photo-to-video prompts, upload your photo first."
+      },
+      {
+        "q": "Where can I find more prompts?",
+        "a": "The prompt packs in the shop contain larger, organized collections for business, UGC, e-commerce, real estate and photo-to-video."
+      }
+    ]
+  },
+  "verified_urls": {
+    "https://aipromptagent.ai/packs/pro-prompt-pack/": 200,
+    "https://aipromptagent.ai/packs/ugc-creator-prompt-pack/": 200,
+    "https://aipromptagent.ai/packs/photo-to-video-prompt-pack/": 200,
+    "https://aipromptagent.ai/packs/ai-command-center-pro/": 200,
+    "https://aipromptagent.ai/packs/all-access-bundle/": 200,
+    "https://aipromptagent.ai/free-prompts/": 200,
+    "https://aipromptagent.ai/shop/": 200,
+    "https://aipromptagent.ai/packs/etsy-shopify-seller-prompt-pack/": 200
+  },
+  "items": [
+    {
+      "order": 1,
+      "id": "pricing-tier-anchor-architect",
+      "slug": "pricing-tier-anchor-architect",
+      "title": "Pricing Tier & Anchor Architect: Turn One Flat Service Into a Good / Better / Best Offer Table",
+      "category": "business",
+      "category_label": "Business",
+      "filter_tags": [
+        "business"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "hook": "Paste your one-price service and get a clean 3-tier Good / Better / Best pricing table with an anchor, a recommended tier and the sales lines to present it.",
+      "prompt_text": "Act as a pricing strategist for small service businesses. You turn one flat offer into a clear 3-tier menu that helps buyers choose without pressure.\n\nMy service: [WHAT YOU SELL AND TO WHOM]\nCurrent price and what is included: [CURRENT PRICE AND DELIVERABLES]\nTypical client problem: [MAIN PROBLEM CLIENTS WANT SOLVED]\nThings I could add or remove: [OPTIONAL EXTRAS, FASTER DELIVERY, SUPPORT, DONE-FOR-YOU PARTS, LIMITS]\nPricing rules: [OPTIONAL: price floor, prices you never go below, or \"suggest tiers only\"]\n\nDeliver:\n\n1. TIER LOGIC. In 3-5 lines explain what separates the tiers (scope, speed, access, done-for-you vs done-with-you).\n\n2. 3-TIER TABLE. Columns: | | GOOD | BETTER (recommended) | BEST |\nRows: Who it's for | Core deliverable | Extras included | Speed / timeline | Access & support | Limits | Price | One-line pitch.\nIf I gave prices, use them. If not, write [SET PRICE] and suggest how each tier should relate to the others (e.g. entry, middle anchor, premium) without inventing market data.\n\n3. ANCHOR & RECOMMENDATION. Explain which tier acts as the anchor and why the middle tier should be the easy choice.\n\n4. NAMES. Suggest 3 sets of tier names that fit my audience (plain, premium, playful).\n\n5. SALES LINES. Write 3 short lines I can say or write when presenting the table, plus 2 answers to \"Can I just get the cheapest one?\"\n\n6. RISKS CHECK. List anything in the tiers that could confuse buyers, cannibalize the top tier, or promise more than I can deliver.\n\nRules: use only what I provide. Do not invent results, client counts or conversion statistics. Whole dollars only if prices appear. Honest, no fake urgency. Output in clean markdown.",
+      "example_input": "Service: brand identity design for small local businesses. Current price: one flat package with logo, color palette and 2 revisions. Typical client problem: they look inconsistent across website, signs and social media. Could add or remove: brand guidelines PDF, social media templates, signage files, rush delivery, a handoff call. Pricing rules: suggest tiers only.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. TIER LOGIC**\nThe tiers grow by how much of the brand system the client receives and how much help they get using it. Good solves the logo. Better solves consistency everywhere. Best adds speed and a guided handoff.\n\n**2. 3-TIER TABLE**\n| | GOOD | BETTER (recommended) | BEST |\n|---|---|---|---|\n| Who it's for | New business that needs a clean logo | Business that shows up in several places | Business opening or rebranding on a deadline |\n| Core deliverable | Logo + color palette | Logo + palette + typography | Full identity system |\n| Extras included | 2 revisions | Social media templates, brand guidelines PDF | Everything in Better + signage files, email signature |\n| Speed / timeline | Standard | Standard | Rush option |\n| Access & support | Email | Email + 1 check-in | Handoff call walking through every file |\n| Limits | Logo files only | No print signage files | None |\n| Price | [SET PRICE: entry] | [SET PRICE: middle, clearly above Good] | [SET PRICE: premium, clearly above Better] |\n| One-line pitch | \"Look professional from day one.\" | \"Look the same everywhere your customers see you.\" | \"Launch fully branded, fast, with every file explained.\" |\n\n**3. ANCHOR & RECOMMENDATION**\nBEST is the anchor: it shows the full value of a complete system. BETTER becomes the easy choice because it fixes the real problem (inconsistency) without the premium price of BEST. GOOD stays as a safe, simple entry point.\n\n**4. NAMES**\n- Plain: Starter / Complete / Launch\n- Premium: Essential Identity / Signature Brand / Full Brand House\n- Playful: The Logo / The Whole Look / The Grand Opening\n\n**5. SALES LINES**\n- \"Most local businesses I work with need to look consistent, not just have a logo, so Better is built for that.\"\n- \"Here are three ways we can work together. Which one sounds closest to what you need?\"\n- \"If you're opening soon, Best adds the rush option and a handoff call.\"\n- \"Can I just get the cheapest one?\" -> \"Absolutely. Good gives you a clean logo and palette. If you later want templates or guidelines, we can upgrade.\"\n- \"Can I just get the cheapest one?\" -> \"Sure. Just so you know, Better includes the social templates, which saves you designing those yourself.\"\n\n**6. RISKS CHECK**\n- If GOOD already includes guidelines, BETTER has no clear reason to exist.\n- Rush delivery in BEST must be realistic for your schedule.\n- Keep tier names short so the table is readable on a phone.",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Brand identity design for local businesses · suggest tiers only",
+        "blocks": [
+          {
+            "heading": "3-TIER TABLE",
+            "lines": [
+              {
+                "key": "Good",
+                "text": "Logo + color palette · “Look professional from day one.”",
+                "chip": "ENTRY"
+              },
+              {
+                "key": "Better",
+                "text": "Logo + palette + typography + social templates + guidelines",
+                "chip": "RECOMMENDED"
+              },
+              {
+                "key": "Best",
+                "text": "Full identity system + rush option + handoff call",
+                "chip": "ANCHOR"
+              }
+            ]
+          },
+          {
+            "heading": "ANCHOR & RECOMMENDATION",
+            "lines": [
+              {
+                "key": "Anchor",
+                "text": "BEST shows the full value; BETTER fixes the real problem: inconsistency",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "SALES LINE",
+            "lines": [
+              {
+                "key": "Present",
+                "text": "“Here are three ways we can work together. Which one sounds closest?”",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "One flat price → a 3-tier offer",
+      "upsell_pack": "Pro Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/pro-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Pro Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "pricing tiers prompt",
+        "good better best pricing",
+        "chatgpt pricing strategy",
+        "service pricing table template"
+      ],
+      "meta_description": "Paste your one-price service and get a clean 3-tier Good / Better / Best pricing table with an anchor, a recommended tier and the sales lines to present it.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/01-pricing-tier-anchor-architect.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/01-pricing-tier-anchor-architect.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/pinterest/01-pricing-tier-anchor-architect.png"
+      }
+    },
+    {
+      "order": 2,
+      "id": "client-case-study-proof-sheet-linkedin-story",
+      "slug": "client-case-study-proof-sheet-linkedin-story",
+      "title": "Client Case Study Interview: Turn One Happy Client Into a 1-Page Proof Sheet & LinkedIn Story (No Invented Metrics)",
+      "category": "business",
+      "category_label": "Business",
+      "filter_tags": [
+        "business"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "hook": "Answer 8 interview questions about one real client project and get a one-page case study, a LinkedIn story post and a short quote request you can send for approval.",
+      "prompt_text": "Act as a case study writer and interviewer for service businesses. You turn real client work into proof that is honest, specific and easy to read.\n\nMODE: [INTERVIEW / WRITE]\n\nIf MODE = INTERVIEW: Ask me these questions ONE AT A TIME and wait for my answer after each:\n1. Who was the client (industry, size, role of the person you worked with)?\n2. What problem or situation brought them to you, in their words if possible?\n3. What had they tried before?\n4. What did you actually do, step by step?\n5. What changed afterward? Only facts you can verify (deliverables, timelines, feedback, numbers the client approved).\n6. Do you have a direct quote from the client? Paste it exactly, or say no.\n7. What permission do you have to share (name, logo, quote, numbers)?\n8. Where will this be used (website, proposal, LinkedIn, sales email)?\nThen switch to WRITE automatically.\n\nIf MODE = WRITE: Here are my answers:\n[PASTE YOUR ANSWERS]\n\nDeliver:\n\n1. 1-PAGE PROOF SHEET with sections: Headline | Client snapshot | The challenge | What we did (3-5 steps) | What changed (facts only) | Client quote (only if provided) | Next step / CTA.\n\n2. LINKEDIN STORY POST (120-200 words): hook line, short story, lesson, soft CTA. No hype.\n\n3. SHORT VERSION: a 2-3 sentence blurb for proposals.\n\n4. APPROVAL MESSAGE: a polite note to the client asking them to approve the wording and quote.\n\n5. GAPS LIST: facts or permissions that are missing and what I should ask the client.\n\nRules: never invent metrics, results, quotes or client names. If a result is not verified, describe the deliverable instead. Respect permissions. Output in clean markdown.",
+      "example_input": "MODE: WRITE. Answers: 1) A family-owned bakery with two locations; I worked with the co-owner. 2) Their online ordering page was confusing and customers called to place orders instead. 3) They tried editing the page themselves. 4) I mapped the order flow, rewrote the menu categories, simplified checkout steps and tested it on phones. 5) The new page launched in three weeks; the co-owner said phone orders for simple items dropped and staff had more time at the counter (no exact numbers approved). 6) Quote: 'People finally find what they want without calling us.' 7) Permission to use first name and quote, not the business name. 8) Website and LinkedIn.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. 1-PAGE PROOF SHEET**\n\n**Headline:** From confusing checkout to \"people finally find what they want\"\n\n**Client snapshot:** Co-owner of a family-owned bakery with two locations. (Business name withheld by request.)\n\n**The challenge:** The online ordering page was hard to follow, so customers called the bakery to place orders instead of ordering online. The team had tried editing the page themselves.\n\n**What we did:**\n1. Mapped the full order flow from menu to checkout.\n2. Rewrote the menu categories so items were easier to find.\n3. Simplified the checkout steps.\n4. Tested the new flow on phones.\n\n**What changed:** The new page launched in three weeks. The co-owner reported fewer phone orders for simple items and more time for staff at the counter.\n\n**Client quote:** \"People finally find what they want without calling us.\"\n\n**Next step:** Want your ordering page to be this easy? Book a quick walkthrough.\n\n---\n\n**2. LINKEDIN STORY POST**\nA bakery's customers kept calling to order.\nNot because they liked calling. Because the online ordering page was confusing.\n\nThe co-owner had tried fixing it herself. It still didn't click.\n\nSo we started at the beginning: we mapped every step a customer takes, from opening the menu to paying.\n\nThen we:\n- rewrote the menu categories\n- cut unnecessary checkout steps\n- tested everything on phones, where most orders happen\n\nThree weeks later, the new page was live.\n\nThe co-owner told us phone orders for simple items dropped, and her staff had more time at the counter.\n\nHer words: \"People finally find what they want without calling us.\"\n\nThe lesson: when customers pick up the phone, it's often a sign the website is making them work too hard.\n\nIf your customers keep calling for things they should be able to do online, send me a message.\n\n---\n\n**3. SHORT VERSION**\nWe helped the co-owner of a two-location family bakery rebuild a confusing online ordering page: clearer menu categories, fewer checkout steps and mobile testing, launched in three weeks. The co-owner reported fewer phone orders for simple items.\n\n---\n\n**4. APPROVAL MESSAGE**\nHi [FIRST NAME], thank you again for working together. I wrote a short case study about the ordering page project and attached it here. Could you check that the wording and your quote are accurate and okay to share? I'll only use your first name, as agreed. Thanks!\n\n---\n\n**5. GAPS LIST**\n- No approved numbers: keep results qualitative unless the client approves figures.\n- Confirm permission to mention \"two locations\" if it could identify the bakery.",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Family-owned bakery, two locations · no approved numbers",
+        "blocks": [
+          {
+            "heading": "1-PAGE PROOF SHEET",
+            "lines": [
+              {
+                "key": "Headline",
+                "text": "From confusing checkout to “people finally find what they want”",
+                "chip": null
+              },
+              {
+                "key": "Changed",
+                "text": "New page launched in three weeks; fewer phone orders for simple items",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "CLIENT QUOTE",
+            "lines": [
+              {
+                "key": "Quote",
+                "text": "“People finally find what they want without calling us.”",
+                "chip": "APPROVED"
+              }
+            ]
+          },
+          {
+            "heading": "GAPS LIST",
+            "lines": [
+              {
+                "key": "Rule",
+                "text": "No approved numbers: keep results qualitative unless the client approves figures",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "One happy client → a case study",
+      "upsell_pack": "Pro Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/pro-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Pro Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "case study template prompt",
+        "client case study chatgpt",
+        "linkedin case study post",
+        "one page case study"
+      ],
+      "meta_description": "Answer 8 interview questions about one real client project and get a one-page case study, a LinkedIn story post and a short quote request you can send for approval.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/02-client-case-study-proof-sheet-linkedin-story.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/02-client-case-study-proof-sheet-linkedin-story.png"
+      }
+    },
+    {
+      "order": 3,
+      "id": "comment-reply-video-followup-script",
+      "slug": "comment-reply-video-followup-script",
+      "title": "Comment Reply Video Script: Turn One Viewer Comment Into a 20-Second Follow-Up Reel or TikTok",
+      "category": "ugc-content",
+      "category_label": "UGC & Content",
+      "filter_tags": [
+        "ugc-content"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "CapCut"
+      ],
+      "hook": "Paste a real comment from your video and get a ready-to-film reply script with the comment sticker placement, timed beats, on-screen text and a question that invites the next comment.",
+      "prompt_text": "Act as a short-form video scriptwriter who specializes in reply videos (videos that answer a viewer's comment using the platform's reply-to-comment feature).\n\nMy niche: [NICHE]\nOriginal video topic: [WHAT THE ORIGINAL VIDEO WAS ABOUT]\nThe comment I want to reply to (paste exactly): [PASTE COMMENT]\nMy take or answer: [YOUR HONEST ANSWER OR OPINION]\nTone: [FRIENDLY / FUNNY / DIRECT / CALM EXPERT]\nPlatform: [TIKTOK / INSTAGRAM REELS / YOUTUBE SHORTS]\n\nDeliver 3 reply video options. For each option:\n\n1. ANGLE NAME and why this angle fits the comment.\n\n2. TIMED SCRIPT table: Time | On screen (what I do / show) | Spoken line | On-screen text.\n- 0-2s: show the comment sticker and open with a line that makes people want to hear the answer.\n- 2-15s: the answer in short, clear beats.\n- 15-20s: a closing line plus a question that invites viewers to comment their own take.\n\n3. CAPTION: under 150 characters.\n\n4. PINNED COMMENT: a follow-up question for viewers.\n\nThen add:\n5. BEST PICK: which option to film first and why.\n6. COMMENT FILTER: 3 types of comments worth turning into reply videos, and 2 types to ignore (spam, harassment).\n\nRules: reply respectfully, even if the comment is critical. Never mock the commenter. Do not invent facts; if my answer needs a fact I didn't give, mark it [CHECK]. Output in markdown.",
+      "example_input": "Niche: home coffee brewing. Original video: how to make iced coffee at home. Comment: 'Every time I make iced coffee it tastes watered down. What am I doing wrong?' My answer: regular ice melts and dilutes it; brew it stronger or use coffee ice cubes. Tone: friendly. Platform: TikTok.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**OPTION A - \"The Ice Is the Problem\"**\nAngle: flips the blame from the viewer to the ice, which feels relieving and useful.\n\n| Time | On screen | Spoken line | On-screen text |\n|---|---|---|---|\n| 0-2s | Comment sticker appears top left, I point at it | \"You're not doing it wrong. Your ice is.\" | Replying to: \"tastes watered down...\" |\n| 2-6s | Drop regular ice into a glass of coffee, it starts melting | \"Regular ice melts, and every melted cube turns your coffee into coffee-flavored water.\" | Ice = water |\n| 6-11s | Pour coffee into an ice tray, show frozen coffee cubes | \"Fix one: freeze leftover coffee into cubes. It melts into more coffee.\" | Fix 1: coffee ice cubes |\n| 11-15s | Brew into a small cup with a stronger ratio | \"Fix two: brew it stronger than usual, so the melting ice brings it back to normal.\" | Fix 2: brew stronger |\n| 15-20s | Sip, nod, look at camera | \"Which one are you trying first, cubes or stronger brew?\" | Comment: cubes or strong? |\n\nCaption: Watered-down iced coffee? It's probably the ice. Two easy fixes.\nPinned comment: Team coffee cubes or team stronger brew?\n\n**OPTION B - \"Quick Taste Test\"**\nAngle: shows both versions side by side so the viewer sees the difference.\n\n| Time | On screen | Spoken line | On-screen text |\n|---|---|---|---|\n| 0-2s | Two glasses side by side, comment sticker | \"Let's fix this watered-down iced coffee together.\" | Replying to your comment |\n| 2-8s | Left glass: regular ice. Right glass: coffee cubes | \"Left side, regular ice. Right side, coffee ice cubes.\" | Regular vs coffee ice |\n| 8-14s | Stir both, show color difference | \"See how the left one gets lighter? That's dilution.\" | Watch the color |\n| 14-20s | Taste both | \"Taste the difference and tell me which one you'd pick.\" | Which one wins? |\n\nCaption: Side-by-side: why your iced coffee tastes watered down.\nPinned comment: Have you tried coffee ice cubes before?\n\n**OPTION C - \"Myth Check\"**\nAngle: calm expert tone, corrects a common assumption.\n\n| Time | On screen | Spoken line | On-screen text |\n|---|---|---|---|\n| 0-2s | Comment sticker, I shake my head kindly | \"Adding more ice won't make it colder for longer without watering it down.\" | Myth check |\n| 2-9s | Show a glass packed with ice | \"More ice means more melting, and more melting means weaker coffee.\" | More ice = more water |\n| 9-15s | Chill the coffee in the fridge first | \"Chill the coffee first, then add fewer cubes or coffee cubes.\" | Chill first |\n| 15-20s | Pour and serve | \"What's your go-to iced coffee method?\" | Share your method |\n\nCaption: More ice isn't the answer for stronger iced coffee.\nPinned comment: Do you chill your coffee before adding ice?\n\n**BEST PICK:** Option A. It answers the comment directly, gives two fixes, and ends with an easy either-or question.\n\n**COMMENT FILTER**\nWorth replying to: genuine how-to questions, polite disagreements, \"can you show...\" requests.\nIgnore: spam links, personal insults.",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Home coffee brewing · “it tastes watered down” · TikTok",
+        "blocks": [
+          {
+            "heading": "OPTION A · BEST PICK",
+            "lines": [
+              {
+                "key": "0–2s",
+                "text": "“You're not doing it wrong. Your ice is.”",
+                "chip": "STRONGEST"
+              },
+              {
+                "key": "2–6s",
+                "text": "Regular ice melts and turns coffee into coffee-flavored water",
+                "chip": null
+              },
+              {
+                "key": "6–11s",
+                "text": "Fix one: freeze leftover coffee into cubes",
+                "chip": null
+              },
+              {
+                "key": "15–20s",
+                "text": "“Which one are you trying first, cubes or stronger brew?”",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "PINNED COMMENT",
+            "lines": [
+              {
+                "key": "Ask",
+                "text": "Team coffee cubes or team stronger brew?",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Viewer comment → a 20-second reply",
+      "upsell_pack": "UGC Creator Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/ugc-creator-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full UGC Creator Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "tiktok reply to comment video",
+        "comment reply video script",
+        "instagram reply reel ideas",
+        "short form video script prompt"
+      ],
+      "meta_description": "Paste a real comment from your video and get a ready-to-film reply script with the comment sticker placement, timed beats, on-screen text and a question that invites the next comment.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/03-comment-reply-video-followup-script.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/03-comment-reply-video-followup-script.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/pinterest/03-comment-reply-video-followup-script.png",
+        "tiktok": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/tiktok/03-comment-reply-video-followup-script.png"
+      }
+    },
+    {
+      "order": 4,
+      "id": "creator-media-kit-rate-sheet-builder",
+      "slug": "creator-media-kit-rate-sheet-builder",
+      "title": "Creator Media Kit & 3-Package Rate Sheet Builder: Look Brand-Ready in One Page",
+      "category": "ugc-content",
+      "category_label": "UGC & Content",
+      "filter_tags": [
+        "ugc-content"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Canva"
+      ],
+      "hook": "Paste your niche, platforms and real stats and get a one-page media kit outline plus a 3-package rate sheet with usage-rights add-ons, built only from numbers you actually have.",
+      "prompt_text": "Act as a talent manager for content creators and UGC creators. You build media kits and rate sheets that look professional and are completely honest.\n\nCreator name or handle: [NAME / HANDLE]\nNiche and audience: [NICHE + WHO FOLLOWS YOU]\nPlatforms: [PLATFORMS]\nReal stats you can verify (optional): [FOLLOWERS, AVERAGE VIEWS, ENGAGEMENT - or \"none yet\"]\nContent you offer: [e.g. UGC videos, photos, Reels, Stories, reviews, tutorials]\nPast brand work (optional): [BRAND NAMES YOU MAY MENTION]\nYour current rates (optional): [YOUR RATES OR \"suggest structure only\"]\nUsage rights you offer: [e.g. organic only, paid ads for 30/90 days, whitelisting]\n\nDeliver:\n\n1. MEDIA KIT OUTLINE (one page): sections in order with suggested headline and copy for each: Intro | Who I create for | Content formats | Platforms & stats (only real ones) | Past work | How to work with me | Contact.\n\n2. BIO PARAGRAPH: 50-80 words, confident, no hype.\n\n3. 3-PACKAGE RATE SHEET table: | | STARTER | STANDARD | PREMIUM |\nRows: What's included | Number of videos/photos | Revisions | Delivery time | Usage rights included | Price.\nIf I gave rates, use them. If not, write [YOUR RATE] and explain how packages should scale.\n\n4. ADD-ONS table: Add-on | What it means | Suggested pricing approach (e.g. flat fee, percentage of base).\n\n5. BRAND INQUIRY REPLY: a short email template asking for brief, usage and timeline before quoting.\n\n6. HONESTY CHECK: list anything that should not appear in the kit (unverified stats, brands without permission).\n\nRules: never invent followers, views, engagement or past clients. If stats are missing, suggest proof alternatives (portfolio samples, content quality). Whole dollars only. Output in markdown.",
+      "example_input": "Creator: @morning.mug.kitchen. Niche: easy home recipes for busy people. Platforms: TikTok, Instagram. Stats: none yet, new account. Content: UGC recipe videos, overhead cooking shots, photos. Past work: none. Rates: suggest structure only. Usage rights: organic only, paid ads 30 or 90 days.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. MEDIA KIT OUTLINE**\n| Section | Headline | Copy idea |\n|---|---|---|\n| Intro | Cozy Recipes, Real Kitchens | UGC recipe videos for food and kitchen brands |\n| Who I create for | Busy People Who Still Want Dinner | Home cooks looking for quick, comforting meals |\n| Content formats | What I Create | Recipe videos, overhead cooking shots, styled food photos |\n| Platforms | Where I Post | TikTok, Instagram (add stats only once verified) |\n| Past work | Portfolio | 3-6 sample videos and photos from your own content |\n| How to work with me | Packages | Link to the rate sheet |\n| Contact | Let's Cook Something Up | Email / DM |\n\n**2. BIO PARAGRAPH**\nI create warm, practical recipe videos for busy people who want real food without complicated steps. My content focuses on clear overhead cooking shots, honest reactions and simple styling that makes products look at home in an everyday kitchen. I'm open to UGC collaborations with food, pantry and kitchen brands.\n\n**3. 3-PACKAGE RATE SHEET**\n| | STARTER | STANDARD | PREMIUM |\n|---|---|---|---|\n| What's included | 1 recipe video | 1 recipe video + 3 photos | 3 recipe videos + 6 photos |\n| Number of videos/photos | 1 video | 1 video, 3 photos | 3 videos, 6 photos |\n| Revisions | 1 round | 1 round | 2 rounds |\n| Delivery time | [YOUR TIMELINE] | [YOUR TIMELINE] | [YOUR TIMELINE] |\n| Usage rights included | Organic only | Organic only | Organic only |\n| Price | [YOUR RATE: base] | [YOUR RATE: above Starter] | [YOUR RATE: bundle, above Standard] |\n\n**4. ADD-ONS**\n| Add-on | What it means | Pricing approach |\n|---|---|---|\n| Paid ads usage, 30 days | Brand can run your video as an ad for 30 days | Flat fee on top of base |\n| Paid ads usage, 90 days | Brand can run your video as an ad for 90 days | Higher flat fee than 30 days |\n| Extra hook variations | Additional opening shots for testing | Per extra hook |\n| Raw footage | Unedited clips delivered to the brand | Flat fee |\n\n**5. BRAND INQUIRY REPLY**\nHi [BRAND NAME], thank you for reaching out! I'd love to hear more. Could you share the product, the type of content you have in mind, where it will be used (organic, paid ads or both), and your ideal timeline? Once I have that, I'll send the package that fits best.\n\n**6. HONESTY CHECK**\n- Don't list follower or view numbers until they are real and current.\n- Don't show brand logos unless you worked with them and have permission.\n- Use portfolio samples instead of stats while the account is new.",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Home recipe UGC · TikTok & Instagram · no stats yet",
+        "blocks": [
+          {
+            "heading": "MEDIA KIT OUTLINE",
+            "lines": [
+              {
+                "key": "Intro",
+                "text": "“Cozy Recipes, Real Kitchens”: UGC recipe videos for food brands",
+                "chip": null
+              },
+              {
+                "key": "Portfolio",
+                "text": "3–6 sample videos and photos from your own content",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "3-PACKAGE RATE SHEET",
+            "lines": [
+              {
+                "key": "Starter",
+                "text": "1 recipe video · organic only",
+                "chip": "BASE"
+              },
+              {
+                "key": "Standard",
+                "text": "1 recipe video + 3 photos",
+                "chip": null
+              },
+              {
+                "key": "Premium",
+                "text": "3 recipe videos + 6 photos",
+                "chip": "BUNDLE"
+              }
+            ]
+          },
+          {
+            "heading": "HONESTY CHECK",
+            "lines": [
+              {
+                "key": "Rule",
+                "text": "Don't list follower or view numbers until they are real and current",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "New creator → a brand-ready kit",
+      "upsell_pack": "UGC Creator Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/ugc-creator-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full UGC Creator Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "ugc media kit template",
+        "creator rate sheet",
+        "ugc creator pricing packages",
+        "media kit prompt chatgpt"
+      ],
+      "meta_description": "Paste your niche, platforms and real stats and get a one-page media kit outline plus a 3-package rate sheet with usage-rights add-ons, built only from numbers you actually have.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/04-creator-media-kit-rate-sheet-builder.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/04-creator-media-kit-rate-sheet-builder.png"
+      }
+    },
+    {
+      "order": 5,
+      "id": "rain-on-glass-neon-reflection-lofi-loop",
+      "slug": "rain-on-glass-neon-reflection-lofi-loop",
+      "title": "Rain-on-Glass & Neon Reflection Loop: Turn a Static Street, Car or Window Photo Into a Moody 6s Lo-Fi Video",
+      "category": "photo-to-video",
+      "category_label": "Photo-to-Video",
+      "filter_tags": [
+        "photo-to-video"
+      ],
+      "target_tools": [
+        "Runway",
+        "Kling",
+        "Luma",
+        "Google Flow"
+      ],
+      "hook": "Upload one dry street, car or window photo and get a moody 6-second loop of raindrops sliding down glass with neon reflections shimmering, perfect for lo-fi backgrounds and night posts.",
+      "prompt_text": "Write a photo-to-video prompt that turns one static photo into a moody, atmospheric night loop with rain on glass and neon reflections.\n\nPhoto: [DESCRIBE THE PHOTO: street / car interior / window view, what is visible, existing lights]\nGlass surface: [e.g. window pane in front of the camera, car windshield, cafe window]\nNeon / light colors: [e.g. pink and cyan signs, warm street lamps, red tail lights]\nRain intensity: [LIGHT / STEADY / HEAVY]\nMood: [e.g. lonely, calm, nostalgic, cinematic]\nAspect ratio: [9:16 / 16:9 / 1:1]\nDuration: 6 seconds, seamless loop\n\nDeliver:\n\n1. FINAL VIDEO PROMPT ready to paste, including:\n- Rain: droplets forming and sliding down the glass, small trails, occasional merges.\n- Reflections: neon and light colors stretching and shimmering on wet glass and wet surfaces.\n- Background: soft, slow ambient motion (blurred passersby, distant traffic lights) without changing the scene layout.\n- Camera: locked-off, the photo composition stays the same.\n- Loop: the last frame matches the first frame.\n- Style: film grain optional, natural colors, moody contrast.\n- Negative prompt: scene change, warped buildings, melting objects, text distortion on signs, sudden flashes, camera shake, flicker.\n\n2. STORYBOARD table: Time | Rain on glass | Reflections & lights | Background | Loop note\n\n3. SOUND PAIRING: 3 royalty-free sound ideas (rain, distant traffic, soft lo-fi beat).\n\n4. TROUBLESHOOTING: what to change if the rain looks like static, if signs warp, or if the loop jumps.\n\nRules: keep the original composition. Output in markdown.",
+      "example_input": "Photo: view from inside a parked car at night, city street ahead through the windshield, blurred storefront lights. Glass: car windshield. Colors: pink and cyan neon, warm street lamps. Rain: STEADY. Mood: nostalgic, calm. Aspect ratio: 9:16.",
+      "example_output_label": "STORYBOARD PREVIEW",
+      "example_output": "**FINAL VIDEO PROMPT**\nTurn this night photo from inside a parked car into a moody 6-second loop. Steady rain falls on the windshield: small droplets form, slide downward in thin trails, and a few merge into larger drops. Pink and cyan neon from the storefronts stretches and shimmers across the wet glass, with warm street lamp reflections glowing softly. Outside, the blurred city lights shift gently, a distant car passes as a soft streak of light. Camera stays locked-off; the composition, dashboard edge and street layout remain exactly as in the photo. Nostalgic, calm mood, natural colors, soft contrast, subtle film grain. The last frame matches the first frame for a seamless loop. Vertical 9:16, 6 seconds.\nNegative prompt: scene change, warped buildings, melting dashboard, text distortion on signs, sudden flashes, camera shake, flicker, new objects appearing.\n\n**STORYBOARD**\n| Time | Rain on glass | Reflections & lights | Background | Loop note |\n|---|---|---|---|---|\n| 0-1s | Droplets resting on the windshield, a few begin to slide | Pink neon glow soft on the glass | Blurred storefronts still | Start frame |\n| 1-2s | Several drops slide down, leaving thin trails | Cyan reflection stretches downward with the drops | Soft glow pulses slightly | |\n| 2-3s | Two drops merge into a larger one | Warm street lamp reflection brightens gently | Distant car passes as a soft streak | |\n| 3-4s | Steady trails continue, new droplets appear | Neon colors shimmer on wet glass | Lights stay blurred and calm | |\n| 4-5s | Drops slow down near the bottom of the glass | Reflections settle back toward original look | Background returns to stillness | |\n| 5-6s | Glass looks like the opening frame | Glow matches the start | Same as start | End frame = start frame |\n\n**SOUND PAIRING**\n1. Steady rain on glass, close and soft.\n2. Distant city traffic with occasional muffled tires on wet road.\n3. Slow lo-fi beat with vinyl crackle under the rain.\n\n**TROUBLESHOOTING**\n- Rain looks like static or noise: lower rain intensity to LIGHT and describe \"distinct droplets sliding down\".\n- Signs warp or text changes: add \"signs stay blurred and unchanged\" and reduce background motion.\n- Loop jumps: trim to the point where droplets match, or use a crossfade between the end and start in your editor.\n- Too much motion: set motion low and keep the camera locked.",
+      "example_output_preview": {
+        "label": "STORYBOARD PREVIEW",
+        "sample_input": "Parked car at night · pink & cyan neon · 9:16 · 6s",
+        "blocks": [
+          {
+            "heading": "SCENE LOCK",
+            "lines": [
+              {
+                "key": "Stays",
+                "text": "Composition, dashboard edge and street layout remain as in the photo",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "STORYBOARD",
+            "lines": [
+              {
+                "key": "0–1s",
+                "text": "Droplets resting on the windshield; pink neon glow soft on the glass",
+                "chip": null
+              },
+              {
+                "key": "2–3s",
+                "text": "Two drops merge; a distant car passes as a soft streak",
+                "chip": null
+              },
+              {
+                "key": "5–6s",
+                "text": "Glass and glow match the opening frame",
+                "chip": "LOOP BACK"
+              }
+            ]
+          },
+          {
+            "heading": "NEGATIVE PROMPT",
+            "lines": [
+              {
+                "key": "Avoid",
+                "text": "warped buildings, text distortion on signs, camera shake, flicker",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Night photo → rain-on-glass loop",
+      "upsell_pack": "Photo-to-Video Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/photo-to-video-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Photo-to-Video Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "rain on glass video ai",
+        "lofi rain loop photo to video",
+        "neon reflection ai video",
+        "image to video rain effect"
+      ],
+      "meta_description": "Upload one dry street, car or window photo and get a moody 6-second loop of raindrops sliding down glass with neon reflections shimmering, perfect for lo-fi backgrounds and night posts.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/05-rain-on-glass-neon-reflection-lofi-loop.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/05-rain-on-glass-neon-reflection-lofi-loop.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/pinterest/05-rain-on-glass-neon-reflection-lofi-loop.png",
+        "tiktok": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/tiktok/05-rain-on-glass-neon-reflection-lofi-loop.png"
+      }
+    },
+    {
+      "order": 6,
+      "id": "apparel-fabric-wind-flow-motion",
+      "slug": "apparel-fabric-wind-flow-motion",
+      "title": "Apparel & Fabric Wind-Flow Motion: Animate Clothing, Drapery or Hair on a Fashion Lookbook Photo While Locking Pose & Face",
+      "category": "photo-to-video",
+      "category_label": "Photo-to-Video",
+      "filter_tags": [
+        "photo-to-video"
+      ],
+      "target_tools": [
+        "Kling",
+        "Runway",
+        "Luma",
+        "Google Flow"
+      ],
+      "hook": "Turn one fashion lookbook photo into a flowing campaign clip where fabric, dress hems and hair move in a soft breeze while the model's pose and face stay exactly the same.",
+      "prompt_text": "Write a photo-to-video prompt that adds elegant wind-flow motion to clothing, fabric, drapery or hair in a fashion photo, while keeping the model, pose and product details unchanged.\n\nPhoto: [DESCRIBE THE LOOKBOOK PHOTO: model pose, garment type, fabric, background]\nFabric type: [e.g. silk, chiffon, linen, denim, knit, satin]\nWhat should move: [e.g. dress hem, scarf, sleeves, hair, background curtains]\nWind style: [SOFT BREEZE / FLOWING / DRAMATIC]\nMood: [e.g. luxury editorial, summer, romantic, streetwear]\nAspect ratio: [9:16 / 4:5 / 16:9]\nDuration: [4-6] seconds\n\nDeliver:\n\n1. FINAL VIDEO PROMPT ready to paste, including:\n- Pose and identity lock: face, body pose, hands and proportions stay identical to the photo.\n- Product lock: garment color, print, logos, seams and fit stay unchanged.\n- Fabric motion: realistic movement for the fabric type (light fabrics float, heavy fabrics sway slowly).\n- Hair motion: natural, matching the wind direction.\n- Wind direction: one consistent direction.\n- Camera: locked-off or very slow push-in.\n- Negative prompt: face change, pose change, extra limbs, warped hands, fabric melting into skin, logo distortion, color shift, flicker.\n\n2. STORYBOARD table: Time | Fabric motion | Hair | Model | Camera\n\n3. FABRIC GUIDE table: Fabric | How it should move | Motion setting suggestion\n\n4. USE IDEAS: 3 ways to use the clip (product page video, lookbook reel, ad).\n\n5. TROUBLESHOOTING: fixes if the pose changes or the fabric looks rubbery.\n\nRules: only animate photos you own or have permission to use. Output in markdown.",
+      "example_input": "Photo: full-body fashion shot of a model standing sideways on a rooftop at golden hour, wearing a long flowing ivory chiffon dress, hair down. Fabric: chiffon. Move: dress hem and hair. Wind: FLOWING. Mood: luxury editorial. Aspect ratio: 4:5. Duration: 5 seconds.",
+      "example_output_label": "STORYBOARD PREVIEW",
+      "example_output": "**FINAL VIDEO PROMPT**\nAnimate this golden-hour rooftop fashion photo with elegant flowing wind. The long ivory chiffon dress catches a steady breeze from the left: the hem lifts and floats outward in soft waves, the skirt ripples naturally, and the lightweight fabric moves with realistic weight and translucency. The model's hair flows gently in the same left-to-right direction. Pose and identity lock: the model's face, sideways stance, hands, arms and body proportions remain exactly as in the photo. Product lock: ivory color, chiffon texture, seams and fit stay unchanged. Warm golden light stays consistent. Camera: very slow push-in. Luxury editorial mood. 4:5, 5 seconds.\nNegative prompt: face change, pose change, extra limbs, warped hands, fabric melting into skin, dress color shift, flicker, background warping.\n\n**STORYBOARD**\n| Time | Fabric motion | Hair | Model | Camera |\n|---|---|---|---|---|\n| 0-1s | Dress hangs as in the photo, hem starts to lift | Hair still | Pose locked | Still |\n| 1-2s | Hem floats outward to the right, soft waves form | Hair begins to move right | Pose locked | Very slow push-in |\n| 2-3s | Skirt ripples, chiffon shows light through the fabric | Strands flow gently | Pose locked | Continues |\n| 3-4s | Fabric reaches its fullest flow, then eases | Hair settles slightly | Pose locked | Continues |\n| 4-5s | Hem drifts back down softly | Hair returns near original | Pose locked | Push-in ends |\n\n**FABRIC GUIDE**\n| Fabric | How it should move | Motion setting |\n|---|---|---|\n| Chiffon / silk | Floats, ripples, light passes through | Medium |\n| Satin | Smooth waves with soft shine shifts | Low-medium |\n| Linen | Gentle sway, visible texture, slower | Low |\n| Knit | Small, soft movement at edges | Low |\n| Denim | Minimal movement, mostly at loose hems | Very low |\n\n**USE IDEAS**\n1. Product page video: a short looping clip next to the dress photos.\n2. Lookbook reel: combine 3-4 wind-flow clips with slow cuts.\n3. Ad: use as the opening shot with a text overlay of the collection name.\n\n**TROUBLESHOOTING**\n- Pose changes: lower motion, add \"model remains perfectly still\" and keep only fabric and hair moving.\n- Fabric looks rubbery: specify the fabric type and \"realistic fabric weight\".\n- Face shifts: crop or choose a photo where the face is clear, and keep the camera movement minimal.",
+      "example_output_preview": {
+        "label": "STORYBOARD PREVIEW",
+        "sample_input": "Ivory chiffon dress · rooftop at golden hour · 4:5 · 5s",
+        "blocks": [
+          {
+            "heading": "POSE & PRODUCT LOCK",
+            "lines": [
+              {
+                "key": "Stays",
+                "text": "Face, sideways stance, hands, ivory color and chiffon texture stay as in the photo",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "STORYBOARD",
+            "lines": [
+              {
+                "key": "0–1s",
+                "text": "Dress hangs as in the photo; the hem starts to lift",
+                "chip": null
+              },
+              {
+                "key": "1–2s",
+                "text": "Hem floats outward to the right; hair begins to move",
+                "chip": null
+              },
+              {
+                "key": "3–4s",
+                "text": "Fabric reaches its fullest flow, then eases",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "NEGATIVE PROMPT",
+            "lines": [
+              {
+                "key": "Avoid",
+                "text": "face change, pose change, fabric melting into skin, flicker",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Lookbook photo → fabric in the wind",
+      "upsell_pack": "Photo-to-Video Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/photo-to-video-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Photo-to-Video Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "fashion photo to video ai",
+        "animate dress wind effect",
+        "ai fashion video prompt",
+        "kling fabric motion"
+      ],
+      "meta_description": "Turn one fashion lookbook photo into a flowing campaign clip where fabric, dress hems and hair move in a soft breeze while the model's pose and face stay exactly the same.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/06-apparel-fabric-wind-flow-motion.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/06-apparel-fabric-wind-flow-motion.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/pinterest/06-apparel-fabric-wind-flow-motion.png",
+        "tiktok": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/tiktok/06-apparel-fabric-wind-flow-motion.png"
+      }
+    },
+    {
+      "order": 7,
+      "id": "seasonal-gift-guide-bundle-naming-engine",
+      "slug": "seasonal-gift-guide-bundle-naming-engine",
+      "title": "Seasonal Gift Guide & Bundle Naming Engine: Turn Existing Products Into High-AOV Gift Bundles With Ready Copy",
+      "category": "ecommerce",
+      "category_label": "Etsy & Shopify",
+      "filter_tags": [
+        "ecommerce"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Shopify"
+      ],
+      "hook": "Paste your product list and get a seasonal gift guide with themed bundles, bundle names, recipient labels and product-page copy built only from items you already sell.",
+      "prompt_text": "Act as an e-commerce merchandiser and copywriter. You turn an existing product catalog into a seasonal gift guide with bundles that are easy to shop.\n\nStore type and niche: [e.g. handmade candles, coffee gear, pet supplies]\nSeason or occasion: [e.g. holiday season, Valentine's Day, Mother's Day, graduation]\nProduct list (name | key details | price optional, one per line):\n[PASTE PRODUCTS]\nTypical shoppers and gift recipients: [WHO BUYS AND WHO RECEIVES]\nBundle rules: [OPTIONAL: max items per bundle, shipping limits, no discounts, etc.]\n\nDeliver:\n\n1. RECIPIENT SEGMENTS: 3-5 gift recipient types based on my shoppers, each with a one-line description.\n\n2. GIFT GUIDE table: Recipient | Bundle name | Products included (only from my list) | Why it fits | Gift guide label (e.g. \"For the Homebody\").\n\n3. BUNDLE COPY for each bundle: headline, 2-sentence description, 3 bullet points, and a short gift-note suggestion.\n\n4. GIFT GUIDE INTRO: a short intro paragraph for the collection page.\n\n5. PRICING NOTE: if prices were provided, show the bundle total as the sum of item prices; if I want a bundle discount, leave [YOUR BUNDLE PRICE]. Do not invent discounts.\n\n6. MERCHANDISING TIPS: 4 ways to display the guide (collection page order, homepage banner, email block, social post).\n\nRules: only use products I listed. Do not invent products, reviews, bestsellers or sales numbers. Whole dollars only. Output in clean markdown.",
+      "example_input": "Store: small-batch soy candle and home fragrance shop. Season: holiday season. Products: Cedar & Pine candle | woodsy, 8 oz / Vanilla Oat candle | warm, sweet, 8 oz / Lavender Linen candle | calming, 8 oz / Ceramic wax warmer | handmade, matte white / Wax melt sampler | 6 seasonal scents / Linen room spray | lavender / Match jar | glass jar with long matches / Cotton gift bag | reusable. Shoppers: people buying for friends, family and coworkers. Rules: max 3 items per bundle, no discounts.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. RECIPIENT SEGMENTS**\n- The Homebody: loves cozy nights in.\n- The Host: always has people over.\n- The Coworker: wants a thoughtful but simple gift.\n- The Self-Care Friend: enjoys calm, relaxing rituals.\n\n**2. GIFT GUIDE**\n| Recipient | Bundle name | Products included | Why it fits | Gift guide label |\n|---|---|---|---|---|\n| The Homebody | Cabin Night In | Cedar & Pine candle, Match jar, Cotton gift bag | Woodsy scent feels like a winter cabin | For the Homebody |\n| The Host | Open House Glow | Vanilla Oat candle, Ceramic wax warmer, Wax melt sampler | Lets them switch scents for every gathering | For the Host |\n| The Coworker | Desk-to-Doorstep | Lavender Linen candle, Cotton gift bag | Simple, calming and easy to wrap | For the Coworker |\n| The Self-Care Friend | Slow Sunday Reset | Lavender Linen candle, Linen room spray, Match jar | A matching calm scent for the whole room | For the Self-Care Friend |\n\n**3. BUNDLE COPY**\n\n**Cabin Night In**\nHeadline: Bring the cabin home.\nA woodsy Cedar & Pine candle paired with a match jar and a reusable cotton gift bag. Ready to give, ready to light.\n- Cedar & Pine candle, 8 oz\n- Glass match jar with long matches\n- Reusable cotton gift bag\nGift note: \"For slow evenings and warm blankets.\"\n\n**Open House Glow**\nHeadline: Set the mood for every guest.\nA warm Vanilla Oat candle with a handmade matte white warmer and a sampler of six seasonal wax melts.\n- Vanilla Oat candle, 8 oz\n- Handmade ceramic wax warmer\n- Wax melt sampler, 6 seasonal scents\nGift note: \"For the one who always opens the door.\"\n\n**Desk-to-Doorstep**\nHeadline: A calm thank-you.\nA Lavender Linen candle in a cotton gift bag: a simple, thoughtful gift for coworkers.\n- Lavender Linen candle, 8 oz\n- Reusable cotton gift bag\nGift note: \"Thanks for making the year easier.\"\n\n**Slow Sunday Reset**\nHeadline: Make the whole room feel calm.\nLavender Linen candle and room spray with a match jar for a relaxing reset ritual.\n- Lavender Linen candle, 8 oz\n- Lavender linen room spray\n- Glass match jar with long matches\nGift note: \"Take the slow Sunday you deserve.\"\n\n**4. GIFT GUIDE INTRO**\nNot sure what to give? Start with the person. Our holiday gift guide groups small-batch candles and home fragrance into ready-to-give bundles for homebodies, hosts, coworkers and friends who need a reset.\n\n**5. PRICING NOTE**\nNo prices were provided. Add each item's price and show the bundle total as the sum of the items.\n\n**6. MERCHANDISING TIPS**\n1. Collection page: order bundles by recipient, with the label as a filter.\n2. Homepage banner: \"Holiday Gift Guide: Shop by Recipient\".\n3. Email block: 4 bundle tiles with recipient labels.\n4. Social post: carousel with one bundle per slide.",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Soy candle shop · holiday season · max 3 items · no discounts",
+        "blocks": [
+          {
+            "heading": "GIFT GUIDE BY RECIPIENT",
+            "lines": [
+              {
+                "key": "Homebody",
+                "text": "Cabin Night In: Cedar & Pine candle, match jar, gift bag",
+                "chip": null
+              },
+              {
+                "key": "Host",
+                "text": "Open House Glow: Vanilla Oat candle, wax warmer, melt sampler",
+                "chip": null
+              },
+              {
+                "key": "Coworker",
+                "text": "Desk-to-Doorstep: Lavender Linen candle, cotton gift bag",
+                "chip": null
+              },
+              {
+                "key": "Self-care",
+                "text": "Slow Sunday Reset: Lavender Linen candle, room spray, match jar",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "BUNDLE COPY",
+            "lines": [
+              {
+                "key": "Headline",
+                "text": "“Bring the cabin home.”",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Your products → a holiday gift guide",
+      "upsell_pack": "Pro Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/pro-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Pro Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": {
+        "label": "Etsy & Shopify Seller Prompt Pack",
+        "url": "https://aipromptagent.ai/packs/etsy-shopify-seller-prompt-pack/",
+        "status": 200
+      },
+      "seo_keywords": [
+        "gift guide ideas ecommerce",
+        "product bundle naming",
+        "holiday gift bundle copy",
+        "shopify gift guide"
+      ],
+      "meta_description": "Paste your product list and get a seasonal gift guide with themed bundles, bundle names, recipient labels and product-page copy built only from items you already sell.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/07-seasonal-gift-guide-bundle-naming-engine.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/07-seasonal-gift-guide-bundle-naming-engine.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/pinterest/07-seasonal-gift-guide-bundle-naming-engine.png"
+      }
+    },
+    {
+      "order": 8,
+      "id": "post-purchase-first-7-days-onboarding-emails",
+      "slug": "post-purchase-first-7-days-onboarding-emails",
+      "title": "Post-Purchase 'First 7 Days' Onboarding Emails: Help Customers Use It Right, Cut Avoidable Returns & Earn Honest Reviews",
+      "category": "ecommerce",
+      "category_label": "Etsy & Shopify",
+      "filter_tags": [
+        "ecommerce"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Klaviyo"
+      ],
+      "hook": "Paste your product and common customer mistakes and get a 4-email first-week sequence with subject lines, setup tips, care instructions and a no-bribe review request.",
+      "prompt_text": "Act as an e-commerce retention copywriter. You write post-purchase emails that help customers get the best experience from what they bought, which reduces avoidable returns and makes honest reviews more likely.\n\nProduct: [PRODUCT NAME AND WHAT IT IS]\nWho buys it: [CUSTOMER TYPE]\nCommon mistakes or questions after purchase: [WHAT GOES WRONG OR WHAT PEOPLE ASK]\nSetup / usage steps: [HOW TO USE IT CORRECTLY]\nCare or maintenance: [CARE INSTRUCTIONS]\nSupport contact: [HOW CUSTOMERS REACH YOU]\nReview link: [LINK OR \"review page\"]\nBrand tone: [TONE]\n\nDeliver a 4-email sequence:\n\nEmail 1 - Day 0 (order confirmation add-on or welcome): subject line, preview text, body. Reassure and set expectations.\nEmail 2 - Day 2 (arriving soon / first use): subject line, preview text, body with a quick-start checklist.\nEmail 3 - Day 5 (get more from it): subject line, preview text, body with tips, care and answers to common mistakes.\nEmail 4 - Day 7 (check-in + review request): subject line, preview text, body that asks how it's going, offers help first, then invites an honest review.\n\nFor each email also give: Goal | CTA button text.\n\nThen add:\n- SMS / short version of Email 4 (under 160 characters).\n- RETURNS SAVER: which common mistakes each email prevents.\n- COMPLIANCE NOTE: review request must not offer rewards for positive reviews; follow platform and FTC rules.\n\nRules: no fake urgency, no invented reviews, ratings or statistics. Only use facts I provide; mark missing details [ADD]. Output in clean markdown.",
+      "example_input": "Product: cast iron skillet, pre-seasoned. Customers: home cooks, some new to cast iron. Common mistakes: washing with soap and soaking, food sticking, rust after air drying, expecting it to be nonstick right away. Usage: preheat slowly, use a little oil, let it heat before adding food. Care: dry right after washing, wipe a thin layer of oil, store dry. Support: support email. Tone: friendly, practical.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**EMAIL 1 - DAY 0: WELCOME**\nSubject: Your skillet is on its way\nPreview: A few quick notes before it arrives.\nBody:\nHi [FIRST NAME],\nThanks for your order! Your cast iron skillet is being prepared.\nCast iron works a little differently from nonstick pans, so over the next few days we'll send simple tips to help you get the best results from the very first meal.\nQuestions already? Reply to this email or contact [SUPPORT EMAIL].\nGoal: reassure and set expectations.\nCTA: See care tips\n\n**EMAIL 2 - DAY 2: QUICK START**\nSubject: Your 3-step first cook\nPreview: Preheat slowly, add a little oil, then food.\nBody:\nHi [FIRST NAME],\nWhen your skillet arrives, here's the quick-start checklist:\n[ ] Preheat slowly over medium-low to medium heat.\n[ ] Add a little oil and let the pan heat before adding food.\n[ ] Give it time: don't expect it to act like nonstick on day one.\n[ ] After cooking, wash, dry right away and wipe a thin layer of oil.\nGoal: prevent first-use frustration.\nCTA: Save the checklist\n\n**EMAIL 3 - DAY 5: GET MORE FROM IT**\nSubject: Why food sticks (and how to fix it)\nPreview: Most sticking comes down to heat and timing.\nBody:\nHi [FIRST NAME],\nIf food is sticking, check these common causes:\n- Pan not preheated enough before adding food.\n- Not enough oil for the first cooks.\nCommon care mistakes:\n- Soaking the skillet in water.\n- Letting it air dry, which can lead to rust.\nAfter washing, dry it right away and wipe a thin layer of oil. Store it dry.\nGoal: solve problems before they become returns.\nCTA: Read the care guide\n\n**EMAIL 4 - DAY 7: CHECK-IN + REVIEW**\nSubject: How's your skillet treating you?\nPreview: Need help, or ready to share how it went?\nBody:\nHi [FIRST NAME],\nYou've had your skillet for about a week. How are your first meals going?\nIf anything isn't working, reply to this email. We're happy to help with sticking, seasoning or care.\nIf you're enjoying it, we'd appreciate an honest review. Your experience helps other home cooks decide.\nGoal: offer help first, then invite an honest review.\nCTA: Leave a review\n\n**SMS VERSION OF EMAIL 4**\nHow's your new skillet? Need help with seasoning or sticking? Just reply. Enjoying it? Leave an honest review: [REVIEW LINK]\n\n**RETURNS SAVER**\n| Email | Common mistake it prevents |\n|---|---|\n| Email 1 | Confusion about how cast iron differs from nonstick |\n| Email 2 | Adding food before the pan is hot |\n| Email 3 | Soaking, air drying, rust |\n| Email 4 | Giving up without asking for help |\n\n**COMPLIANCE NOTE**\nDo not offer discounts or gifts in exchange for positive reviews. Ask every customer for an honest review, and follow your review platform's rules and FTC guidance.",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Pre-seasoned cast iron skillet · home cooks",
+        "blocks": [
+          {
+            "heading": "4-EMAIL FIRST WEEK",
+            "lines": [
+              {
+                "key": "Day 0",
+                "text": "“Your skillet is on its way”",
+                "chip": null
+              },
+              {
+                "key": "Day 2",
+                "text": "“Your 3-step first cook”",
+                "chip": null
+              },
+              {
+                "key": "Day 5",
+                "text": "“Why food sticks (and how to fix it)”",
+                "chip": null
+              },
+              {
+                "key": "Day 7",
+                "text": "“How's your skillet treating you?”",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "COMPLIANCE NOTE",
+            "lines": [
+              {
+                "key": "Reviews",
+                "text": "Ask every customer for an honest review; no rewards for positive ones",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "First 7 days → fewer returns",
+      "upsell_pack": "Pro Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/pro-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Pro Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": {
+        "label": "Etsy & Shopify Seller Prompt Pack",
+        "url": "https://aipromptagent.ai/packs/etsy-shopify-seller-prompt-pack/",
+        "status": 200
+      },
+      "seo_keywords": [
+        "post purchase email sequence",
+        "customer onboarding emails ecommerce",
+        "reduce returns email",
+        "review request email template"
+      ],
+      "meta_description": "Paste your product and common customer mistakes and get a 4-email first-week sequence with subject lines, setup tips, care instructions and a no-bribe review request.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/08-post-purchase-first-7-days-onboarding-emails.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/08-post-purchase-first-7-days-onboarding-emails.png"
+      }
+    },
+    {
+      "order": 9,
+      "id": "sop-in-5-minutes-delegation-checklist",
+      "slug": "sop-in-5-minutes-delegation-checklist",
+      "title": "SOP-in-5-Minutes Builder: Turn a Messy Screen-Recording Transcript Into a Delegation Checklist With QA Gates",
+      "category": "productivity",
+      "category_label": "Productivity",
+      "filter_tags": [
+        "productivity"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Notion"
+      ],
+      "hook": "Paste a rambling screen-recording transcript or rough step list and get a clean SOP with numbered steps, quality-check gates, common mistakes and a handoff checklist someone else can follow.",
+      "prompt_text": "Act as an operations manager who writes clear SOPs (standard operating procedures) for small teams. You turn messy explanations into steps a new person can follow without asking questions.\n\nProcess name: [PROCESS NAME]\nWho will follow it: [ROLE, e.g. virtual assistant, new hire]\nTools used: [TOOLS / APPS]\nPaste the messy transcript, voice memo text or rough step list:\n[PASTE TRANSCRIPT OR STEPS]\nQuality standard: [WHAT \"DONE RIGHT\" LOOKS LIKE, if known]\n\nDeliver:\n\n1. SOP HEADER: Process | Owner role | Tools | When to run it | Estimated steps count.\n\n2. BEFORE YOU START: access, files and info the person needs.\n\n3. STEP-BY-STEP CHECKLIST: numbered steps, each starting with an action verb. Mark unclear parts from the transcript as [CLARIFY: question].\n\n4. QA GATES: after key steps, add a checkpoint table: Gate | After step | What to check | Pass criteria | If it fails.\n\n5. COMMON MISTAKES: mistakes mentioned or implied in the transcript, with how to avoid them.\n\n6. HANDOFF CHECKLIST: what the person sends back when finished, and to whom.\n\n7. OPEN QUESTIONS: list everything that needs my confirmation.\n\nRules: do not invent steps that aren't in the transcript; if a step seems missing, add it as [CLARIFY]. Keep language simple. Output in clean markdown that can be pasted into Notion or Google Docs.",
+      "example_input": "Process: publishing a new blog post on the company website. Who: virtual assistant. Tools: Google Docs, WordPress. Transcript: 'Okay so first you grab the doc from the shared folder, the one marked final, and you copy it into WordPress, but not the title from the doc, the title is in the content calendar. Then add the featured image, it should be the one in the images folder with the same name. Headings need to be H2 not bold text. Add the meta description from the SEO sheet. Preview it on mobile too. Don't publish, schedule it for the date in the calendar. Then ping me in Slack with the preview link.' Quality: matches the doc, correct title, scheduled not published.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. SOP HEADER**\n| Process | Owner role | Tools | When to run it | Steps |\n|---|---|---|---|---|\n| Publish a new blog post | Virtual assistant | Google Docs, WordPress, content calendar, SEO sheet, Slack | When a doc is marked \"final\" | 9 |\n\n**2. BEFORE YOU START**\n- Access to the shared folder, WordPress, content calendar and SEO sheet.\n- The blog doc marked \"final\".\n- The featured image in the images folder with the same name as the post.\n\n**3. STEP-BY-STEP CHECKLIST**\n1. Open the shared folder and find the blog doc marked \"final\".\n2. Copy the doc content into a new WordPress post.\n3. Set the post title using the title from the content calendar (not the doc title).\n4. Add the featured image from the images folder with the same name.\n5. Format all section headings as H2 instead of bold text.\n6. Add the meta description from the SEO sheet.\n7. Preview the post on desktop and mobile.\n8. Schedule the post for the date in the content calendar. Do not publish immediately.\n9. Send the preview link to the manager in Slack.\n\n**4. QA GATES**\n| Gate | After step | What to check | Pass criteria | If it fails |\n|---|---|---|---|---|\n| A | Step 3 | Title | Matches the content calendar | Replace with the calendar title |\n| B | Step 5 | Headings | All section headings are H2 | Convert bold headings to H2 |\n| C | Step 6 | Meta description | Matches the SEO sheet | Paste the correct description |\n| D | Step 7 | Mobile preview | Layout looks correct on mobile | Fix formatting, preview again |\n| E | Step 8 | Publish status | Scheduled, not published | Change to scheduled |\n\n**5. COMMON MISTAKES**\n- Using the doc title instead of the calendar title: always check the calendar.\n- Leaving headings as bold text: convert them to H2.\n- Publishing instead of scheduling: confirm the status says \"Scheduled\".\n- Forgetting the mobile preview: always preview both.\n\n**6. HANDOFF CHECKLIST**\n- [ ] Post scheduled for the calendar date\n- [ ] Preview link sent to the manager in Slack\n- [ ] Any [CLARIFY] issues noted in the Slack message\n\n**7. OPEN QUESTIONS**\n- [CLARIFY: What should the assistant do if there is no image with the same name?]\n- [CLARIFY: What time of day should the post be scheduled?]",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Publishing a blog post · virtual assistant · Google Docs + WordPress",
+        "blocks": [
+          {
+            "heading": "STEP-BY-STEP CHECKLIST",
+            "lines": [
+              {
+                "key": "3",
+                "text": "Set the title from the content calendar, not the doc title",
+                "chip": null
+              },
+              {
+                "key": "7",
+                "text": "Preview the post on desktop and mobile",
+                "chip": null
+              },
+              {
+                "key": "8",
+                "text": "Schedule for the calendar date. Do not publish immediately.",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "QA GATES",
+            "lines": [
+              {
+                "key": "A",
+                "text": "Title matches the content calendar",
+                "chip": "AFTER STEP 3"
+              },
+              {
+                "key": "E",
+                "text": "Scheduled, not published",
+                "chip": "AFTER STEP 8"
+              }
+            ]
+          },
+          {
+            "heading": "OPEN QUESTIONS",
+            "lines": [
+              {
+                "key": "Clarify",
+                "text": "What time of day should the post be scheduled?",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Messy transcript → a delegation SOP",
+      "upsell_pack": "AI Command Center",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/ai-command-center-pro/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full AI Command Center",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "sop template prompt",
+        "chatgpt sop generator",
+        "delegation checklist",
+        "standard operating procedure template"
+      ],
+      "meta_description": "Paste a rambling screen-recording transcript or rough step list and get a clean SOP with numbered steps, quality-check gates, common mistakes and a handoff checklist someone else can follow.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/09-sop-in-5-minutes-delegation-checklist.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/09-sop-in-5-minutes-delegation-checklist.png"
+      }
+    },
+    {
+      "order": 10,
+      "id": "explain-it-like-a-rival-ceo",
+      "slug": "explain-it-like-a-rival-ceo",
+      "title": "'Explain It Like a Rival CEO': See How a Sharper Competitor Would Win Your Customers & the 5 Moves to Block Them First",
+      "category": "trending",
+      "category_label": "Trending",
+      "filter_tags": [
+        "trending"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "hook": "Describe your business and get a brutally clear rival-CEO memo explaining how they would steal your customers, plus the 5 defensive moves to make first. Very shareable as a screenshot.",
+      "prompt_text": "Act as the CEO of a sharper, better-funded competitor in my market. You are smart, ethical and strategic. Your job: explain exactly how you would win my customers, then switch back and tell me how to block you.\n\nMy business: [WHAT YOU SELL]\nMy customers: [WHO BUYS AND WHY]\nMy offer and price level: [OFFER, PRICE LEVEL]\nWhere customers find me: [CHANNELS]\nMy known weaknesses (optional): [WEAKNESSES]\nMy main competitors (optional): [COMPETITORS]\n\nDeliver:\n\n1. RIVAL CEO MEMO (first person, 120-180 words): \"If I wanted your customers, here is how I'd do it.\" Specific, realistic, no dirty tactics.\n\n2. ATTACK PLAN table: Move | What the rival would do | Why your customers would care | Warning sign you'd notice.\n\n3. CUSTOMER SWITCH TRIGGERS: 5 reasons a happy customer might still switch, written from the customer's point of view.\n\n4. THE 5 MOVES TO BLOCK THEM FIRST: numbered, each with: Move | What to do this week | Effort (LOW / MEDIUM / HIGH) | How to tell it's working (observable signal, no invented numbers).\n\n5. SHAREABLE CARD: a 3-line summary titled \"How a rival CEO would take my customers\" for a screenshot post.\n\n6. BLIND SPOT QUESTION: one uncomfortable question I should answer honestly.\n\nRules: ethical strategy only (no fake reviews, sabotage, harassment or deception). Do not invent market data or statistics. Be direct but constructive. Output in markdown.",
+      "example_input": "Business: local dog grooming salon. Customers: dog owners in the neighborhood who care about gentle handling. Offer: full grooming appointments, mid-range price. Channels: Instagram, Google Maps, word of mouth. Weaknesses: booking only by phone during business hours, no reminders. Competitors: two other groomers nearby.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. RIVAL CEO MEMO**\nIf I wanted your customers, I wouldn't start with price. I'd start with convenience. I'd let dog owners book online at 10 pm, send automatic reminders, and text a photo of their dog after grooming. Your customers love gentle handling, so I'd show it: short videos of calm grooming sessions, groomers introducing themselves, and clear notes about how nervous dogs are treated. I'd make the first visit easy with a simple \"first groom\" package and follow up a week later to ask how the coat is holding up. Then I'd ask happy clients to refer a neighbor. You'd still be good at grooming. I'd just be easier to choose.\n\n**2. ATTACK PLAN**\n| Move | What the rival would do | Why your customers would care | Warning sign you'd notice |\n|---|---|---|---|\n| Easy booking | Online booking anytime | Busy owners book when they remember | Fewer calls, more \"do you book online?\" questions |\n| Reminders | Automatic appointment reminders | Fewer forgotten appointments | Customers mention other salons reminding them |\n| Show gentle care | Videos of calm grooming | Trust for nervous dogs | Competitors' videos getting local engagement |\n| After-groom updates | Photo or note after each visit | Owners love seeing their dog | Clients asking for photos |\n| Referrals | Simple neighbor referral ask | Word of mouth is already strong | New clients mentioning another salon |\n\n**3. CUSTOMER SWITCH TRIGGERS**\n- \"I tried calling twice and couldn't reach anyone.\"\n- \"I forgot my appointment and felt awkward rebooking.\"\n- \"I never know how my dog did during the groom.\"\n- \"I saw another groomer handling a nervous dog so calmly online.\"\n- \"My neighbor recommended a place that books online.\"\n\n**4. THE 5 MOVES TO BLOCK THEM FIRST**\n| # | Move | What to do this week | Effort | How to tell it's working |\n|---|---|---|---|---|\n| 1 | Add online booking | Set up a booking link and add it to Instagram and Google Maps | MEDIUM | Bookings arrive outside business hours |\n| 2 | Send reminders | Send a reminder text or email the day before | LOW | Fewer missed appointments |\n| 3 | Show gentle handling | Post 2 short clips of calm grooming sessions | LOW | Owners mention the videos |\n| 4 | After-groom photo | Send owners a photo of their dog after grooming | LOW | Owners reply or share the photo |\n| 5 | Referral ask | Add a simple \"refer a neighbor\" note at pickup | LOW | New clients say a neighbor referred them |\n\n**5. SHAREABLE CARD**\nHow a rival CEO would take my customers:\n1. Make booking easier than calling.\n2. Show the gentle care I already give.\n3. Stay in touch after every visit.\n\n**6. BLIND SPOT QUESTION**\nIf a loyal customer wanted to book tonight, how many steps would it take them?",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Local dog grooming salon · booking by phone only",
+        "blocks": [
+          {
+            "heading": "RIVAL CEO MEMO",
+            "lines": [
+              {
+                "key": "Memo",
+                "text": "“I wouldn't start with price. I'd start with convenience.”",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "ATTACK PLAN",
+            "lines": [
+              {
+                "key": "Booking",
+                "text": "Online booking anytime, even at 10 pm",
+                "chip": null
+              },
+              {
+                "key": "Care",
+                "text": "Short videos of calm grooming sessions",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "5 MOVES TO BLOCK THEM",
+            "lines": [
+              {
+                "key": "1",
+                "text": "Add a booking link to Instagram and Google Maps",
+                "chip": "MEDIUM"
+              },
+              {
+                "key": "2",
+                "text": "Send a reminder the day before",
+                "chip": "LOW"
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Rival CEO view → win your customers",
+      "upsell_pack": "All-Access Bundle",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/all-access-bundle/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full All-Access Bundle",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "competitor strategy prompt",
+        "chatgpt business strategy",
+        "rival ceo prompt",
+        "how competitors steal customers"
+      ],
+      "meta_description": "Describe your business and get a brutally clear rival-CEO memo explaining how they would steal your customers, plus the 5 defensive moves to make first. Very shareable as a screenshot.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/10-explain-it-like-a-rival-ceo.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/x/10-explain-it-like-a-rival-ceo.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/pinterest/10-explain-it-like-a-rival-ceo.png",
+        "tiktok": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-03/social-cards/tiktok/10-explain-it-like-a-rival-ceo.png"
+      }
+    }
+  ]
+}
