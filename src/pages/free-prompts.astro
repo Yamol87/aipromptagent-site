@@ -3,8 +3,11 @@ import Base from '../layouts/Base.astro';
 import PromptCard from '../components/PromptCard.astro';
 import SignupForm from '../components/SignupForm.astro';
 import ViralPrompts from '../components/ViralPrompts.astro';
-import { allExamplesRoundRobin, getProduct } from '../data/catalog';
+import { allExamplesRoundRobin, formatUsd, getProduct } from '../data/catalog';
 import { freePromptFaq, freePromptItemListJsonLd } from '../data/free-prompts';
+import { sampleCta } from '../data/sample-cta';
+import { getPackCopy } from '../data/pack-copy';
+import Price from '../components/Price.astro';
 import { faqJsonLd } from '../lib/seo';
 import { jsonForScript } from '../lib/text';
 
@@ -12,12 +15,18 @@ const ordered = allExamplesRoundRobin();
 const visible = ordered.slice(0, 3);
 const locked = ordered.slice(3).map((example) => {
   const pack = getProduct(example.packSlug);
+  const cta = sampleCta(pack);
   return {
     ...example,
     packName: pack.name,
     promptCount: pack.promptCount,
+    ctaHref: cta.href,
+    ctaLabel: cta.label,
+    ctaDetail: cta.detail,
   };
 });
+const bundle = getProduct('all-access-bundle');
+const bundleCopy = getPackCopy(bundle.slug);
 const fromPacks = [...new Set(visible.map((example) => getProduct(example.packSlug).name))];
 const title = 'Free ChatGPT Prompts for Business | AI Prompt Agent';
 const description =
@@ -32,16 +41,17 @@ const crumbs = [
   <section class="page-intro">
     <div class="wrap">
       <p class="eyebrow">Free prompts</p>
-      <h1>Try 3 prompts. Email me the other {locked.length}.</h1>
+      <h1>Try 3 prompts. Get the full pack, or email me the other {locked.length}.</h1>
       <p class="lead">
-        These three are from {fromPacks.join(', ')}. Replace the [BRACKETS], paste into ChatGPT, Claude or Gemini, and edit the draft.
+        These three are from {fromPacks.join(', ')}. Replace the [BRACKETS], paste into ChatGPT, Claude or Gemini, and edit the draft. Each card links to the matching pack.
       </p>
       <p><a href="/#compare">Compare the AI prompt packs</a> or <a href="/shop/">see every pack</a>.</p>
     </div>
   </section>
   <section class="section" style="padding-top: 24px;">
     <div class="wrap prompt-stack">
-      {visible.map((example) => <PromptCard example={example} showResult />)}
+      <div data-offer-sentinel></div>
+      {visible.map((example) => <PromptCard example={example} showResult showUpsell />)}
     </div>
   </section>
   <section class="section" id="unlock" style="padding-top: 0;">
@@ -49,7 +59,7 @@ const crumbs = [
       <div class="surface" style="padding: 28px;">
         <h2>Email me the other {locked.length} prompts</h2>
         <p class="lead">
-          They come from the same packs. Enter your email to see them here, and we will also email you a copy. No spam. Unsubscribe anytime.
+          These extra samples are free. They come from the same packs. Enter your email to see them here, and we will also email you a copy. The full packs are a one-time download. No spam. Unsubscribe anytime.
         </p>
         <SignupForm
           id="free"
@@ -66,4 +76,17 @@ const crumbs = [
     </div>
   </section>
   <ViralPrompts />
+  <section class="section" id="all-access">
+    <div class="wrap narrow">
+      <h2>Every current pack, one price</h2>
+      <p class="lead">{bundleCopy.benefit}</p>
+      <Price product={bundle} />
+      <p class="meta">One-time payment. {formatUsd(bundle.checkoutPrice)}.</p>
+      <p><a class="btn btn-primary" href={`/packs/${bundle.slug}/`}>See the All-Access Bundle</a></p>
+    </div>
+  </section>
+  <div class="buy-dock" data-offer-dock>
+    <p class="dock-name">{bundle.name} · {formatUsd(bundle.checkoutPrice)}</p>
+    <a class="btn btn-primary" href={`/packs/${bundle.slug}/`}>See the bundle</a>
+  </div>
 </Base>

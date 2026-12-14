@@ -74,6 +74,26 @@ document.addEventListener('submit', (event) => {
   }, 0);
 });
 
+function sampleCtaElement(
+  prompt: { ctaHref?: string; ctaLabel?: string; ctaDetail?: string },
+  primary: boolean,
+): HTMLElement {
+  const wrap = document.createElement('div');
+  wrap.className = 'sample-cta';
+  const link = document.createElement('a');
+  link.className = primary ? 'btn btn-primary' : 'btn btn-secondary';
+  link.href = prompt.ctaHref || '/shop/';
+  link.textContent = prompt.ctaLabel || 'See the pack';
+  wrap.append(link);
+  if (prompt.ctaDetail) {
+    const detail = document.createElement('p');
+    detail.className = 'cta-detail';
+    detail.textContent = prompt.ctaDetail;
+    wrap.append(detail);
+  }
+  return wrap;
+}
+
 function revealLockedPrompts() {
   const data = document.querySelector('#locked-prompts');
   const panel = document.querySelector('#locked-prompts-panel');
@@ -89,6 +109,9 @@ function revealLockedPrompts() {
     packSlug?: string;
     packName?: string;
     promptCount?: number | null;
+    ctaHref?: string;
+    ctaLabel?: string;
+    ctaDetail?: string;
   }[];
   for (const prompt of prompts) {
     const article = document.createElement('article');
@@ -121,8 +144,11 @@ function revealLockedPrompts() {
     const pre = document.createElement('pre');
     pre.className = 'prompt-body';
     pre.textContent = prompt.body;
-    article.append(top, result, pre);
-    if (prompt.packSlug) {
+    article.append(top, result);
+    if (prompt.ctaHref && prompt.ctaLabel) article.append(sampleCtaElement(prompt, false));
+    article.append(pre);
+    if (prompt.ctaHref && prompt.ctaLabel) article.append(sampleCtaElement(prompt, true));
+    else if (prompt.packSlug) {
       const more = document.createElement('p');
       more.className = 'prompt-more';
       const moreLink = document.createElement('a');
@@ -214,13 +240,19 @@ if (bought && document.querySelector('[data-bought-for]')) {
   });
 }
 
-const buySentinel = document.querySelector('[data-buy-sentinel]');
-const buyDock = document.querySelector('[data-buy-dock]');
-if (buySentinel && buyDock) {
+function bindDock(sentinel: Element, dock: Element) {
   const observer = new IntersectionObserver(([entry]) => {
     const show = entry ? !entry.isIntersecting : false;
-    buyDock.classList.toggle('is-on', show);
+    dock.classList.toggle('is-on', show);
     document.body.classList.toggle('has-dock', show);
   });
-  observer.observe(buySentinel);
+  observer.observe(sentinel);
 }
+
+const buySentinel = document.querySelector('[data-buy-sentinel]');
+const buyDock = document.querySelector('[data-buy-dock]');
+if (buySentinel && buyDock) bindDock(buySentinel, buyDock);
+
+const offerSentinel = document.querySelector('[data-offer-sentinel]');
+const offerDock = document.querySelector('[data-offer-dock]');
+if (offerSentinel && offerDock) bindDock(offerSentinel, offerDock);

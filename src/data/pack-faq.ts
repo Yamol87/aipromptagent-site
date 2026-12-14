@@ -22,6 +22,10 @@ export function packFaqs(slug: string): FaqItem[] {
       answer: `${deliveryLine} Your download link is shown on the Stripe confirmation and on your email receipt. Pay once and keep the files.`,
     },
     {
+      question: 'What file format do I get?',
+      answer: deliveryLine,
+    },
+    {
       question: 'Which AI tools do these prompts work with?',
       answer: tools,
     },
@@ -55,6 +59,14 @@ function commandCenterFaqs(slug: string): FaqItem[] {
       question: 'What do I get after I buy?',
       answer:
         'A ZIP file with the Master Prompt, a ready HTML dashboard template and a step-by-step README, plus the extra prompts and templates of your tier. Your download link is shown on the Stripe confirmation and on your email receipt. Pay once and keep the files.',
+    },
+    {
+      question: 'What file format do I get?',
+      answer: 'A ZIP file: an HTML template and Markdown prompts, plus a README.',
+    },
+    {
+      question: 'What if a file is faulty or missing?',
+      answer: refundShort,
     },
     {
       question: 'Which AI tools does it work with?',

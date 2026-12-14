@@ -1,0 +1,39 @@
+---
+import BuyButton from './BuyButton.astro';
+import Price from './Price.astro';
+import { getProduct } from '../data/catalog';
+import { upsellFor } from '../data/offers';
+
+interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+const upsell = upsellFor(slug);
+const cards = upsell
+  ? [
+      { product: getProduct(upsell.primarySlug), text: upsell.primaryText },
+      ...(upsell.alsoSlug && upsell.alsoText
+        ? [{ product: getProduct(upsell.alsoSlug), text: upsell.alsoText }]
+        : []),
+    ]
+  : [];
+---
+
+{cards.length > 0 && (
+  <section class="section" style="padding-top: 0;">
+    <div class="wrap">
+      <h2>A next pack, if you want it</h2>
+      <div class="upsell-grid">
+        {cards.map((card) => (
+          <article class="surface upsell-card">
+            <h3><a href={`/packs/${card.product.slug}/`}>{card.product.name}</a></h3>
+            <p>{card.text}</p>
+            <Price product={card.product} />
+            <BuyButton product={card.product} quiet />
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+)}

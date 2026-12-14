@@ -17,6 +17,7 @@ import { deliveryLine, languageLine, refundShort } from '../../data/policies';
 
 import { packFaqs } from '../../data/pack-faq';
 import { guideForPack } from '../../data/guides';
+import BundleUpsell from '../../components/BundleUpsell.astro';
 
 const commandCenterDeliveryLine =
   'Instant download of a ZIP file (HTML template + Markdown prompts) after payment.';
@@ -73,39 +74,26 @@ const guide = guideForPack[product.slug];
         />
       </picture>
     </div>
-    <div>
+    <div class="pack-buy">
       <p class="crumbs">
         <a href="/">Home</a> / <a href="/shop/">Shop</a> / {categoryLabel(product.category)}
       </p>
       <h1>{product.name}</h1>
-      <p class="lead">{product.tagline}</p>
+      <p class="lead">{copy.benefit}</p>
       <Price product={product} />
       <p class="meta">
+        One-time payment.{' '}
         {isCommandCenter ? `${product.promptCount} ${product.promptCount === 1 ? 'prompt' : 'prompts'} and templates. ` : product.promptCount != null ? `${product.promptCount} prompts. ` : 'Every current pack. '}
         {isCommandCenter ? commandCenterDeliveryLine : deliveryLine} {languageLine}
         {product.freeUpdates ? ' Free updates for 12 months.' : ''}
       </p>
       <div style="margin-top: 20px;" data-buy-sentinel>
-        <BuyButton product={product} />
+        <BuyButton product={product} block />
       </div>
       <p class="checkout-note">{refundShort}</p>
       {guide && <p class="meta"><a href={`/blog/${guide.slug}/`}>{guide.label}</a></p>}
     </div>
   </article>
-
-  <section class="section" id="pack-faq">
-    <div class="wrap">
-      <h2>Questions about this pack</h2>
-      <div class="faq">
-        {faqs.map((item) => (
-          <details>
-            <summary>{item.question}</summary>
-            <p>{item.answer}</p>
-          </details>
-        ))}
-      </div>
-    </div>
-  </section>
 
   <section class="section">
     <div class="wrap split">
@@ -162,6 +150,22 @@ const guide = guideForPack[product.slug];
     </div>
   </section>
   )}
+
+  <BundleUpsell slug={product.slug} />
+
+  <section class="section" id="pack-faq" style="padding-top: 0;">
+    <div class="wrap">
+      <h2>Questions about this pack</h2>
+      <div class="faq">
+        {faqs.map((item) => (
+          <details>
+            <summary>{item.question}</summary>
+            <p>{item.answer}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
 
   <section class="section" style="padding-top: 0;">
     <div class="wrap narrow">

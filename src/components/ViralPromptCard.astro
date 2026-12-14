@@ -2,6 +2,8 @@
 import { highlightPrompt } from '../lib/text';
 import { renderExampleMarkdown } from '../lib/example-markdown';
 import { chipClass, freePromptPage, verifiedPath, type FreePrompt } from '../data/free-prompts';
+import { sampleCtaForSlug } from '../data/sample-cta';
+import SampleCta from './SampleCta.astro';
 
 interface Props {
   item: FreePrompt;
@@ -18,6 +20,8 @@ const related = item.related_pack
   ? { label: item.related_pack.label, href: verifiedPath(item.related_pack.url) }
   : null;
 const exampleHtml = renderExampleMarkdown(item.example_output);
+const packSlug = packHref.replace(/^\/packs\//, '').replace(/\/$/, '');
+const cta = sampleCtaForSlug(packSlug);
 ---
 
 <article id={item.slug} class="viral-card" data-viral-tags={tags}>
@@ -49,6 +53,7 @@ const exampleHtml = renderExampleMarkdown(item.example_output);
       </button>
     </div>
     <pre class="viral-code" set:html={highlightPrompt(item.prompt_text)} />
+    <SampleCta cta={cta} primary={false} />
   </div>
 
   <details class="viral-example" open>
@@ -85,7 +90,7 @@ const exampleHtml = renderExampleMarkdown(item.example_output);
   <p class="viral-disclaimer">{freePromptPage.example_output_disclaimer}</p>
 
   <footer class="viral-cta">
-    <a class="btn btn-primary" href={packHref}>{item.upsell_cta_label}</a>
+    <SampleCta cta={cta} />
     <p class="viral-links">
       <a href={shopHref}>Browse all packs</a>
       {related && (
