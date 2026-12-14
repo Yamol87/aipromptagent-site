@@ -14,6 +14,8 @@ const blog = defineCollection({
     secondaryKeywords: z.array(z.string()).default([]),
     /** Pack the post sells. Drives the end-of-post box with the live price. */
     packSlug: z.string().optional(),
+    /** Public path when this post is not served at /blog/[id]/. Include the trailing slash. */
+    permalink: z.string().startsWith('/').optional(),
     /** Slugs of related posts. */
     related: z.array(z.string()).default([]),
   }),

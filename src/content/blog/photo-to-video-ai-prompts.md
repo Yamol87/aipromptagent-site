@@ -1,15 +1,15 @@
 ---
-title: "Image to Video Prompts: 8 Copy-Paste Examples That Move Your Photo"
-description: "8 free photo to video AI prompts for Kling, Runway, Luma and Pika: product orbits, room tours, food loops and more, plus fixes for warping and flicker."
+title: "Image to Video AI Prompt: 8 Examples"
+description: "Need a prompt for generating video from an image? Copy 8 image to video AI prompts for product, food and room shots, plus fixes when the clip warps."
 pubDate: 2026-12-09
-seoTitle: "Image to Video Prompts: 8 Examples | AI Prompt Agent"
-targetKeyword: "image to video prompts examples"
+seoTitle: "Image to Video AI Prompt: 8 Examples | AI Prompt Agent"
+targetKeyword: "image to video ai prompt"
 secondaryKeywords:
+  - "prompt for generating video from image"
   - "image to video prompts examples"
   - "kling image to video prompt"
   - "runway image to video prompts"
   - "how to animate a photo with ai"
-  - "image to video ai prompt generator"
 packSlug: photo-to-video-prompt-pack
 related:
   - chatgpt-prompts-for-etsy-listings
@@ -18,7 +18,7 @@ related:
 
 You upload a great photo to an AI video tool, type "make it come alive", and get a wobbling mess. The problem is rarely the tool. It is the prompt.
 
-An image-to-video prompt is different from an image prompt. Your photo already shows the subject, the setting and the light, so you do not describe them again. You describe what moves and what the camera does. This guide gives you eight prompts you can paste into tools such as Kling, Runway, Luma, Pika or Google Flow, plus fixes for the usual problems.
+A prompt for generating video from an image should not re-describe the photo. An image to video AI prompt says what moves and what the camera does, and leaves the subject, the setting and the light alone. This guide gives you eight prompts you can paste into tools such as Kling, Runway, Luma, Pika or Google Flow, plus fixes for the usual problems.
 
 ## The formula: one motion, one camera move, everything else still
 

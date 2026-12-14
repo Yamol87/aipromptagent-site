@@ -7,9 +7,9 @@ export const siteConfig = {
   url: 'https://aipromptagent.ai',
   locale: 'en-US',
   supportEmail: 'support@aipromptagent.ai',
-  title: 'AI Prompt Packs for ChatGPT & Claude | AI Prompt Agent',
+  title: 'AI Prompt Packs for ChatGPT and Claude | From $19',
   description:
-    'AI prompt packs and ChatGPT prompts for real work, including AI agent prompts. Fill in the blanks, paste, and get a usable draft in minutes. From $19.',
+    'Copy-paste AI prompt packs for ChatGPT, Claude and Gemini. Try 32 free prompts, or shop packs from $19 and get a usable draft in minutes today.',
   /** Featured pack for the homepage buy button. */
   featuredPackSlug: 'pro-prompt-pack',
   /**
