@@ -29,7 +29,7 @@ npm run preview
 | Catalog (names, prices, SEO, image filenames, old Hostinger slugs) | `src/data/products.json` |
 | Launch-price end date, site URL, GA4, email signup, featured pack | `src/config/site.ts` |
 | Stripe Payment Links | `src/config/payments.ts` |
-| Per-pack download links on the thank-you page | `src/config/delivery.ts` (empty until you add URLs) |
+| Per-pack download links on the thank-you page | `src/config/delivery.ts` |
 | Long pack copy (who it's for, what's inside, fine print) | `src/data/pack-copy.ts` |
 | The 21 sample prompts | `src/data/examples.json` |
 | Homepage section copy | `src/data/home.ts` |
@@ -52,7 +52,7 @@ Delivery copy is English only: a PDF and a plain-text file by email after paymen
 
 Each pack has a `stripePaymentLink` in `src/config/payments.ts`. Placeholders look like `https://buy.stripe.com/REPLACE_ME_<slug>`. While a link still contains `REPLACE_ME`, the button stays disabled and reads “Coming soon”. It does not open a broken checkout.
 
-The links in `src/config/payments.ts` are live. Checkout stays on Stripe: the download link is shown on Stripe’s confirmation page and on the email receipt. These links do not redirect to `/thank-you` yet. Keep `src/config/delivery.ts` empty. `/thank-you` is ready for later; if a Payment Link is given a success URL, use `https://aipromptagent.ai/thank-you/?pack=<slug>` (for example `https://aipromptagent.ai/thank-you/?pack=pro-prompt-pack`).
+The links in `src/config/payments.ts` are live. A Payment Link can send the buyer to `https://aipromptagent.ai/thank-you/?pack=<slug>` (for example `https://aipromptagent.ai/thank-you/?pack=pro-prompt-pack`). That page reads the slug in the browser and shows the pack name and the download button from `src/config/delivery.ts`. Without a known slug, it points to the Stripe confirmation and the email receipt. `/thank-you/` is noindex. Those file URLs are not rendered on indexable pages, in the sitemap, in llms.txt, or in JSON-LD.
 
 ## Signup forms
 

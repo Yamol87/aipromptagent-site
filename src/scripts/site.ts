@@ -226,19 +226,10 @@ document.addEventListener('click', (event) => {
   );
 });
 
-const bought = new URLSearchParams(location.search).get('pack');
-if (bought && document.querySelector('[data-bought-for]')) {
-  const match = document.querySelector<HTMLElement>(`[data-bought-for="${CSS.escape(bought)}"]`);
-  if (match) {
-    match.hidden = false;
-    const fallback = document.querySelector<HTMLElement>('[data-bought-fallback]');
-    if (fallback) fallback.hidden = true;
-  }
-  document.querySelectorAll<HTMLElement>('[data-upsell-for], [data-download-for]').forEach((el) => {
-    const key = el.dataset.upsellFor || el.dataset.downloadFor;
-    if (key === bought) el.hidden = false;
-  });
-}
+// Thank-you reveals its pack from ?pack= in an inline script on that page.
+// It has to run while the document parses: this bundle is deferred, and a
+// static host has no query string at build time. Download URLs stay in that
+// noindex page, not in this script.
 
 function bindDock(sentinel: Element, dock: Element) {
   const observer = new IntersectionObserver(([entry]) => {
