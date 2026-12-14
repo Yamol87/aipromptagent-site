@@ -31,7 +31,7 @@ Key facts, current as of {{BUILD_DATE}}:
 ## Start here
 
 - [Shop all packs](https://aipromptagent.ai/shop/): the full catalog with prices.
-- [Free prompts](https://aipromptagent.ai/free-prompts/): free copy-paste ChatGPT prompts taken from the packs.
+- [Free prompts](https://aipromptagent.ai/free-prompts/): 12 free copy-and-paste prompts with example outputs (business, UGC, photo-to-video, Etsy and Shopify, productivity), plus 3 sample prompts from the packs.
 - [Compare the packs](https://aipromptagent.ai/#compare): table of prompts, best use, updates and price per pack.
 - [FAQ](https://aipromptagent.ai/#faq): delivery, supported AI tools, beginners, refunds.
 

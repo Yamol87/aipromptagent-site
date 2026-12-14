@@ -12,6 +12,7 @@ document.addEventListener('keydown', (event) => {
 });
 
 const live = document.querySelector('#copy-status');
+const copyTimers = new WeakMap<HTMLButtonElement, number>();
 
 document.addEventListener('click', async (event) => {
   const target = event.target;
@@ -29,12 +30,18 @@ document.addEventListener('click', async (event) => {
     document.execCommand('copy');
     area.remove();
   }
-  const previous = button.textContent;
-  button.textContent = 'Copied';
+  if (!button.dataset.copyRest) button.dataset.copyRest = button.textContent ?? '';
+  button.textContent = button.dataset.copiedLabel || 'Copied';
   if (live) live.textContent = 'Prompt copied';
-  window.setTimeout(() => {
-    button.textContent = previous;
-  }, 1600);
+  const pending = copyTimers.get(button);
+  if (pending) window.clearTimeout(pending);
+  const ms = Number(button.dataset.copiedMs || 1600);
+  copyTimers.set(
+    button,
+    window.setTimeout(() => {
+      button.textContent = button.dataset.copyRest ?? '';
+    }, Number.isFinite(ms) && ms > 0 ? ms : 1600),
+  );
 });
 
 function placeholderEndpoint(action: string) {

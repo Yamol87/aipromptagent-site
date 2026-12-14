@@ -104,7 +104,7 @@ Page: https://aipromptagent.ai/packs/ai-command-center-ultimate/
 
 ## Free prompts
 
-https://aipromptagent.ai/free-prompts/ offers free copy-paste ChatGPT prompts taken from the packs. Three prompts are visible on the page.
+https://aipromptagent.ai/free-prompts/ has 12 free copy-and-paste prompts with example outputs, for business, UGC, photo-to-video, Etsy and Shopify, productivity and a year-end set. Each of those 12 can be copied with no signup. The page also shows 3 sample prompts from the packs, and an email form for the other sample prompts.
 
 ## Frequently asked questions
 
