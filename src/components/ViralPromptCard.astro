@@ -5,11 +5,13 @@ import { chipClass, freePromptPage, verifiedPath, type FreePrompt } from '../dat
 
 interface Props {
   item: FreePrompt;
+  /** 1-based place in the combined list. `item.order` restarts in each batch. */
+  position: number;
 }
 
-const { item } = Astro.props;
+const { item, position } = Astro.props;
 const tags = [...new Set(item.filter_tags)].join(' ');
-const index = String(item.order).padStart(2, '0');
+const index = String(position).padStart(2, '0');
 const packHref = verifiedPath(item.upsell_pack_url);
 const shopHref = verifiedPath(item.shop_url);
 const related = item.related_pack
