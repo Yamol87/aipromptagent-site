@@ -1,0 +1,1003 @@
+{
+  "batch_id": "2026-12-12-batch-02",
+  "language": "en-US",
+  "count": 10,
+  "generated_at": "2026-12-12",
+  "source": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/prompts.json",
+  "page": {
+    "url": "https://aipromptagent.ai/free-prompts/",
+    "shop_url": "https://aipromptagent.ai/shop/",
+    "suggested_section_heading": "More free prompts you can copy today",
+    "suggested_section_intro": "Ten more free, copy-and-paste prompts for ChatGPT, Claude, Gemini and top photo-to-video tools. Each one comes with an example output so you can see what to expect before you try it.",
+    "example_output_disclaimer": "Illustrative example output, condensed for readability. Your results will vary by input and AI tool.",
+    "filters": [
+      {
+        "id": "all",
+        "label": "All"
+      },
+      {
+        "id": "business",
+        "label": "Business"
+      },
+      {
+        "id": "ugc-content",
+        "label": "UGC & Content"
+      },
+      {
+        "id": "photo-to-video",
+        "label": "Photo-to-Video"
+      },
+      {
+        "id": "ecommerce",
+        "label": "Etsy & Shopify"
+      },
+      {
+        "id": "productivity",
+        "label": "Productivity"
+      },
+      {
+        "id": "trending",
+        "label": "Trending"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are these prompts really free?",
+        "a": "Yes. Copy any prompt on this page and paste it into ChatGPT, Claude, Gemini or a photo-to-video tool. No signup is needed to copy them."
+      },
+      {
+        "q": "Which AI tools do these prompts work with?",
+        "a": "The text prompts are written for ChatGPT, Claude and Gemini. The photo-to-video prompts are written for Runway, Kling, Luma and Google Flow. Each prompt lists its tools."
+      },
+      {
+        "q": "What does the Example Output show?",
+        "a": "It shows a condensed, illustrative result for a sample input, so you can see the structure you will get. Your own results will differ."
+      },
+      {
+        "q": "How do I use a prompt?",
+        "a": "Copy it, replace every [BRACKETED] field with your own details, and paste it into your AI tool. For photo-to-video prompts, upload your photo first."
+      },
+      {
+        "q": "Where can I find more prompts?",
+        "a": "The prompt packs in the shop contain larger, organized collections for business, UGC, e-commerce, real estate and photo-to-video."
+      }
+    ]
+  },
+  "verified_urls": {
+    "https://aipromptagent.ai/packs/pro-prompt-pack/": 200,
+    "https://aipromptagent.ai/packs/ugc-creator-prompt-pack/": 200,
+    "https://aipromptagent.ai/packs/photo-to-video-prompt-pack/": 200,
+    "https://aipromptagent.ai/packs/ai-command-center-pro/": 200,
+    "https://aipromptagent.ai/packs/all-access-bundle/": 200,
+    "https://aipromptagent.ai/free-prompts/": 200,
+    "https://aipromptagent.ai/shop/": 200,
+    "https://aipromptagent.ai/packs/etsy-shopify-seller-prompt-pack/": 200
+  },
+  "items": [
+    {
+      "order": 1,
+      "id": "competitor-one-star-review-mining-offer-angles",
+      "slug": "competitor-one-star-review-mining-offer-angles",
+      "title": "Mine Competitor 1-Star Reviews: Turn Customer Complaints Into Your Winning Offer & Ad Angles",
+      "category": "business",
+      "category_label": "Business",
+      "filter_tags": [
+        "business"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "hook": "Paste the angry 1-star reviews of your competitors and get the exact complaints, offer fixes and ad angles your buyers are already asking for.",
+      "prompt_text": "Act as a market research analyst and direct-response strategist. You find what customers hate about existing options and turn it into a sharper offer.\n\nMy business: [WHAT YOU SELL]\nMy ideal customer: [WHO BUYS]\nCompetitors: [COMPETITOR NAMES OR TYPES]\n\nPaste real reviews of competitors (1-3 star reviews work best). Copy them as written, one per line, and add the competitor name if you know it:\n[PASTE COMPETITOR REVIEWS]\n\nDo this in order:\n\n1. COMPLAINT CLUSTERS. Group the complaints into themes. Table: Theme | How many reviews mention it | Exact short quotes (copy, don't paraphrase) | What the customer really wanted.\n\n2. UNMET DESIRES. For each cluster, write the desire behind the complaint in the customer's own words, as a \"I just want...\" sentence.\n\n3. OFFER FIXES. Table: Complaint theme | What my offer could do differently | Proof I would need to show it (e.g. photo, policy, demo) | Effort (LOW / MEDIUM / HIGH).\n\n4. WINNING OFFER STATEMENT. Write 3 versions of a one-sentence offer that directly answers the top complaints. Truthful only.\n\n5. AD ANGLES. Write 5 ad angles, each with: Angle name | Hook line (under 12 words) | Primary text (2-3 sentences) | Visual idea.\n\n6. WORDS TO USE / AVOID. Two short lists: phrases customers use themselves, and phrases that sound like the competitors they complained about.\n\nRules: only use the reviews I pasted. Do not invent complaints, quotes, ratings or numbers. If the sample is small, say so. Do not attack competitors by name in ad copy. Output in clean markdown.",
+      "example_input": "Business: online meal-prep service for busy parents. Ideal customer: parents of young kids working full time. Competitors: two local meal-prep companies. Reviews pasted: 'Food arrived lukewarm and the ice packs were melted.' / 'Menu never changes, my kids got bored after two weeks.' / 'Tried to cancel and it took four emails.' / 'Portions are tiny for the price.' / 'Delivery window is 8am to 8pm, I had to stay home all day.' / 'Packaging is impossible to recycle.'",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. COMPLAINT CLUSTERS**\n| Theme | Reviews | Exact short quotes | What the customer really wanted |\n|---|---|---|---|\n| Delivery pain | 2 | \"ice packs were melted\", \"I had to stay home all day\" | Food that arrives cold-safe, on a schedule they can plan around |\n| Boredom with menu | 1 | \"my kids got bored after two weeks\" | Variety that keeps kids interested |\n| Hard to cancel | 1 | \"it took four emails\" | Control and no trap |\n| Value / portions | 1 | \"Portions are tiny for the price.\" | Feeling they got enough food |\n| Packaging | 1 | \"Packaging is impossible to recycle.\" | Less guilt when throwing boxes away |\n\nNote: sample is small (6 reviews). Treat clusters as leads to check against more reviews.\n\n**2. UNMET DESIRES**\n- \"I just want dinner to show up cold and safe without blocking my whole day.\"\n- \"I just want my kids to actually want to eat it next week too.\"\n- \"I just want to cancel in one click if it isn't working.\"\n- \"I just want portions that feel fair.\"\n\n**3. OFFER FIXES**\n| Complaint theme | What my offer could do differently | Proof I would need | Effort |\n|---|---|---|---|\n| Delivery pain | Offer a narrower delivery window or pickup option | Screenshot of the delivery window options | MEDIUM |\n| Boredom with menu | Rotate kid-friendly meals and show the next week's menu early | Photo of the weekly rotating menu | LOW |\n| Hard to cancel | One-click cancel and pause in the account | Screenshot of the pause/cancel button | LOW |\n| Value / portions | Show portion sizes next to a common object | Photo of a portion on a plate with a fork | LOW |\n| Packaging | Use recyclable packaging if true | Photo of packaging with recycling label | MEDIUM |\n\n**4. WINNING OFFER STATEMENT**\n1. Kid-friendly meal prep with a rotating menu, a delivery window you can plan around, and cancel-anytime control.\n2. Dinner for busy parents that arrives on your schedule, changes every week, and never traps you in a subscription.\n3. Meal prep for parents who are tired of melted ice packs, tiny portions and four-email cancellations.\n\n**5. AD ANGLES**\n| Angle | Hook line | Primary text | Visual idea |\n|---|---|---|---|\n| Cancel anytime | Subscriptions shouldn't need four emails to cancel. | Pause or cancel your plan in one click from your account. No calls, no back-and-forth. | Phone screen showing the pause button |\n| Rotating menu | Your kids got bored. Our menu didn't stay the same. | See next week's kid-friendly menu before you order, so dinner doesn't become a negotiation. | Weekly menu laid out on a kitchen table |\n| Delivery window | Stop waiting home all day for dinner. | Choose a delivery window that fits your day, and food arrives packed to stay cold. | Doorbell shot of insulated bag on the porch |\n| Honest portions | See the portion before you buy. | Every meal shows a real photo of the portion on a plate, so you know what you're getting. | Plate with portion and fork for scale |\n| Less waste | Meal prep without the packaging guilt. | Our packaging is made to be recycled. Toss it in the bin and move on with your evening. | Empty containers in a recycling bin |\n\n**6. WORDS TO USE / AVOID**\n- Use: \"cancel anytime\", \"rotating menu\", \"delivery window\", \"real portion photo\", \"recyclable\".\n- Avoid: \"premium experience\", \"passionate about food\", vague \"best quality\" claims that sound like every competitor.",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Meal-prep for busy parents · 6 competitor reviews pasted",
+        "blocks": [
+          {
+            "heading": "COMPLAINT CLUSTERS",
+            "lines": [
+              {
+                "key": "Delivery",
+                "text": "“ice packs were melted”, “I had to stay home all day”",
+                "chip": "2 REVIEWS"
+              },
+              {
+                "key": "Menu",
+                "text": "“my kids got bored after two weeks”",
+                "chip": null
+              },
+              {
+                "key": "Canceling",
+                "text": "“it took four emails”",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "UNMET DESIRE",
+            "lines": [
+              {
+                "key": "Customer",
+                "text": "“I just want to cancel in one click if it isn't working.”",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "AD ANGLES",
+            "lines": [
+              {
+                "key": "Cancel anytime",
+                "text": "“Subscriptions shouldn't need four emails to cancel.”",
+                "chip": null
+              },
+              {
+                "key": "Rotating menu",
+                "text": "“Your kids got bored. Our menu didn't stay the same.”",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "1-star reviews → your winning offer",
+      "upsell_pack": "Pro Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/pro-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Pro Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "competitor review analysis prompt",
+        "mine customer reviews with chatgpt",
+        "ad angles from reviews",
+        "voice of customer research ai"
+      ],
+      "meta_description": "Paste the angry 1-star reviews of your competitors and get the exact complaints, offer fixes and ad angles your buyers are already asking for.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/01-competitor-one-star-review-mining-offer-angles.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/01-competitor-one-star-review-mining-offer-angles.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/pinterest/01-competitor-one-star-review-mining-offer-angles.png"
+      }
+    },
+    {
+      "order": 2,
+      "id": "high-ticket-sales-call-objection-playbook",
+      "slug": "high-ticket-sales-call-objection-playbook",
+      "title": "High-Ticket Sales Call Objection Playbook: Answer 'Too Expensive', 'Need to Think' and 'Talk to My Partner'",
+      "category": "business",
+      "category_label": "Business",
+      "filter_tags": [
+        "business"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "hook": "Paste your offer and the objections you hear on sales calls, and get calm, honest answers plus the questions that uncover the real hesitation.",
+      "prompt_text": "You are an experienced high-ticket sales coach who trains consultants, coaches and service providers. Your style is consultative and honest: no pressure tactics, no manipulation, no fake urgency.\n\nMy offer: [WHAT YOU SELL]\nPrice and payment options: [PRICE / PAYMENT PLAN, OR \"ON REQUEST\"]\nWho buys it: [IDEAL CLIENT]\nWhat is included: [DELIVERABLES]\nReal proof I can mention (or \"none\"): [CASE, CREDENTIAL, PROCESS DETAIL]\nObjections I hear most (or leave blank for the common ones): [LIST OBJECTIONS]\nCall format: [DISCOVERY CALL / STRATEGY SESSION / PROPOSAL CALL]\n\nBuild my playbook:\n\n1. OBJECTION MAP. Table: Objection (what they say) | What it often really means | Clarifying question to ask first | Risk if handled badly.\n\n2. RESPONSE SCRIPTS. For each objection: a short spoken response (3-5 sentences, natural to say out loud) that follows: acknowledge -> clarify -> answer -> check (\"Does that help?\"). Include the common ones: \"It's too expensive\", \"I need to think about it\", \"I need to talk to my partner\", \"I've been burned before\", \"Can you send me more info?\", \"Not the right time\".\n\n3. PRICE CONVERSATION. How to present the price calmly, including a payment-plan line if I have one, without discounting by default.\n\n4. FOLLOW-UP MESSAGES. Two short follow-ups for prospects who said \"need to think\": one after 2 days, one after 7 days. Helpful, not pushy.\n\n5. RED FLAGS. When the honest answer is that this offer is not a fit, and how to say it kindly.\n\n6. PRACTICE DRILL. A 5-minute role-play exercise I can do before my next call.\n\nRules: never invent results, testimonials or scarcity. If proof is \"none\", rely on process and clarity. Plain, speakable language. Output in markdown.",
+      "example_input": "Offer: 12-week bookkeeping cleanup + monthly bookkeeping for small construction companies. Price: setup fee plus monthly plan, payment plan available. Ideal client: owner-operators with 2-15 crew. Included: cleanup of past months, monthly reports, quarterly tax-prep handoff. Proof: none. Objections: 'too expensive', 'my spouse handles the books', 'need to think'. Format: discovery call.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. OBJECTION MAP**\n| Objection | What it often really means | Clarifying question | Risk if handled badly |\n|---|---|---|---|\n| \"It's too expensive\" | \"I'm not sure the value is bigger than the cost\" or cash-flow worry | \"Compared to what you expected, or compared to what it's costing you now?\" | Discounting too fast and lowering trust |\n| \"My spouse handles the books\" | Loyalty, or fear of an awkward conversation at home | \"How is that working for both of you right now?\" | Sounding like you're replacing a family member |\n| \"I need to think about it\" | Unanswered question, or needs to talk it through | \"Of course. What part would you want to think through?\" | Letting them leave with no next step |\n| \"I've been burned before\" | Trust gap from a past provider | \"What happened last time?\" | Dismissing the past experience |\n| \"Not the right time\" | Busy season, or low priority | \"What would need to change for it to be the right time?\" | Pushing urgency that isn't real |\n\n**2. RESPONSE SCRIPTS**\n**\"It's too expensive\"**\n\"That's fair, it's a real investment. Can I ask what you're comparing it to? ... A lot of owners compare it to doing it themselves, but forget the evenings it takes and the mistakes that show up later. Here's what's included: [DELIVERABLES]. If cash flow is the concern, there's a payment plan. Does that help?\"\n\n**\"My spouse handles the books\"**\n\"That's great that you have someone you trust on it. How is it working for both of you right now? ... Some owners bring us in so their spouse doesn't carry it alone, especially at tax time. Would it help if we walked through what we'd take off their plate?\"\n\n**\"I need to think about it\"**\n\"Of course, you should. What part would you want to think through: the price, the timing, or whether it's the right fit? ... Let's make sure you have what you need to decide. Would it help to set a short follow-up for [DAY]?\"\n\n**\"I've been burned before\"**\n\"I'm sorry that happened. What went wrong last time? ... Knowing that, here's how we work: [PROCESS DETAIL], and you'll see a monthly report so nothing is hidden. What would you need to see from us to feel comfortable?\"\n\n**3. PRICE CONVERSATION**\n\"The setup is [SETUP FEE], and ongoing bookkeeping is [MONTHLY PRICE] per month. If it's easier, we can split the setup into [NUMBER] payments. Any questions about what's included before we talk about next steps?\"\n\n**4. FOLLOW-UP MESSAGES**\n- After 2 days: \"Hi [NAME], thanks again for the call. You mentioned wanting to think it over. Is there a question I can answer, or anything about the cleanup process I can explain more clearly?\"\n- After 7 days: \"Hi [NAME], checking in once more. If now isn't the right time, that's completely fine. If it helps, I can send a short outline of what the first 30 days would look like.\"\n\n**5. RED FLAGS**\n- They want you to change filed numbers or hide income: not a fit. \"That's not something I can help with, but I can recommend a conversation with a tax professional.\"\n- They have no records at all and no time to gather them: suggest a smaller first step.\n\n**6. PRACTICE DRILL**\n1. Say each objection out loud and answer with acknowledge -> clarify -> answer -> check (2 minutes).\n2. Record yourself presenting the price; listen for rushing or apologizing (2 minutes).\n3. Practice the \"need to think\" clarifying question until it sounds natural (1 minute).",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Bookkeeping for construction owners · discovery call",
+        "blocks": [
+          {
+            "heading": "OBJECTION MAP",
+            "lines": [
+              {
+                "key": "“Too expensive”",
+                "text": "Often means: not sure the value beats the cost",
+                "chip": "CLARIFY"
+              },
+              {
+                "key": "“Spouse does it”",
+                "text": "Loyalty, or fear of an awkward talk at home",
+                "chip": null
+              },
+              {
+                "key": "“Need to think”",
+                "text": "An unanswered question, or needs to talk it through",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "RESPONSE SCRIPT",
+            "lines": [
+              {
+                "key": "“Too expensive”",
+                "text": "“That's fair. Can I ask what you're comparing it to?”",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "FOLLOW-UP · 2 DAYS",
+            "lines": [
+              {
+                "key": "Message",
+                "text": "“Is there a question I can answer, or anything about the cleanup I can explain?”",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "“Too expensive?” answered calmly",
+      "upsell_pack": "Pro Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/pro-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Pro Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "sales call objection handling prompt",
+        "high ticket sales script ai",
+        "objection handling chatgpt",
+        "discovery call script prompt"
+      ],
+      "meta_description": "Paste your offer and the objections you hear on sales calls, and get calm, honest answers plus the questions that uncover the real hesitation.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/02-high-ticket-sales-call-objection-playbook.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/02-high-ticket-sales-call-objection-playbook.png"
+      }
+    },
+    {
+      "order": 3,
+      "id": "seven-slide-carousel-thread-architect",
+      "slug": "seven-slide-carousel-thread-architect",
+      "title": "7-Slide Viral Carousel & X Thread Architect: Slide-by-Slide Copy With a Visual Cue for Every Slide",
+      "category": "ugc-content",
+      "category_label": "UGC & Content",
+      "filter_tags": [
+        "ugc-content"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "hook": "Turn one idea into a 7-slide carousel or X thread where every slide has a headline, body copy, visual cue and a reason to swipe.",
+      "prompt_text": "You are a carousel and thread strategist for Instagram, LinkedIn, TikTok photo mode and X. You design swipeable content where every slide earns the next swipe.\n\nTopic or idea: [TOPIC / IDEA]\nAudience: [WHO IT IS FOR]\nPlatform: [INSTAGRAM CAROUSEL / LINKEDIN CAROUSEL / TIKTOK PHOTO MODE / X THREAD]\nGoal: [SAVES / SHARES / COMMENTS / FOLLOWS / CLICKS]\nMy real experience or examples (optional): [YOUR REAL DETAILS]\nTone: [e.g. direct, friendly, witty, expert]\n\nDeliver:\n\n1. THREE COVER OPTIONS. For each: cover headline (under 9 words), subline, and visual cue. Mark the strongest.\n\n2. SLIDE-BY-SLIDE PLAN (7 slides) as a table:\nSlide | Headline | Body copy (max 30 words) | Visual cue (layout, icon, photo, diagram) | Swipe trigger (why they go to the next slide)\n\nSlide roles:\n1 Cover / hook\n2 The problem or mistake\n3-5 Core points (one idea per slide)\n6 Summary or checklist\n7 CTA slide matched to the goal\n\n3. X THREAD VERSION: the same 7 beats as 7 posts, each under 280 characters, first post as the hook, last post with the CTA.\n\n4. CAPTION for the carousel (under 120 words) with a comment prompt.\n\n5. DESIGN NOTES: font hierarchy, contrast, consistent layout, and where to place the swipe arrow or page numbers.\n\n6. ALT HOOK for testing: one different cover headline.\n\nRules: one idea per slide, short lines, no filler. Do not invent statistics, studies or results. If a claim needs proof, write [ADD SOURCE]. Output in markdown.",
+      "example_input": "Topic: how to write a resume bullet that shows results without bragging. Audience: job seekers changing careers. Platform: Instagram carousel. Goal: saves. Real experience: none. Tone: direct, friendly.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. COVER OPTIONS**\n| Option | Headline | Subline | Visual cue |\n|---|---|---|---|\n| A | Your resume bullets are describing tasks, not wins | The fix takes one simple formula | Split screen: dull bullet vs. rewritten bullet |\n| B | Stop writing \"Responsible for...\" | Here's what to write instead | Crossed-out \"Responsible for\" in red |\n| C | The resume bullet formula recruiters can skim | Save this before your next application | Formula shown as 3 boxes |\n\nStrongest: **B** - names a phrase almost everyone has used and promises a replacement.\n\n**2. SLIDE-BY-SLIDE PLAN**\n| Slide | Headline | Body copy | Visual cue | Swipe trigger |\n|---|---|---|---|---|\n| 1 | Stop writing \"Responsible for...\" | Here's what to write instead. | Crossed-out phrase, bold type | Curiosity: what instead? |\n| 2 | The problem | \"Responsible for social media\" tells them your job, not what changed because you did it. | Dull bullet highlighted in grey | \"So what do I write?\" |\n| 3 | Start with an action verb | Led, built, simplified, launched, trained. Pick the verb that matches what you actually did. | List of verbs as tags | Wants the next piece |\n| 4 | Add what you did it to | Name the project, team, process or customer. Specific beats generic. | Before/after: verb + object | Formula is forming |\n| 5 | End with the change | What got faster, clearer, easier or better? Use real numbers only if you have them. | Arrow from action to outcome | Wants to see it together |\n| 6 | The formula | [Action verb] + [what you worked on] + [the change]. Example: \"Simplified client onboarding, cutting repeat questions.\" | 3 connected boxes | Checklist to save |\n| 7 | Save this for your next application | Rewrite one bullet today using the formula. Follow for more career-change tips. | Mini checklist with save icon | Save / follow |\n\n**3. X THREAD VERSION**\n1/ Your resume bullets are probably describing tasks, not wins. Here's a simple formula to fix that:\n2/ \"Responsible for social media\" tells a recruiter your job title in disguise. It doesn't show what changed because you were there.\n3/ Start with an action verb: led, built, simplified, launched, trained. Pick the one that matches what you actually did.\n4/ Add what you did it to: the project, team, process or customer. \"Simplified onboarding\" beats \"helped with onboarding\".\n5/ End with the change: what got faster, clearer, easier or better? Only use numbers you can back up.\n6/ The formula: [Action verb] + [what you worked on] + [the change].\n7/ Try it on one bullet today. Save this thread for your next application.\n\n**4. CAPTION**\nCareer changer? Your bullets might be hiding your best work behind \"responsible for\". Swipe for a simple 3-part formula and rewrite one bullet today. Which bullet are you fixing first? Tell me in the comments.\n\n**5. DESIGN NOTES**\n- Headline: bold, large; body: smaller, max 3 lines.\n- High contrast (dark background, light text) and one accent color for the crossed-out phrase and formula boxes.\n- Same layout grid on slides 2-6; page numbers \"2/7\" bottom corner; small swipe arrow on the right edge.\n\n**6. ALT HOOK**\n\"Your resume bullets are describing tasks, not wins\".",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Resume bullets that show results · Instagram carousel · goal: saves",
+        "blocks": [
+          {
+            "heading": "COVER OPTIONS",
+            "lines": [
+              {
+                "key": "A",
+                "text": "“Your resume bullets are describing tasks, not wins”",
+                "chip": null
+              },
+              {
+                "key": "B",
+                "text": "“Stop writing ‘Responsible for...’”",
+                "chip": "STRONGEST"
+              }
+            ]
+          },
+          {
+            "heading": "SLIDE-BY-SLIDE",
+            "lines": [
+              {
+                "key": "2",
+                "text": "“Responsible for social media” tells them your job, not what changed",
+                "chip": null
+              },
+              {
+                "key": "6",
+                "text": "[Action verb] + [what you worked on] + [the change]",
+                "chip": null
+              },
+              {
+                "key": "7",
+                "text": "“Save this for your next application”",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "X THREAD",
+            "lines": [
+              {
+                "key": "1/",
+                "text": "“Your resume bullets are probably describing tasks, not wins.”",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "7 slides that earn the swipe",
+      "upsell_pack": "UGC Creator Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/ugc-creator-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full UGC Creator Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "instagram carousel prompt",
+        "carousel post ideas chatgpt",
+        "x thread generator prompt",
+        "linkedin carousel ai"
+      ],
+      "meta_description": "Turn one idea into a 7-slide carousel or X thread where every slide has a headline, body copy, visual cue and a reason to swipe.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/03-seven-slide-carousel-thread-architect.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/03-seven-slide-carousel-thread-architect.png"
+      }
+    },
+    {
+      "order": 4,
+      "id": "faceless-product-demo-broll-voiceover-ad",
+      "slug": "faceless-product-demo-broll-voiceover-ad",
+      "title": "Faceless Product Demo Ad: B-Roll Shot List + Voiceover Script You Can Film With Just Your Hands",
+      "category": "ugc-content",
+      "category_label": "UGC & Content",
+      "filter_tags": [
+        "ugc-content"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "CapCut"
+      ],
+      "hook": "Get a 20-30 second faceless product ad: a shot-by-shot B-roll list, a voiceover script and on-screen text, filmed with only your hands and a phone.",
+      "prompt_text": "You are a performance creative director who makes faceless product ads: no face on camera, just hands, product, texture and a clear voiceover.\n\nProduct: [PRODUCT]\nWho buys it: [TARGET CUSTOMER]\nMain benefit (real): [BENEFIT]\nKey features I can show on camera: [FEATURES]\nWhere it will run: [TIKTOK / REELS / META ADS / SHOPIFY PRODUCT PAGE]\nLength: [20 / 30 SECONDS]\nVoiceover voice: [MY VOICE / AI VOICE / TEXT ONLY]\nProps and surfaces I have: [e.g. kitchen counter, wooden desk, linen cloth]\n\nDeliver:\n\n1. THREE FACELESS HOOK SHOTS for the first 2 seconds, each with: shot description | voiceover line | on-screen text. Mark the strongest.\n\n2. SHOT-BY-SHOT PLAN as a table:\nTime | B-roll shot (hands / product / detail) | Camera move | Voiceover line | On-screen text | Sound cue\n\n3. VOICEOVER SCRIPT as one clean paragraph, timed to the length, conversational and honest.\n\n4. FILMING CHECKLIST: phone settings, lighting, surfaces, hand movements, and how to keep shots steady.\n\n5. EDITING NOTES for CapCut: cut rhythm, captions style, music level under the voice.\n\n6. TWO VARIATIONS: one for a text-only version (no voiceover) and one shorter 10-second cut.\n\nRules: show only real features. No invented reviews, results or claims. No face required. Output in markdown.",
+      "example_input": "Product: insulated stainless steel water bottle with a flip straw lid. Target: gym-goers and office workers. Benefit: keeps drinks cold through a long day. Features: flip straw, carry loop, fits cup holders, leak-resistant lid when closed. Platform: Reels. Length: 30 seconds. Voice: my voice. Props: gym bag, desk, ice cubes, lemon slices.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. FACELESS HOOK SHOTS**\n| Shot | Voiceover line | On-screen text |\n|---|---|---|\n| Ice cubes drop into the bottle in slow motion, lid flips open | \"Still drinking warm water by lunch?\" | Warm water by lunch? |\n| Hand pulls the bottle out of a gym bag, condensation on the sides | \"This came out of my gym bag. Still cold.\" | Still cold. |\n| Top-down: bottle lands on a desk next to a laptop | \"Desk day or gym day, same bottle.\" | Desk or gym |\n\nStrongest: **Ice cubes drop** - instant texture, sound and a relatable problem.\n\n**2. SHOT-BY-SHOT PLAN**\n| Time | B-roll shot | Camera move | Voiceover line | On-screen text | Sound cue |\n|---|---|---|---|---|---|\n| 0-2s | Ice cubes drop into the bottle | Static, top angle | \"Still drinking warm water by lunch?\" | Warm water by lunch? | Ice clinking |\n| 2-5s | Lemon slices fall in, water poured | Slow push-in | \"Fill it in the morning...\" | Morning fill | Pouring water |\n| 5-9s | Hand flips the straw lid open and closed | Close-up | \"...flip the straw open when you need it,\" | Flip. Sip. | Lid click |\n| 9-13s | Lid closed, bottle tipped sideways over a towel | Static | \"and close it so it stays leak-resistant in your bag.\" | Closed = leak-resistant | Soft tap |\n| 13-18s | Bottle slides into a car cup holder | Handheld follow | \"It fits your cup holder,\" | Fits cup holders | Slide sound |\n| 18-23s | Hand lifts bottle by the carry loop from a gym bag | Slow lift | \"carries by the loop, and goes from the gym to your desk.\" | Gym to desk | Bag zipper |\n| 23-27s | Bottle on desk, hand takes a sip through the straw | Static | \"Cold water, ready when you are.\" | Cold when you need it | Sip sound |\n| 27-30s | Bottle centered on linen cloth with lemon slices | Slow pull-back | \"Tap to see the colors.\" | Shop now | Music resolves |\n\n**3. VOICEOVER SCRIPT**\n\"Still drinking warm water by lunch? Fill it in the morning, flip the straw open when you need it, and close it so it stays leak-resistant in your bag. It fits your cup holder, carries by the loop, and goes from the gym to your desk. Cold water, ready when you are. Tap to see the colors.\"\n\n**4. FILMING CHECKLIST**\n- Phone vertical, 4K if available; lock focus and exposure on the bottle.\n- Window light from the side to show condensation and steel reflections.\n- Surfaces: linen cloth for clean shots, gym bag and desk for context.\n- Hands move slowly; wipe fingerprints off the steel before each shot.\n- Use a small tripod or lean the phone against books for steady close-ups.\n\n**5. EDITING NOTES**\n- Cut every 2-4 seconds on the beat of the music.\n- Auto captions, clean sans-serif, placed in the middle-lower safe zone.\n- Keep music low under the voice; let ice and lid sounds through.\n\n**6. VARIATIONS**\n- Text-only: replace voiceover with the on-screen text column, add 0.5s per shot for reading.\n- 10-second cut: ice drop hook (0-2s), lid flip (2-5s), gym bag to desk (5-8s), end card (8-10s).",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Insulated bottle with flip straw · Reels · 30 seconds",
+        "blocks": [
+          {
+            "heading": "FACELESS HOOK SHOTS",
+            "lines": [
+              {
+                "key": "Ice drop",
+                "text": "“Still drinking warm water by lunch?”",
+                "chip": "STRONGEST"
+              },
+              {
+                "key": "Gym bag",
+                "text": "“This came out of my gym bag. Still cold.”",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "SHOT-BY-SHOT",
+            "lines": [
+              {
+                "key": "0–2s",
+                "text": "Ice cubes drop into the bottle, slow motion",
+                "chip": null
+              },
+              {
+                "key": "5–9s",
+                "text": "Hand flips the straw lid open and closed",
+                "chip": null
+              },
+              {
+                "key": "18–23s",
+                "text": "Hand lifts the bottle by the carry loop",
+                "chip": null
+              },
+              {
+                "key": "27–30s",
+                "text": "Bottle centered on linen, slow pull-back",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "VOICEOVER",
+            "lines": [
+              {
+                "key": "Close",
+                "text": "“Cold water, ready when you are. Tap to see the colors.”",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Faceless product ads filmed with just hands",
+      "upsell_pack": "UGC Creator Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/ugc-creator-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full UGC Creator Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "faceless product video script",
+        "b roll voiceover ad prompt",
+        "faceless ugc ad",
+        "product demo video script ai"
+      ],
+      "meta_description": "Get a 20-30 second faceless product ad: a shot-by-shot B-roll list, a voiceover script and on-screen text, filmed with only your hands and a phone.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/04-faceless-product-demo-broll-voiceover-ad.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/04-faceless-product-demo-broll-voiceover-ad.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/pinterest/04-faceless-product-demo-broll-voiceover-ad.png",
+        "tiktok": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/tiktok/04-faceless-product-demo-broll-voiceover-ad.png"
+      }
+    },
+    {
+      "order": 5,
+      "id": "editorial-portrait-subtle-motion-lighting-shift",
+      "slug": "editorial-portrait-subtle-motion-lighting-shift",
+      "title": "Editorial Portrait in Motion: Subtle Breathing, Blink & Lighting Shift Without Warping the Face",
+      "category": "photo-to-video",
+      "category_label": "Photo-to-Video",
+      "filter_tags": [
+        "photo-to-video"
+      ],
+      "target_tools": [
+        "Runway",
+        "Kling",
+        "Luma",
+        "Google Flow"
+      ],
+      "hook": "Turn one portrait photo into a living editorial shot with a natural blink, soft breathing and a slow light shift, while the face stays exactly the same.",
+      "prompt_text": "Write a photo-to-video prompt that brings one portrait photo to life with subtle, editorial motion, without changing the person's identity.\n\nPhoto: [DESCRIBE THE PORTRAIT: framing, expression, clothing, background, light direction]\nMood: [e.g. calm, confident, moody, warm, cinematic]\nMotion level: [MINIMAL / SUBTLE / MODERATE]\nLighting shift: [e.g. warm window light slowly brightens, soft shadow passes across the face, neon glow flickers gently]\nAspect ratio: [9:16 / 4:5 / 16:9]\nDuration: [4-6] seconds\n\nDeliver:\n\n1. FINAL VIDEO PROMPT ready to paste, including:\n- Identity lock: facial structure, eyes, nose, mouth, skin texture, hair, makeup and clothing stay identical to the photo.\n- Motion: natural blink once or twice, slight breathing in shoulders and chest, tiny head or gaze movement only if the motion level allows.\n- Hair and fabric: gentle movement if present.\n- Lighting: the requested shift, slow and smooth, no sudden flashes.\n- Camera: locked-off or extremely slow push-in.\n- Background: minimal ambient motion only.\n- Negative prompt: face warping, identity drift, changed eye color, melting features, extra teeth, distorted hands, jitter, flicker, morphing background.\n\n2. STORYBOARD table: Time | Face / body motion | Lighting | Camera\n\n3. SETTINGS TIPS: motion/creativity setting suggestion (low), and what to do if the face changes (lower motion, simplify the prompt).\n\n4. USE IDEAS: 3 ways to use the clip (portfolio reel, personal brand post, cover loop).\n\nRules: only animate portraits you have permission to use. Keep the person recognizable. Output in markdown.",
+      "example_input": "Portrait: close-up of a woman looking slightly off camera, black turtleneck, soft grey background, window light from the left. Mood: calm, editorial. Motion: SUBTLE. Lighting: warm window light slowly brightens. Aspect ratio: 4:5. Duration: 5 seconds.",
+      "example_output_label": "STORYBOARD PREVIEW",
+      "example_output": "**FINAL VIDEO PROMPT**\nIdentity lock: Keep the woman's face exactly as in the photo: same facial structure, eyes, nose, mouth, skin texture, hair, makeup and black turtleneck. No changes to identity or expression style.\nMotion: One natural blink around the middle of the clip, soft breathing visible in the shoulders, a barely noticeable shift of the gaze. No head turns.\nHair and fabric: A few hair strands move slightly; fabric stays still.\nLighting: Warm window light from the left slowly brightens across the left side of her face, then settles. Smooth, no flashes.\nCamera: Locked-off, with an extremely slow push-in.\nBackground: Soft grey background stays still with a faint light change.\nDuration 5 seconds, 4:5. Editorial, calm mood, natural skin tones.\nNegative prompt: face warping, identity drift, changed eye color, melting features, extra teeth, distorted hands, jitter, flicker, morphing background.\n\n**STORYBOARD**\n| Time | Face / body motion | Lighting | Camera |\n|---|---|---|---|\n| 0-1s | Still, calm expression | Soft window light as in photo | Locked |\n| 1-2s | Shoulders rise slightly with a breath | Light begins to warm and brighten from the left | Very slow push-in starts |\n| 2-3s | Natural blink | Warm light reaches the cheekbone | Continues push-in |\n| 3-4s | Breath settles, hair strands move slightly | Light holds warm | Continues |\n| 4-5s | Returns to the original calm pose | Light settles, close to the original | Push-in ends |\n\n**SETTINGS TIPS**\n- Use a low motion / creativity setting to protect facial details.\n- If the face changes: lower the motion setting, remove gaze movement, and keep only blink + breathing + light shift.\n- Generate 2-3 versions and pick the one where the eyes and mouth match the photo best.\n\n**USE IDEAS**\n1. Portfolio reel: sequence 3 animated portraits with slow cuts.\n2. Personal brand post: use as a looping cover for an \"about me\" post.\n3. Cover loop: export a short loop for a profile or website header.",
+      "example_output_preview": {
+        "label": "STORYBOARD PREVIEW",
+        "sample_input": "Editorial close-up · window light from the left · 4:5 · 5s",
+        "blocks": [
+          {
+            "heading": "IDENTITY LOCK",
+            "lines": [
+              {
+                "key": "Stays",
+                "text": "Face, eyes, hair, makeup and black turtleneck stay exactly as in the photo",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "STORYBOARD",
+            "lines": [
+              {
+                "key": "0–1s",
+                "text": "Still, calm expression; camera locked",
+                "chip": null
+              },
+              {
+                "key": "1–2s",
+                "text": "Shoulders rise slightly with a breath",
+                "chip": null
+              },
+              {
+                "key": "2–3s",
+                "text": "Natural blink; warm light reaches the cheekbone",
+                "chip": null
+              },
+              {
+                "key": "4–5s",
+                "text": "Returns to the original calm pose; light settles",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "NEGATIVE PROMPT",
+            "lines": [
+              {
+                "key": "Avoid",
+                "text": "face warping, identity drift, flicker, morphing background",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Portrait photo → subtle living motion",
+      "upsell_pack": "Photo-to-Video Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/photo-to-video-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Photo-to-Video Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "ai portrait animation prompt",
+        "photo to video portrait",
+        "animate photo without face distortion",
+        "runway image to video portrait"
+      ],
+      "meta_description": "Turn one portrait photo into a living editorial shot with a natural blink, soft breathing and a slow light shift, while the face stays exactly the same.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/05-editorial-portrait-subtle-motion-lighting-shift.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/05-editorial-portrait-subtle-motion-lighting-shift.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/pinterest/05-editorial-portrait-subtle-motion-lighting-shift.png",
+        "tiktok": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/tiktok/05-editorial-portrait-subtle-motion-lighting-shift.png"
+      }
+    },
+    {
+      "order": 6,
+      "id": "unboxing-flat-lay-packaging-reveal-macro-tilt",
+      "slug": "unboxing-flat-lay-packaging-reveal-macro-tilt",
+      "title": "Unboxing Reveal: Turn a Flat-Lay Packaging Photo Into a Macro Tilt Video That Opens the Box",
+      "category": "photo-to-video",
+      "category_label": "Photo-to-Video",
+      "filter_tags": [
+        "photo-to-video"
+      ],
+      "target_tools": [
+        "Kling",
+        "Runway",
+        "Luma",
+        "Google Flow"
+      ],
+      "hook": "Turn one flat-lay photo of your packaging into a satisfying unboxing clip with a macro tilt, a slow lid lift and a clean product reveal.",
+      "prompt_text": "Write a photo-to-video prompt for a satisfying unboxing / packaging reveal based on one flat-lay photo.\n\nPhoto: [DESCRIBE THE FLAT LAY: box or mailer, product, tissue paper, stickers, props, surface]\nPackaging type: [RIGID BOX WITH LID / MAILER / DRAWER BOX / POUCH]\nProduct: [PRODUCT]\nBrand mood: [e.g. minimal, cozy, luxury, playful]\nReveal moment: [LID LIFTS / TISSUE UNFOLDS / DRAWER SLIDES OPEN]\nAspect ratio: [9:16 / 1:1 / 4:5]\nDuration: [5-8] seconds\n\nDeliver:\n\n1. FINAL VIDEO PROMPT ready to paste, including:\n- Scene lock: packaging, product, colors, logo placement and props stay identical to the photo; no new objects.\n- Camera: start in a macro close-up on a packaging detail (texture, ribbon, sticker), then a slow tilt up and pull-back to reveal the full flat lay.\n- Motion: the reveal moment happens naturally and slowly (lid lifts, tissue unfolds, drawer slides), with realistic physics.\n- Hands: optional, only if requested; if hands appear they must be natural with five fingers.\n- Light: soft, consistent with the photo, gentle highlights on textures.\n- Ending: product fully visible and centered, clean space for text added later.\n- Negative prompt: warped logo, misspelled text, melting packaging, extra fingers, distorted product, flicker, sudden jumps.\n\n2. STORYBOARD table: Time | Camera | Packaging / product motion | Edit note\n\n3. OPTIONAL IMAGE-EDIT STEP: if the photo shows the box closed, note that an image edit can create an \"open\" end frame for tools that support start and end frames.\n\n4. TEXT OVERLAY IDEAS added in an editor (3 options), plus a caption.\n\nRules: keep branding accurate. Do not ask the video model to generate new text. Output in markdown.",
+      "example_input": "Flat lay: kraft rigid box with lid half beside it, cream tissue paper, a handmade soy candle in an amber jar, small dried flowers, linen surface. Packaging: RIGID BOX WITH LID. Product: soy candle. Mood: cozy, minimal. Reveal: LID LIFTS. Aspect ratio: 9:16. Duration: 6 seconds.",
+      "example_output_label": "STORYBOARD PREVIEW",
+      "example_output": "**FINAL VIDEO PROMPT**\nScene lock: The kraft box, cream tissue paper, amber candle jar, dried flowers and linen surface stay identical to the photo, including colors and any logo placement. No new objects.\nCamera: Start in a macro close-up on the kraft texture and the edge of the lid, then slowly tilt up and pull back to reveal the full flat lay.\nMotion: The lid lifts slowly and smoothly, as if opened gently, revealing the candle nestled in cream tissue. The tissue shifts slightly. Realistic physics, no sudden jumps.\nHands: No hands.\nLight: Soft natural light consistent with the photo, gentle highlights on the glass jar and paper texture.\nEnding: The candle is fully visible and centered in the open box, with clean linen space at the top for text added later.\nDuration 6 seconds, 9:16. Cozy, minimal mood.\nNegative prompt: warped logo, misspelled text, melting packaging, extra fingers, distorted product, flicker, sudden jumps.\n\n**STORYBOARD**\n| Time | Camera | Packaging / product motion | Edit note |\n|---|---|---|---|\n| 0-1.5s | Macro close-up on kraft texture and lid edge | Still | Optional text: \"Packaging day\" |\n| 1.5-3s | Begins slow tilt up | Lid starts to lift | Soft paper sound |\n| 3-4.5s | Pull-back reveals tissue and jar | Lid lifts fully, tissue shifts slightly | Music builds gently |\n| 4.5-6s | Settles on full flat lay | Candle centered in open box | Add product name text in linen space |\n\n**OPTIONAL IMAGE-EDIT STEP**\nIf your photo shows the box closed, create an \"open box\" version of the same flat lay with an image editor, then use the closed photo as the start frame and the open version as the end frame in tools that support start and end frames.\n\n**TEXT OVERLAY IDEAS + CAPTION**\n- \"Packed by hand, made to be opened slowly\"\n- \"The unboxing is part of the gift\"\n- \"Open me\"\n- Caption: Kraft box, cream tissue, amber glass. The reveal is half the gift.",
+      "example_output_preview": {
+        "label": "STORYBOARD PREVIEW",
+        "sample_input": "Kraft box, cream tissue, amber soy candle · 9:16 · 6 seconds",
+        "blocks": [
+          {
+            "heading": "SCENE LOCK",
+            "lines": [
+              {
+                "key": "Stays",
+                "text": "Box, tissue, candle jar, dried flowers and linen stay identical to the photo",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "STORYBOARD",
+            "lines": [
+              {
+                "key": "0–1.5s",
+                "text": "Macro close-up on kraft texture and the lid edge",
+                "chip": null
+              },
+              {
+                "key": "1.5–3s",
+                "text": "Slow tilt up; the lid starts to lift",
+                "chip": null
+              },
+              {
+                "key": "3–4.5s",
+                "text": "Pull-back reveals tissue and jar; lid lifts fully",
+                "chip": null
+              },
+              {
+                "key": "4.5–6s",
+                "text": "Candle centered in the open box",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "NEGATIVE PROMPT",
+            "lines": [
+              {
+                "key": "Avoid",
+                "text": "warped logo, misspelled text, melting packaging, flicker",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Flat lay photo → unboxing reveal",
+      "upsell_pack": "Photo-to-Video Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/photo-to-video-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Photo-to-Video Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "ai unboxing video prompt",
+        "product packaging reveal video",
+        "flat lay photo to video",
+        "kling image to video product"
+      ],
+      "meta_description": "Turn one flat-lay photo of your packaging into a satisfying unboxing clip with a macro tilt, a slow lid lift and a clean product reveal.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/06-unboxing-flat-lay-packaging-reveal-macro-tilt.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/06-unboxing-flat-lay-packaging-reveal-macro-tilt.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/pinterest/06-unboxing-flat-lay-packaging-reveal-macro-tilt.png",
+        "tiktok": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/tiktok/06-unboxing-flat-lay-packaging-reveal-macro-tilt.png"
+      }
+    },
+    {
+      "order": 7,
+      "id": "zero-sleaze-abandoned-cart-email-sequence",
+      "slug": "zero-sleaze-abandoned-cart-email-sequence",
+      "title": "Zero-Sleaze Abandoned Cart Emails: A 3-Email Recovery Sequence That Helps Instead of Pressuring",
+      "category": "ecommerce",
+      "category_label": "Etsy & Shopify",
+      "filter_tags": [
+        "ecommerce"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Klaviyo"
+      ],
+      "hook": "Turn an abandoned cart into 3 friendly emails: a helpful reminder, an objection-answering follow-up and a calm last note, with no fake urgency.",
+      "prompt_text": "You are an e-commerce email copywriter who recovers abandoned carts by being helpful, clear and respectful. No fake countdown timers, no guilt, no invented scarcity.\n\nStore: [STORE NAME]\nProduct(s) left in the cart: [PRODUCTS]\nWho buys: [TARGET CUSTOMER]\nCommon reasons shoppers hesitate: [e.g. shipping cost, sizing, returns, trust]\nReal policies: [SHIPPING, RETURNS, DELIVERY TIME - only what is true]\nReal incentive if any (or \"none\"): [e.g. free shipping over a threshold]\nBrand voice: [e.g. friendly, premium, playful]\n\nWrite a 3-email sequence:\n\nEMAIL 1 - REMINDER (send a few hours later)\n- 3 subject lines (under 45 characters) and 1 preview text\n- Body under 90 words: friendly reminder, product benefit, clear button text\n- One helpful line (e.g. link to size guide or shipping info) if relevant\n\nEMAIL 2 - OBJECTION ANSWER (1 day later)\n- 3 subject lines and 1 preview text\n- Body under 120 words that answers the top 2 hesitation reasons using only real policies\n- Short FAQ block: 2 questions and answers\n\nEMAIL 3 - LAST NOTE (3 days later)\n- 3 subject lines and 1 preview text\n- Body under 80 words: calm final reminder, offer help (reply to this email), no pressure\n\nThen:\n4. SMS / PUSH VERSION of Email 1 (under 140 characters), if I use it.\n5. FLOW SETTINGS checklist: timing, exit condition when the order is placed, and what to suppress.\n6. A/B TEST IDEAS: 3 tests (subject line, button text, incentive vs. no incentive).\n\nRules: do not invent discounts, deadlines, reviews or stock levels. Use [PRODUCT NAME], [CART LINK] placeholders. Output in markdown.",
+      "example_input": "Store: a small online shop selling linen bedding. Cart: stonewashed linen duvet cover, queen. Customer: people upgrading their bedroom for comfort. Hesitations: price, 'will it feel rough?', shipping and returns. Policies: free shipping over a threshold, 30-day returns on unused items. Incentive: none. Voice: calm, friendly.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**EMAIL 1 - REMINDER**\nSubject lines:\n- Your linen duvet cover is waiting\n- Still thinking about stonewashed linen?\n- You left something cozy behind\nPreview: Your cart is saved. Pick up where you left off.\n\nBody:\nHi [FIRST NAME],\n\nYou left the stonewashed linen duvet cover (Queen) in your cart, so we saved it for you.\n\nStonewashed linen is soft from the first night and gets softer with every wash. It's breathable, relaxed and made for slow mornings.\n\n[RETURN TO MY CART]\n\nNot sure about the size? Here's our quick size guide: [SIZE GUIDE LINK]\n\n**EMAIL 2 - OBJECTION ANSWER**\nSubject lines:\n- Will linen feel rough? Honest answer\n- Questions before you decide?\n- Linen, returns and shipping explained\nPreview: The two questions we hear most, answered.\n\nBody:\nHi [FIRST NAME],\n\nBefore you decide on the linen duvet cover, here are answers to the questions shoppers ask most.\n\n[RETURN TO MY CART]\n\n**Quick FAQ**\n- **Will it feel rough?** Stonewashed linen is washed to feel soft and relaxed, not stiff.\n- **What if it's not right?** Unused items can be returned within 30 days. [RETURNS POLICY LINK]\n\nShipping: free shipping applies over [THRESHOLD]. Details here: [SHIPPING LINK]\n\n**EMAIL 3 - LAST NOTE**\nSubject lines:\n- A last note about your cart\n- Still want the linen duvet cover?\n- Here if you have questions\nPreview: No pressure. We're happy to help.\n\nBody:\nHi [FIRST NAME],\n\nJust a last note: your stonewashed linen duvet cover (Queen) is still in your cart.\n\nIf you have a question about size, feel or delivery, reply to this email and we'll help.\n\n[RETURN TO MY CART]\n\nIf now isn't the time, that's completely fine.\n\n**4. SMS / PUSH VERSION**\nYour stonewashed linen duvet cover (Queen) is still in your cart: [CART LINK]\n\n**5. FLOW SETTINGS**\n- Email 1: a few hours after cart abandonment.\n- Email 2: 1 day later. Email 3: 3 days later.\n- Exit the flow as soon as the order is placed.\n- Suppress recent purchasers and anyone who unsubscribed.\n\n**6. A/B TEST IDEAS**\n1. Subject line: \"Your linen duvet cover is waiting\" vs. \"Still thinking about stonewashed linen?\"\n2. Button text: \"Return to my cart\" vs. \"Finish my order\".\n3. Email 2 with FAQ block vs. Email 2 without it.",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Linen bedding shop · stonewashed linen duvet cover, queen",
+        "blocks": [
+          {
+            "heading": "EMAIL 1 · REMINDER",
+            "lines": [
+              {
+                "key": "Subject",
+                "text": "“Your linen duvet cover is waiting”",
+                "chip": null
+              },
+              {
+                "key": "Body",
+                "text": "“We saved it for you.” + size guide link",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "EMAIL 2 · OBJECTION ANSWER",
+            "lines": [
+              {
+                "key": "Subject",
+                "text": "“Will linen feel rough? Honest answer”",
+                "chip": null
+              },
+              {
+                "key": "FAQ",
+                "text": "Unused items can be returned within 30 days",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "EMAIL 3 · LAST NOTE",
+            "lines": [
+              {
+                "key": "Subject",
+                "text": "“A last note about your cart”",
+                "chip": null
+              },
+              {
+                "key": "Close",
+                "text": "“If now isn't the time, that's completely fine.”",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Cart emails that help, not pressure",
+      "upsell_pack": "Pro Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/pro-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Pro Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": {
+        "label": "Etsy & Shopify Seller Prompt Pack",
+        "url": "https://aipromptagent.ai/packs/etsy-shopify-seller-prompt-pack/",
+        "status": 200
+      },
+      "seo_keywords": [
+        "abandoned cart email prompt",
+        "abandoned cart email sequence",
+        "ecommerce email copywriting ai",
+        "cart recovery emails shopify"
+      ],
+      "meta_description": "Turn an abandoned cart into 3 friendly emails: a helpful reminder, an objection-answering follow-up and a calm last note, with no fake urgency.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/07-zero-sleaze-abandoned-cart-email-sequence.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/07-zero-sleaze-abandoned-cart-email-sequence.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/pinterest/07-zero-sleaze-abandoned-cart-email-sequence.png"
+      }
+    },
+    {
+      "order": 8,
+      "id": "which-one-should-i-buy-comparison-matrix",
+      "slug": "which-one-should-i-buy-comparison-matrix",
+      "title": "'Which One Should I Buy?' Product Comparison Matrix: Help Shoppers Choose Between Your Own Products",
+      "category": "ecommerce",
+      "category_label": "Etsy & Shopify",
+      "filter_tags": [
+        "ecommerce"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "hook": "Paste 2-4 of your products and get a clear comparison table, a 'best for' guide and a short quiz that helps shoppers pick without second-guessing.",
+      "prompt_text": "You are an e-commerce merchandising and conversion specialist. You help stores answer the shopper's question: \"Which one should I buy?\"\n\nStore type: [e.g. Shopify, Etsy, Amazon]\nProducts to compare (2-4): [PRODUCT NAMES]\nFor each product, paste the real details: price, size, materials, features, what's included, care, and who it's for:\n[PASTE PRODUCT DETAILS]\nTypical shopper questions: [QUESTIONS YOU GET]\nWhere it will appear: [PRODUCT PAGE / COLLECTION PAGE / EMAIL / FAQ]\n\nDeliver:\n\n1. COMPARISON MATRIX as a table:\nFeature | Product A | Product B | Product C\nUse only details I provided. If a detail is missing, write [ADD DETAIL].\n\n2. BEST FOR. For each product: \"Best for [shopper type]\" + one sentence why, based on real differences.\n\n3. DECISION GUIDE: 3-5 \"Choose X if...\" statements.\n\n4. MINI QUIZ (3 questions) a shopper can answer to find their match, with a result for each path.\n\n5. SHORT VERSION for a product page: a 2-3 sentence summary under the comparison table.\n\n6. FAQ: 3 comparison questions shoppers ask, with honest answers.\n\n7. PLACEMENT TIPS: where to put the matrix so it helps without distracting from buying.\n\nRules: do not invent specs, prices, reviews or rankings. Do not call one product \"the best\" overall; match products to needs. If prices appear, copy them exactly as given. Output in markdown.",
+      "example_input": "Store: Shopify candle shop. Products: travel tin candle, classic jar candle, 3-wick jar candle. Details: travel tin - small, lid included, cotton wick; classic jar - medium amber glass, cotton wick, reusable jar; 3-wick jar - large glass jar, three cotton wicks, for bigger rooms. Questions: 'which is good for a gift?', 'which one for a bedroom?'. Placement: product page.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. COMPARISON MATRIX**\n| Feature | Travel Tin | Classic Jar | 3-Wick Jar |\n|---|---|---|---|\n| Size | Small | Medium | Large |\n| Container | Tin with lid | Amber glass jar | Glass jar |\n| Wicks | Cotton wick | Cotton wick | Three cotton wicks |\n| Lid included | Yes | [ADD DETAIL] | [ADD DETAIL] |\n| Reusable container | [ADD DETAIL] | Yes | [ADD DETAIL] |\n| Price | [ADD DETAIL] | [ADD DETAIL] | [ADD DETAIL] |\n| Best room size | Small spaces, on the go | Bedrooms, desks | Bigger rooms |\n\n**2. BEST FOR**\n- **Travel Tin - Best for gifts and travel:** small, with a lid included, easy to pack or tuck into a gift basket.\n- **Classic Jar - Best for everyday bedroom use:** medium size in a reusable amber glass jar.\n- **3-Wick Jar - Best for bigger rooms:** three wicks and a large jar for open living spaces.\n\n**3. DECISION GUIDE**\n- Choose the **Travel Tin** if you want a small candle to take with you or add to a gift.\n- Choose the **Classic Jar** if you want an everyday candle for a bedroom or desk and like keeping the jar after.\n- Choose the **3-Wick Jar** if you want a larger candle for a bigger room.\n\n**4. MINI QUIZ**\n1. Where will you use it? A) On the go or as a gift B) Bedroom or desk C) Living room or open space\n2. Do you want a lid included? Yes -> Travel Tin / No or doesn't matter -> continue\n3. Do you like reusing the container? Yes -> Classic Jar\n\nResults: mostly A -> Travel Tin | mostly B -> Classic Jar | mostly C -> 3-Wick Jar\n\n**5. SHORT VERSION**\nNot sure which candle fits? The Travel Tin is small with a lid, great for gifts and trips. The Classic Jar is our everyday medium candle in reusable amber glass, and the 3-Wick Jar is the large option for bigger rooms.\n\n**6. FAQ**\n- **Which candle is good for a gift?** The Travel Tin is easy to gift because it's small and includes a lid; the Classic Jar also works if they like amber glass.\n- **Which one should I get for a bedroom?** The Classic Jar is a medium size that suits bedrooms and desks.\n- **What's the difference between the Classic Jar and the 3-Wick Jar?** The 3-Wick Jar is larger and has three cotton wicks, while the Classic Jar is medium with one cotton wick.\n\n**7. PLACEMENT TIPS**\n- Put the matrix below the product description, before reviews.\n- Link \"Compare sizes\" near the variant selector.\n- On mobile, let the table scroll sideways or stack each product as a card.",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Shopify candle shop · travel tin, classic jar, 3-wick jar",
+        "blocks": [
+          {
+            "heading": "BEST FOR",
+            "lines": [
+              {
+                "key": "Travel Tin",
+                "text": "Small, lid included: gifts and travel",
+                "chip": "GIFTS"
+              },
+              {
+                "key": "Classic Jar",
+                "text": "Medium, reusable amber glass: everyday bedroom",
+                "chip": null
+              },
+              {
+                "key": "3-Wick Jar",
+                "text": "Large, three wicks: bigger rooms",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "DECISION GUIDE",
+            "lines": [
+              {
+                "key": "On the go",
+                "text": "Choose the Travel Tin",
+                "chip": null
+              },
+              {
+                "key": "Bedroom",
+                "text": "Choose the Classic Jar",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "FAQ",
+            "lines": [
+              {
+                "key": "“Good for a gift?”",
+                "text": "The Travel Tin: small and includes a lid",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "“Which one should I buy?” answered",
+      "upsell_pack": "Pro Prompt Pack",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/pro-prompt-pack/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full Pro Prompt Pack",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": {
+        "label": "Etsy & Shopify Seller Prompt Pack",
+        "url": "https://aipromptagent.ai/packs/etsy-shopify-seller-prompt-pack/",
+        "status": 200
+      },
+      "seo_keywords": [
+        "product comparison table prompt",
+        "which one should i buy guide",
+        "shopify product comparison",
+        "ecommerce buying guide ai"
+      ],
+      "meta_description": "Paste 2-4 of your products and get a clear comparison table, a 'best for' guide and a short quiz that helps shoppers pick without second-guessing.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/08-which-one-should-i-buy-comparison-matrix.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/08-which-one-should-i-buy-comparison-matrix.png"
+      }
+    },
+    {
+      "order": 9,
+      "id": "messy-meeting-notes-decisions-owners-exec-update",
+      "slug": "messy-meeting-notes-decisions-owners-exec-update",
+      "title": "Messy Meeting Notes to Decisions, Owners, Blockers & a 3-Line Exec Update",
+      "category": "productivity",
+      "category_label": "Productivity",
+      "filter_tags": [
+        "productivity"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Notion AI"
+      ],
+      "hook": "Paste chaotic meeting notes and get clear decisions, action items with owners and due dates, blockers, and a 3-line update you can send to your boss.",
+      "prompt_text": "You are a sharp chief of staff who turns messy meeting notes into clear follow-through. You never invent decisions, owners or dates.\n\nMeeting notes (paste raw notes, transcript or bullet scribbles):\n[PASTE NOTES]\n\nMeeting type: [e.g. team weekly, client call, project kickoff]\nAttendees (if known): [NAMES OR ROLES]\nToday's date: [DATE]\nWho will read the summary: [TEAM / MANAGER / EXECUTIVE / CLIENT]\n\nProduce:\n\n1. DECISIONS MADE. Numbered list. Only decisions clearly agreed in the notes. If something was discussed but not decided, put it in \"Open questions\".\n\n2. ACTION ITEMS table:\n# | Action | Owner | Due date | Status / notes\nIf the owner or due date was not stated, write [OWNER?] or [DATE?]. Resolve relative dates (\"next Friday\") into calendar dates using today's date, and show the original wording in notes.\n\n3. BLOCKERS & RISKS. Table: Blocker / risk | What it affects | Who can unblock it\n\n4. OPEN QUESTIONS. Questions raised but not answered, and who should answer them.\n\n5. 3-LINE EXEC UPDATE:\nLine 1: what was decided or achieved\nLine 2: what happens next (key actions and dates)\nLine 3: risks, blockers or decisions needed\n\n6. FOLLOW-UP MESSAGE: a short recap message I can send to attendees.\n\n7. MISSING INFO CHECK: list anything unclear that I should confirm before sending.\n\nRules: use only the notes. Do not guess owners or deadlines. Keep the exec update to exactly 3 lines. Output in clean markdown.",
+      "example_input": "Meeting type: project weekly. Today: Monday, Dec 14, 2026. Reader: manager. Notes: 'launch page - design approved! dev starts after copy. Sam to finish copy by Friday. pricing page still blocked - waiting on finance. Jen asked if we need legal review, nobody answered. decided: beta invites go out in two waves. Chris will draft invite email, date tbd. QA needs test accounts - Mike? next meeting moved to Wed.'",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. DECISIONS MADE**\n1. The launch page design is approved.\n2. Beta invites will go out in two waves.\n3. The next meeting moves to Wednesday.\n\n**2. ACTION ITEMS**\n| # | Action | Owner | Due date | Status / notes |\n|---|---|---|---|---|\n| 1 | Finish launch page copy | Sam | Fri, Dec 18, 2026 | Original wording: \"by Friday\" |\n| 2 | Start launch page development | [OWNER?] | After copy is finished | Depends on action 1 |\n| 3 | Draft beta invite email | Chris | [DATE?] | \"date tbd\" |\n| 4 | Set up QA test accounts | Mike? | [DATE?] | Owner suggested, not confirmed |\n| 5 | Resolve pricing page block with finance | [OWNER?] | [DATE?] | Blocked |\n\n**3. BLOCKERS & RISKS**\n| Blocker / risk | What it affects | Who can unblock it |\n|---|---|---|\n| Pricing page waiting on finance | Pricing page progress | Finance team |\n| QA test accounts not set up | QA testing | Mike (to confirm) |\n| Development starts only after copy | Launch page timeline | Sam (copy owner) |\n\n**4. OPEN QUESTIONS**\n- Do we need legal review? Raised by Jen; no answer yet. Suggested owner: [OWNER?]\n- When will the beta invite email be ready? Owner: Chris.\n\n**5. 3-LINE EXEC UPDATE**\nLaunch page design is approved and beta invites will go out in two waves.\nNext: Sam finishes launch page copy by Fri, Dec 18, then development starts; Chris drafts the beta invite email (date TBD).\nBlockers: pricing page is waiting on finance, and legal review is still an open question.\n\n**6. FOLLOW-UP MESSAGE**\nHi team, quick recap from today's weekly:\n- Decisions: launch page design approved; beta invites in two waves; next meeting moved to Wednesday.\n- Actions: Sam - finish copy by Friday, Dec 18. Chris - draft beta invite email (date TBD). Mike - please confirm if you can set up QA test accounts.\n- Blocked: pricing page, waiting on finance.\n- Open: do we need legal review? (raised by Jen)\nPlease reply with corrections by end of day.\n\n**7. MISSING INFO CHECK**\n- Who starts development after the copy is done?\n- Due date for Chris's invite email.\n- Is Mike confirmed as the owner of QA test accounts?\n- Who owns the finance follow-up for the pricing page?\n- Who decides on legal review?",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Project weekly · messy notes · reader: manager",
+        "blocks": [
+          {
+            "heading": "DECISIONS MADE",
+            "lines": [
+              {
+                "key": "1",
+                "text": "Launch page design is approved",
+                "chip": null
+              },
+              {
+                "key": "2",
+                "text": "Beta invites go out in two waves",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "ACTION ITEMS",
+            "lines": [
+              {
+                "key": "Sam",
+                "text": "Finish launch page copy",
+                "chip": "FRI, DEC 18"
+              },
+              {
+                "key": "Chris",
+                "text": "Draft beta invite email",
+                "chip": "DATE?"
+              },
+              {
+                "key": "Mike?",
+                "text": "Set up QA test accounts",
+                "chip": "TO CONFIRM"
+              }
+            ]
+          },
+          {
+            "heading": "3-LINE EXEC UPDATE",
+            "lines": [
+              {
+                "key": "Next",
+                "text": "Sam finishes copy, then development starts",
+                "chip": null
+              },
+              {
+                "key": "Blocked",
+                "text": "Pricing page is waiting on finance",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Meeting notes → 3-line exec update",
+      "upsell_pack": "AI Command Center",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/ai-command-center-pro/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full AI Command Center",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "meeting notes summary prompt",
+        "ai meeting notes action items",
+        "chatgpt meeting recap",
+        "executive update from notes"
+      ],
+      "meta_description": "Paste chaotic meeting notes and get clear decisions, action items with owners and due dates, blockers, and a 3-line update you can send to your boss.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/09-messy-meeting-notes-decisions-owners-exec-update.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/09-messy-meeting-notes-decisions-owners-exec-update.png"
+      }
+    },
+    {
+      "order": 10,
+      "id": "brutally-honest-offer-bio-roast",
+      "slug": "brutally-honest-offer-bio-roast",
+      "title": "The Brutally Honest Offer & Bio Roast: Fix the Profile and Pitch People Scroll Past",
+      "category": "trending",
+      "category_label": "Trending",
+      "filter_tags": [
+        "trending"
+      ],
+      "target_tools": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "hook": "Paste your bio or offer and get a funny-but-fair roast, a clarity scorecard and 3 rewritten versions people actually understand and remember.",
+      "prompt_text": "You are a witty brand editor doing a \"roast\" of my bio and offer. Be brutally honest and funny, but never cruel about the person. Roast the words, not the human.\n\nPaste my bio, profile or offer:\n[PASTE BIO / OFFER / PROFILE TEXT]\n\nWhere it appears: [INSTAGRAM BIO / LINKEDIN HEADLINE + ABOUT / X BIO / WEBSITE HERO / TIKTOK BIO]\nWhat I do: [YOUR WORK OR OFFER]\nWho I want to attract: [IDEAL AUDIENCE OR CLIENT]\nWhat I want them to do: [FOLLOW / DM / BOOK / BUY]\nTone I want after the roast: [e.g. confident, friendly, playful, professional]\n\nDeliver:\n\n1. THE ROAST. 4-6 punchy lines that point out vague phrases, clichés, buzzwords and missing info. Quote the exact words being roasted.\n\n2. CLARITY SCORECARD (1-10 each):\nCriterion | Score | Why\nCriteria: Who it's for, What you do, Why you, What to do next, Memorability.\n\n3. WHAT'S ACTUALLY GOOD. 1-3 things worth keeping.\n\n4. THREE REWRITES within the platform's length limits:\n- Clear: simple and direct\n- Personality: same message with more voice\n- Bold: confident and memorable, still truthful\n\n5. SUPPORTING LINES: 3 CTA options and, for bios, 3 keyword ideas for the name field.\n\n6. SHAREABLE ROAST CARD: a one-line \"before -> after\" people would screenshot.\n\nRules: don't invent credentials, results or client names. If proof would help, suggest [ADD YOUR REAL PROOF]. Keep humor kind. Output in markdown.",
+      "example_input": "Bio (Instagram): 'Helping people live their best lives ✨ | Wellness | Mindset | DM for collabs | Entrepreneur | Dog mom'. Work: online yoga and mobility classes for people who sit at desks all day. Attract: desk workers with stiff backs and necks. Goal: get followers to join a free intro class. Tone: friendly, a little playful.",
+      "example_output_label": "EXAMPLE OUTPUT",
+      "example_output": "**1. THE ROAST**\n- \"Helping people live their best lives\" - whose best life? And how, exactly?\n- \"Wellness | Mindset\" - two words doing zero work. They could belong to a candle, a podcast or a smoothie.\n- \"Entrepreneur\" - noted, but your future student with a stiff neck doesn't care about your title.\n- \"DM for collabs\" - you're asking for collabs before telling desk workers why they should follow.\n- The only specific detail in the whole bio is the dog. Great dog. Wrong headline.\n\n**2. CLARITY SCORECARD**\n| Criterion | Score | Why |\n|---|---|---|\n| Who it's for | 2 | No mention of desk workers |\n| What you do | 3 | Yoga and mobility classes aren't mentioned |\n| Why you | 2 | No angle or difference |\n| What to do next | 4 | \"DM for collabs\" is a CTA, but for the wrong audience |\n| Memorability | 3 | Generic wellness phrases |\n\n**3. WHAT'S ACTUALLY GOOD**\n- The friendly tone and emoji fit a playful brand.\n- \"Dog mom\" adds personality; it can stay at the end.\n\n**4. THREE REWRITES**\n- **Clear:** Yoga & mobility for desk workers. Loosen stiff backs and necks. Free intro class below.\n- **Personality:** Your desk chair called. It wants you to stretch. Yoga & mobility for people who sit all day. Free intro class below. Dog mom.\n- **Bold:** Sitting all day? Let's undo it. Yoga & mobility for desk workers. Start with a free intro class.\n\n**5. SUPPORTING LINES**\n- CTAs: \"Join the free intro class\", \"Start stretching today\", \"Try the free class\"\n- Name field keywords: Desk Yoga, Mobility Coach, Yoga for Desk Workers\n\n**6. SHAREABLE ROAST CARD**\nBefore: \"Helping people live their best lives\"\nAfter: \"Sitting all day? Let's undo it.\"",
+      "example_output_preview": {
+        "label": "EXAMPLE OUTPUT",
+        "sample_input": "Yoga & mobility for desk workers · Instagram bio",
+        "blocks": [
+          {
+            "heading": "THE ROAST",
+            "lines": [
+              {
+                "key": "Generic",
+                "text": "“Helping people live their best lives”: whose, and how?",
+                "chip": null
+              },
+              {
+                "key": "Vague",
+                "text": "“Wellness | Mindset” could belong to a candle or a smoothie",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "THREE REWRITES",
+            "lines": [
+              {
+                "key": "Clear",
+                "text": "“Yoga & mobility for desk workers. Free intro class below.”",
+                "chip": null
+              },
+              {
+                "key": "Bold",
+                "text": "“Sitting all day? Let's undo it.”",
+                "chip": null
+              }
+            ]
+          },
+          {
+            "heading": "SHAREABLE ROAST CARD",
+            "lines": [
+              {
+                "key": "Before",
+                "text": "“Helping people live their best lives”",
+                "chip": null
+              },
+              {
+                "key": "After",
+                "text": "“Sitting all day? Let's undo it.”",
+                "chip": null
+              }
+            ]
+          }
+        ]
+      },
+      "card_headline": "Roast the bio people scroll past",
+      "upsell_pack": "All-Access Bundle",
+      "upsell_pack_url": "https://aipromptagent.ai/packs/all-access-bundle/",
+      "upsell_pack_url_status": 200,
+      "upsell_cta_label": "Get the full All-Access Bundle",
+      "shop_url": "https://aipromptagent.ai/shop/",
+      "related_pack": null,
+      "seo_keywords": [
+        "instagram bio roast prompt",
+        "chatgpt bio rewrite",
+        "roast my offer prompt",
+        "ai profile bio generator"
+      ],
+      "meta_description": "Paste your bio or offer and get a funny-but-fair roast, a clarity scorecard and 3 rewritten versions people actually understand and remember.",
+      "social_card_path": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/10-brutally-honest-offer-bio-roast.png",
+      "social_cards": {
+        "x": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/x/10-brutally-honest-offer-bio-roast.png",
+        "pinterest": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/pinterest/10-brutally-honest-offer-bio-roast.png",
+        "tiktok": "/workspace/starmind-fb/aipromptagent/viral-prompts/2026-12-12-batch-02/social-cards/tiktok/10-brutally-honest-offer-bio-roast.png"
+      }
+    }
+  ]
+}

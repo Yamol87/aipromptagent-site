@@ -28,7 +28,7 @@ import { freePromptFaq, freePromptPage, freePrompts } from '../data/free-prompts
       ))}
     </div>
     <div class="viral-list" id="viral-prompt-list">
-      {freePrompts.map((item) => <ViralPromptCard item={item} />)}
+      {freePrompts.map((item, index) => <ViralPromptCard item={item} position={index + 1} />)}
     </div>
   </div>
 </section>
