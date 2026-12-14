@@ -1,16 +1,21 @@
 ---
 import { highlightPrompt } from '../lib/text';
 import { getProduct } from '../data/catalog';
+import { sampleCta } from '../data/sample-cta';
 import type { ExamplePrompt } from '../data/catalog';
+import SampleCta from './SampleCta.astro';
 
 interface Props {
   example: ExamplePrompt;
   compact?: boolean;
   showResult?: boolean;
+  /** Pack CTA after the example and after the prompt. Used on /free-prompts/. */
+  showUpsell?: boolean;
 }
 
-const { example, compact = false, showResult = false } = Astro.props;
+const { example, compact = false, showResult = false, showUpsell = false } = Astro.props;
 const pack = getProduct(example.packSlug);
+const cta = sampleCta(pack);
 ---
 
 <article class:list={['prompt-card', { 'is-compact': compact }]}>
@@ -22,10 +27,15 @@ const pack = getProduct(example.packSlug);
     <button class="copy-btn" type="button" data-copy={encodeURIComponent(example.body)}>Copy</button>
   </div>
   {showResult && <p class="prompt-result">{example.result}</p>}
+  {showUpsell && <SampleCta cta={cta} primary={false} />}
   <pre class="prompt-body" set:html={highlightPrompt(example.body)} />
-  <p class="prompt-more">
-    <a href={`/packs/${pack.slug}/`}>
-      {pack.promptCount != null ? `${pack.promptCount} prompts in this pack` : 'See everything in this bundle'}
-    </a>
-  </p>
+  {showUpsell ? (
+    <SampleCta cta={cta} />
+  ) : (
+    <p class="prompt-more">
+      <a href={`/packs/${pack.slug}/`}>
+        {pack.promptCount != null ? `${pack.promptCount} prompts in this pack` : 'See everything in this bundle'}
+      </a>
+    </p>
+  )}
 </article>

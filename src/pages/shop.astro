@@ -1,7 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import PackCard from '../components/PackCard.astro';
-import { categories, products } from '../data/catalog';
+import { categories, formatUsd, getProduct, products } from '../data/catalog';
+
+const bundle = getProduct('all-access-bundle');
 import { itemListJsonLd } from '../lib/seo';
 
 const title = 'AI Prompts for Sale (From $19) | AI Prompt Agent';
@@ -18,7 +20,9 @@ const crumbs = [
     <div class="wrap">
       <p class="eyebrow">Shop</p>
       <h1>AI prompts for sale</h1>
-      <p class="lead">One-time payment. Instant download. Filter by the kind of work you do.</p>
+      <p class="lead">
+        One-time payment. Instant download. Filter by the kind of work you do. Or get every current pack in the <a href={`/packs/${bundle.slug}/`}>{bundle.name}</a> for {formatUsd(bundle.checkoutPrice)}.
+      </p>
       <p><a href="/#compare">Compare AI prompt packs</a> or <a href="/free-prompts/">try free ChatGPT prompts</a>.</p>
       <div class="filters" data-filters>
         <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>

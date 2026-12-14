@@ -6,14 +6,15 @@ import { siteConfig } from '../config/site';
 const orgId = `${siteConfig.url}/#organization`;
 const siteId = `${siteConfig.url}/#website`;
 
-export function productJsonLd(product: CatalogProduct): Record<string, unknown> {
+/** Same Offer object on pack pages and the shop list, so the structured price matches the visible price. */
+export function offerJsonLd(product: CatalogProduct): Record<string, unknown> {
   const url = absoluteUrl(`/packs/${product.slug}/`);
   const offer: Record<string, unknown> = {
     '@type': 'Offer',
     '@id': `${url}#offer`,
     url,
     priceCurrency: 'USD',
-    price: product.checkoutPrice.toFixed(2),
+    price: String(product.checkoutPrice),
     availability: product.checkoutReady
       ? 'https://schema.org/InStock'
       : 'https://schema.org/PreOrder',
@@ -45,12 +46,16 @@ export function productJsonLd(product: CatalogProduct): Record<string, unknown> 
       {
         '@type': 'UnitPriceSpecification',
         priceType: 'https://schema.org/ListPrice',
-        price: product.regularPrice.toFixed(2),
+        price: String(product.regularPrice),
         priceCurrency: 'USD',
       },
     ];
   }
+  return offer;
+}
 
+export function productJsonLd(product: CatalogProduct): Record<string, unknown> {
+  const url = absoluteUrl(`/packs/${product.slug}/`);
   const node: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'Product',
@@ -62,7 +67,7 @@ export function productJsonLd(product: CatalogProduct): Record<string, unknown> 
     url,
     brand: { '@type': 'Brand', name: siteConfig.name },
     category: 'Digital product > AI prompt pack',
-    offers: offer,
+    offers: offerJsonLd(product),
   };
   if (product.includes.length > 0) {
     node.isRelatedTo = product.includes.map((slug) => ({
@@ -82,6 +87,12 @@ export function itemListJsonLd(products: CatalogProduct[]): Record<string, unkno
       position: index + 1,
       name: product.name,
       url: absoluteUrl(`/packs/${product.slug}/`),
+      item: {
+        '@type': 'Product',
+        name: product.name,
+        url: absoluteUrl(`/packs/${product.slug}/`),
+        offers: offerJsonLd(product),
+      },
     })),
   };
 }

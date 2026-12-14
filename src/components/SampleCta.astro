@@ -1,0 +1,15 @@
+---
+import type { SampleCta as SampleCtaData } from '../data/sample-cta';
+
+interface Props {
+  cta: SampleCtaData;
+  primary?: boolean;
+}
+
+const { cta, primary = true } = Astro.props;
+---
+
+<div class="sample-cta">
+  <a class:list={['btn', primary ? 'btn-primary' : 'btn-secondary']} href={cta.href}>{cta.label}</a>
+  <p class="cta-detail">{cta.detail}</p>
+</div>
