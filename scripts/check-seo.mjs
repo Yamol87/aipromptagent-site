@@ -91,7 +91,7 @@ for (const rel of ['index.html', 'free-prompts/index.html']) {
   }
 }
 
-const driveUrl = /drive\.google\.com/;
+const driveUrl = /drive\.google\.com|docs\.google\.com/;
 for (const name of ['llms.txt', 'llms-full.txt', 'sitemap-0.xml', 'sitemap-index.xml', 'robots.txt']) {
   const file = path.join(dist, name);
   if (!existsSync(file)) continue;
@@ -103,24 +103,25 @@ for (const f of walk(dist)) {
   for (const m of h.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)) {
     if (driveUrl.test(m[1])) fail(`${rel}: download URL in JSON-LD`);
   }
-  if (driveUrl.test(h) && !rel.includes('thank-you')) fail(`${rel}: download URL outside the thank-you page`);
+  if (driveUrl.test(h)) fail(`${rel}: file host URL must not be in the built site`);
 }
 {
   const thanks = readFileSync(path.join(dist, 'thank-you', 'index.html'), 'utf8');
   if (!/<meta name="robots" content="noindex"/.test(thanks)) fail('thank-you: missing noindex');
   if (!thanks.includes('data-receipt-fallback')) fail('thank-you: missing receipt fallback');
-  if (!thanks.includes('Your download link is shown on the Stripe confirmation and on your email receipt.')) {
+  if (!thanks.includes('Your download link is on the Stripe confirmation page and in your email receipt.')) {
     fail('thank-you: receipt fallback text changed');
   }
+  if (!thanks.includes("Can't find it? Email") || !thanks.includes('support@aipromptagent.ai')) {
+    fail('thank-you: support fallback missing');
+  }
+  if (driveUrl.test(thanks)) fail('thank-you: file host URL must not be in the page');
   const catalog = JSON.parse(readFileSync(path.resolve('src/data/products.json'), 'utf8'));
   for (const product of catalog.products) {
-    if (!thanks.includes(`data-download-for="${product.slug}"`)) fail(`thank-you: missing download for ${product.slug}`);
     const nameInHtml = product.name.replace(/&/g, '&amp;');
     if (!thanks.includes(nameInHtml)) fail(`thank-you: missing pack name ${product.name}`);
+    if (!thanks.includes(`data-bought-for="${product.slug}"`)) fail(`thank-you: missing pack slug ${product.slug}`);
   }
-  if (!thanks.includes('Open your download folder')) fail('thank-you: folder button label missing');
-  const driveCount = thanks.match(/drive\.google\.com/g)?.length ?? 0;
-  if (driveCount !== catalog.products.length) fail(`thank-you: expected ${catalog.products.length} download URLs, found ${driveCount}`);
 }
 
 if (errors.length) {
