@@ -3,7 +3,6 @@ import Base from '../layouts/Base.astro';
 import BuyButton from '../components/BuyButton.astro';
 import Price from '../components/Price.astro';
 import { siteConfig } from '../config/site';
-import { deliveryBySlug } from '../config/delivery';
 import { getProduct, products } from '../data/catalog';
 import { upsellFor } from '../data/offers';
 
@@ -20,13 +19,11 @@ const offers = products
     };
   })
   .filter((offer) => offer != null);
-
-const downloads = Object.entries(deliveryBySlug);
 ---
 
 <Base
   title="Thank you | AI Prompt Agent"
-  description="Your download link is shown on the Stripe confirmation and on your email receipt."
+  description="Your download link is on the Stripe confirmation page and in your email receipt."
   noindex
   crumbs={[
     { name: 'Home', path: '/' },
@@ -37,37 +34,14 @@ const downloads = Object.entries(deliveryBySlug);
     <div class="wrap">
       <p class="eyebrow">Order</p>
       <h1>Thanks.</h1>
-      <p class="lead" data-receipt-fallback>Your download link is shown on the Stripe confirmation and on your email receipt.</p>
       {products.map((product) => (
         <p class="bought" data-bought-for={product.slug} hidden>
           <span class="bought-kicker">You bought</span>
           <span class="bought-name">{product.name}</span>
-          {product.slug.startsWith('ai-command-center-') && (
-            <span class="bought-detail">
-              It is a ZIP file with the Master Prompt, a ready HTML dashboard template and a step-by-step README, plus the extra prompts and templates of your tier. Unzip it and open README.md.
-            </span>
-          )}
         </p>
       ))}
-      {downloads.map(([slug, info]) => (
-        <div class="surface download-box" data-download-for={slug} hidden>
-          <a
-            class="btn btn-primary download-btn"
-            href={info.downloadUrl}
-            rel="noopener noreferrer"
-            target={info.downloadUrl.includes('/folders/') ? '_blank' : undefined}
-          >
-            {info.label ?? 'Download your files'}
-          </a>
-          {info.note && <p class="download-note">{info.note}</p>}
-        </div>
-      ))}
-      <p data-bought-fallback>
-        It is a PDF and a plain-text file. A Notion version is coming soon.
-      </p>
-      <p>
-        Don’t see the receipt? Check spam, then email
-        <a href={`mailto:${siteConfig.supportEmail}`}>{siteConfig.supportEmail}</a>.
+      <p class="lead" data-receipt-fallback>
+        Your download link is on the Stripe confirmation page and in your email receipt. Can't find it? Email <a href={`mailto:${siteConfig.supportEmail}`}>{siteConfig.supportEmail}</a>.
       </p>
     </div>
   </section>
@@ -76,17 +50,7 @@ const downloads = Object.entries(deliveryBySlug);
       var bought = new URLSearchParams(location.search).get('pack');
       if (!bought || !document.querySelector('[data-bought-for]')) return;
       var match = document.querySelector('[data-bought-for="' + CSS.escape(bought) + '"]');
-      if (match) {
-        match.hidden = false;
-        var fallback = document.querySelector('[data-bought-fallback]');
-        if (fallback) fallback.hidden = true;
-      }
-      var download = document.querySelector('[data-download-for="' + CSS.escape(bought) + '"]');
-      if (download) {
-        download.hidden = false;
-        var receipt = document.querySelector('[data-receipt-fallback]');
-        if (receipt) receipt.hidden = true;
-      }
+      if (match) match.hidden = false;
     })();
   </script>
 

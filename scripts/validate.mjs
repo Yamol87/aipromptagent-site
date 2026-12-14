@@ -27,6 +27,9 @@ function walk(dir) {
       for (const pattern of banned) {
         if (pattern.test(text)) fail(`${pattern} found in ${path.relative(root, full)}`);
       }
+      if (/drive\.google\.com|docs\.google\.com/.test(text)) {
+        fail(`file host URL in ${path.relative(root, full)}`);
+      }
     }
   }
 }
@@ -38,11 +41,6 @@ for (const product of catalog.products) {
   slugs.add(product.slug);
   if (!product.legacy_hostinger_slug) fail(`missing legacy slug for ${product.slug}`);
   if (!payments.includes(`'${product.slug}'`)) fail(`missing stripe link for ${product.slug}`);
-  const deliveryAt = delivery.indexOf(`'${product.slug}'`);
-  if (deliveryAt === -1) fail(`missing download for ${product.slug}`);
-  else if (!delivery.slice(deliveryAt, deliveryAt + 280).includes('https://drive.google.com/')) {
-    fail(`download URL missing for ${product.slug}`);
-  }
   if (/gta/i.test(product.slug) || /gta/i.test(product.name)) fail(`GTA product present: ${product.slug}`);
 }
 
@@ -66,8 +64,9 @@ for (const product of catalog.products) {
   }
 }
 
-if ((delivery.match(/downloadUrl: 'https:\/\//g) ?? []).length !== 12) fail('expected 12 download URLs');
-if (!delivery.includes("label: 'Open your download folder'")) fail('all-access folder button label missing');
+if (!/export const deliveryBySlug: Partial<Record<string, PackDelivery>> = \{\s*\};/.test(delivery)) {
+  fail('deliveryBySlug must stay empty');
+}
 
 if (examples.length !== 21) fail(`expected 21 examples, found ${examples.length}`);
 const counts = {};
