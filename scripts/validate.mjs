@@ -6,6 +6,7 @@ const catalog = JSON.parse(readFileSync(path.join(root, 'src/data/products.json'
 const examples = JSON.parse(readFileSync(path.join(root, 'src/data/examples.json'), 'utf8'));
 const site = readFileSync(path.join(root, 'src/config/site.ts'), 'utf8');
 const payments = readFileSync(path.join(root, 'src/config/payments.ts'), 'utf8');
+const delivery = readFileSync(path.join(root, 'src/config/delivery.ts'), 'utf8');
 
 const errors = [];
 const fail = (message) => errors.push(message);
@@ -37,6 +38,11 @@ for (const product of catalog.products) {
   slugs.add(product.slug);
   if (!product.legacy_hostinger_slug) fail(`missing legacy slug for ${product.slug}`);
   if (!payments.includes(`'${product.slug}'`)) fail(`missing stripe link for ${product.slug}`);
+  const deliveryAt = delivery.indexOf(`'${product.slug}'`);
+  if (deliveryAt === -1) fail(`missing download for ${product.slug}`);
+  else if (!delivery.slice(deliveryAt, deliveryAt + 280).includes('https://drive.google.com/')) {
+    fail(`download URL missing for ${product.slug}`);
+  }
   if (/gta/i.test(product.slug) || /gta/i.test(product.name)) fail(`GTA product present: ${product.slug}`);
 }
 
@@ -59,6 +65,9 @@ for (const product of catalog.products) {
     fail(`${product.slug} launch price should be 19`);
   }
 }
+
+if ((delivery.match(/downloadUrl: 'https:\/\//g) ?? []).length !== 12) fail('expected 12 download URLs');
+if (!delivery.includes("label: 'Open your download folder'")) fail('all-access folder button label missing');
 
 if (examples.length !== 21) fail(`expected 21 examples, found ${examples.length}`);
 const counts = {};
