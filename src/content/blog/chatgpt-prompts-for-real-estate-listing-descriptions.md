@@ -1,23 +1,23 @@
 ---
-title: "ChatGPT Prompts for Real Estate Listing Descriptions (With a Fair Housing Check)"
-description: "8 free ChatGPT prompts for real estate listing descriptions, open house posts and follow-ups, plus a Fair Housing review prompt. Facts in, draft out."
+title: "Fair Housing Compliant Listing Descriptions"
+description: "Write fair housing compliant listing descriptions with AI. Copy 8 ChatGPT prompts for real estate agents, check the draft, and edit it before the MLS."
 pubDate: 2026-12-09
-seoTitle: "ChatGPT Prompts for Real Estate Listing Descriptions"
-targetKeyword: "chatgpt prompts for real estate listing descriptions"
+seoTitle: "Fair Housing Compliant Listing Descriptions"
+targetKeyword: "fair housing compliant listing descriptions"
 secondaryKeywords:
   - "chatgpt prompts for real estate agents"
+  - "chatgpt prompts for real estate listing descriptions"
   - "real estate listing description examples"
   - "ai real estate listing description generator"
-  - "chatgpt prompts for real estate marketing"
 packSlug: real-estate-agent-prompt-pack
 related:
   - photo-to-video-ai-prompts
   - chatgpt-prompts-for-beginners
 ---
 
-Listing descriptions are one of the easiest jobs to hand to AI, and one of the easiest to get wrong. A vague prompt gives you "nestled", "boasts" and "dream home". A careless one can also slip in language that points at who should live in a home, which is a compliance problem, not just a style problem.
+Fair housing compliant listing descriptions start with facts, not adjectives. A vague prompt gives you "nestled", "boasts" and "dream home". A careless one can also slip in language that points at who should live in a home, which is a compliance problem, not just a style problem.
 
-This guide gives you eight copy-paste prompts built around two ideas: give the AI facts, not adjectives, and review every draft before it goes anywhere near the MLS.
+This guide gives you eight copy-paste ChatGPT prompts for real estate agents: listing descriptions, open house posts and follow-ups, plus a Fair Housing review. Give the model facts, then review the draft before it goes near the MLS.
 
 *This is not legal advice. Check Fair Housing rules, your MLS rules and your brokerage policy before you publish anything.*
 

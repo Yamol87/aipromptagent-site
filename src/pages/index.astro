@@ -69,7 +69,7 @@ const headlineWords = home.headline.split(' ');
               : 'Checkout is not connected yet. The Stripe Payment Link is still a placeholder.'}
           </p>
           <p class="trust">{home.trust}</p>
-          <p class="hero-note">{featuredProduct.name}. One-time payment. <a class="text-link" href="/free-prompts/">{home.freeCta}</a></p>
+          <p class="hero-note"><a class="text-link" href={`/packs/${featuredProduct.slug}/`}>{featuredProduct.name}</a>. One-time payment. <a class="text-link" href="/free-prompts/">{home.freeCta}</a></p>
         </div>
       </div>
     </div>
@@ -287,6 +287,26 @@ const headlineWords = home.headline.split(' ');
     </div>
   </section>
 
+
+  <section class="section" id="guides" aria-labelledby="guides-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2 id="guides-title">Guides from the blog</h2>
+        <p>
+          Start with <a href="/free-prompts/">32 free prompts</a>, or open the guide that matches the job.
+          The <a href="/packs/pro-prompt-pack/">Pro Prompt Pack</a> is the general library for outreach, sales pages and ads.
+        </p>
+      </div>
+      <ul class="list" data-reveal>
+        <li><a href="/ai-reward-hacking-examples/">AI reward hacking examples</a></li>
+        <li><a href="/blog/chatgpt-prompts-for-beginners/">Basic ChatGPT prompts</a></li>
+        <li><a href="/blog/chatgpt-prompts-for-etsy-listings/">Etsy product description prompts</a></li>
+        <li><a href="/blog/chatgpt-prompts-for-real-estate-listing-descriptions/">Fair housing compliant listing descriptions</a></li>
+        <li><a href="/blog/photo-to-video-ai-prompts/">Image to video AI prompts</a></li>
+        <li><a href="/blog/what-are-ai-prompt-packs/">What AI prompt packs are</a></li>
+      </ul>
+    </div>
+  </section>
 
   <section class="section" id="faq">
     <div class="wrap">

@@ -3,14 +3,17 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Price from '../../components/Price.astro';
 import { products } from '../../data/catalog';
+import { postPath } from '../../lib/posts';
 import { blogPostingJsonLd, faqFromMarkdown, faqJsonLd } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
-  return posts.map((post) => ({
-    params: { slug: post.id },
-    props: { post, all: posts },
-  }));
+  return posts
+    .filter((post) => !post.data.permalink)
+    .map((post) => ({
+      params: { slug: post.id },
+      props: { post, all: posts },
+    }));
 }
 
 const { post, all } = Astro.props;
@@ -73,7 +76,7 @@ const jsonLd = [
           <h2>Related guides</h2>
           <ul class="list">
             {related.map((item) => (
-              <li><a href={`/blog/${item.id}/`}>{item.data.title}</a></li>
+              <li><a href={postPath(item)}>{item.data.title}</a></li>
             ))}
             <li><a href="/free-prompts/">Free ChatGPT prompts to try</a></li>
           </ul>

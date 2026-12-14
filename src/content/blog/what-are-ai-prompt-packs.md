@@ -1,6 +1,6 @@
 ---
-title: "What Are AI Prompt Packs, and Are They Worth Buying?"
-description: "What an AI prompt pack is, what a good one contains, what to check before you buy, and how to use one in ChatGPT, Claude or Gemini."
+title: "What Are AI Prompt Packs?"
+description: "See what AI prompt packs are, what a good one includes, and what to check before you buy. Read the guide, then try one of the 32 free prompts."
 pubDate: 2026-12-11
 seoTitle: "What Are AI Prompt Packs? A Plain Guide | AI Prompt Agent"
 targetKeyword: "what are ai prompt packs"

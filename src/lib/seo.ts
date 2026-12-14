@@ -167,23 +167,37 @@ export function blogPostingJsonLd(post: {
   keywords?: string[];
   image?: string;
 }): Record<string, unknown> {
-  const url = absoluteUrl(`/blog/${post.slug}/`);
+  return articleJsonLd({ ...post, path: `/blog/${post.slug}/`, type: 'BlogPosting' });
+}
+
+/** Article (or BlogPosting) JSON-LD. `path` is the public path, including the trailing slash. */
+export function articleJsonLd(article: {
+  path: string;
+  title: string;
+  description: string;
+  published: Date;
+  modified?: Date;
+  keywords?: string[];
+  image?: string;
+  type?: 'Article' | 'BlogPosting';
+}): Record<string, unknown> {
+  const url = absoluteUrl(article.path);
   const day = (d: Date) => d.toISOString().slice(0, 10);
   return {
     '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
+    '@type': article.type ?? 'Article',
     '@id': `${url}#article`,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-    headline: post.title.slice(0, 110),
-    description: post.description,
+    headline: article.title.slice(0, 110),
+    description: article.description,
     inLanguage: siteConfig.locale,
-    image: [absoluteUrl(post.image ?? '/images/og/og-default-1200x630.png')],
-    datePublished: day(post.published),
-    dateModified: day(post.modified ?? post.published),
+    image: [absoluteUrl(article.image ?? '/images/og/og-default-1200x630.png')],
+    datePublished: day(article.published),
+    dateModified: day(article.modified ?? article.published),
     author: { '@type': 'Organization', '@id': orgId, name: siteConfig.name, url: siteConfig.url },
     publisher: { '@id': orgId },
     isPartOf: { '@id': siteId },
-    ...(post.keywords && post.keywords.length > 0 ? { keywords: post.keywords.join(', ') } : {}),
+    ...(article.keywords && article.keywords.length > 0 ? { keywords: article.keywords.join(', ') } : {}),
     articleSection: 'AI prompts',
   };
 }

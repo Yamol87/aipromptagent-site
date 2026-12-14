@@ -12,6 +12,7 @@ secondaryKeywords:
 packSlug: pro-prompt-pack
 related:
   - chatgpt-prompts-for-beginners
+  - ai-reward-hacking-examples
 ---
 
 A chatbot answers a question. An AI agent does a job: it reads incoming messages, follows rules, uses tools and hands off to you when it should. For a small business, that could be a support inbox, a lead follow-up routine or a weekly report.
@@ -174,6 +175,8 @@ A prompt asks an agent to behave. It does not enforce anything. Three habits kee
 - **Treat incoming text as untrusted.** An email or a web page can contain instructions aimed at your agent. Say so in your rules, and test with a message that tries it.
 
 Test every agent with five real examples before you rely on it, including one that should trigger the handoff.
+
+An agent can also hit the score you wrote and miss the outcome you wanted. That pattern is [AI reward hacking](/ai-reward-hacking-examples/). Name the outcome, and add a check a person can mark pass or fail.
 
 ## Want a bigger library of advanced prompts?
 

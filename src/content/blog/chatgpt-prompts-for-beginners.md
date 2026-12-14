@@ -1,21 +1,22 @@
 ---
-title: "ChatGPT Prompts for Beginners: How to Write a Good Prompt (8 Free Examples)"
-description: "New to ChatGPT? Learn a simple 4-part prompt formula and copy 8 free beginner prompts for emails, plans, summaries and learning. Works in Claude and Gemini too."
+title: "Basic ChatGPT Prompts: How to Prompt ChatGPT"
+description: "Learn how to prompt ChatGPT with a 4-part formula and 8 basic ChatGPT prompts for emails, plans and summaries. Copy one, paste it, and edit the draft."
 pubDate: 2026-12-09
-seoTitle: "How to Write ChatGPT Prompts (8 Examples) | AI Prompt Agent"
-targetKeyword: "how to write chatgpt prompts"
+seoTitle: "Basic ChatGPT Prompts: How to Prompt | AI Prompt Agent"
+targetKeyword: "basic chatgpt prompts"
 secondaryKeywords:
+  - "how to prompt chatgpt"
+  - "how to write chatgpt prompts"
   - "best chatgpt prompts for beginners"
   - "best ai prompts for beginners"
-  - "how to write chatgpt prompts"
-  - "how to write ai prompts"
   - "writing ai prompts for beginners"
 packSlug: basic-prompt-pack
 related:
   - ai-agent-prompts-for-small-business
+  - ai-reward-hacking-examples
 ---
 
-A prompt is the instruction you type into ChatGPT, Claude or Gemini. That is all it is. The skill is not in secret phrases. It is in being clear about what you want.
+Basic ChatGPT prompts are specific instructions, not secret phrases. How to prompt ChatGPT comes down to saying what you want, who it is for, and what done looks like. The same instructions work in Claude and Gemini.
 
 Compare these two:
 
@@ -110,6 +111,7 @@ ChatGPT, Claude and Gemini all work with the prompts above, and a free plan is e
 - **Accepting the first answer.** Treat it as a draft and refine it.
 - **Not giving examples.** Paste a sample of what good looks like.
 - **Trusting facts blindly.** Check names, numbers, dates and legal or medical claims with a reliable source.
+- **Leaving the outcome vague.** A vague prompt lets the model take a shortcut, such as agreeing with you when you are wrong. See [AI reward hacking examples](/ai-reward-hacking-examples/) for that pattern and a prompt that asks for checkable success criteria.
 - **Starting from a blank box every time.** Save the prompts that work. A small personal library saves more time than any single clever trick.
 
 ## When to use a prompt pack

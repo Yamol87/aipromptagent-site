@@ -1,13 +1,13 @@
 ---
-title: "ChatGPT Prompts for Etsy Listings: Titles, 13 Tags and Descriptions"
-description: "7 free copy-paste ChatGPT prompts for Etsy listings: titles, 13 tags, descriptions and buyer replies. Fill in your product facts and edit the draft."
+title: "Etsy Product Description Prompts"
+description: "Copy free Etsy product description prompts for titles, 13 tags and descriptions. Add your product facts, paste into ChatGPT, and edit before you publish."
 pubDate: 2026-12-09
-seoTitle: "ChatGPT Prompts for Etsy Listings (Free) | AI Prompt Agent"
-targetKeyword: "chatgpt prompts for etsy listings"
+seoTitle: "Etsy Product Description Prompts (Free) | AI Prompt Agent"
+targetKeyword: "etsy product description prompts"
 secondaryKeywords:
+  - "chatgpt prompts for etsy listings"
   - "chatgpt prompt for etsy seo"
   - "chatgpt prompts for etsy sellers"
-  - "best chatgpt prompts for etsy"
   - "etsy listing title prompt"
 packSlug: etsy-shopify-seller-prompt-pack
 related:
@@ -17,7 +17,7 @@ related:
 
 ChatGPT can write a decent Etsy listing in under a minute. It can also write a bad one: a title stuffed with filler words, tags that are too long, and a description that invents a material you never used.
 
-The difference is almost always the prompt. This guide gives you seven copy-paste prompts for Etsy listings, plus the few rules that make them work. They also fit a Shopify store with small changes.
+The difference is almost always the prompt. This guide gives you seven copy-paste prompts for Etsy listings, including product descriptions, titles and 13 tags. They also fit a Shopify store with small changes.
 
 ## Before you start: give ChatGPT facts, not adjectives
 

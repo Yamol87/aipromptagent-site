@@ -1,0 +1,82 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Price from '../components/Price.astro';
+import { products } from '../data/catalog';
+import { postPath } from '../lib/posts';
+import { articleJsonLd, faqFromMarkdown, faqJsonLd } from '../lib/seo';
+
+const post = await getEntry('blog', 'ai-reward-hacking-examples');
+if (!post?.data.permalink) {
+  throw new Error('Missing ai-reward-hacking-examples entry');
+}
+const { Content } = await render(post);
+const all = await getCollection('blog');
+const date = post.data.pubDate.toLocaleDateString('en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+  timeZone: 'UTC',
+});
+const pack = post.data.packSlug ? products.find((item) => item.slug === post.data.packSlug) : undefined;
+const related = post.data.related
+  .map((slug) => all.find((item) => item.id === slug))
+  .filter((item): item is NonNullable<typeof item> => Boolean(item));
+const faq = faqFromMarkdown(post.body);
+const keywords = [post.data.targetKeyword, ...post.data.secondaryKeywords].filter(
+  (item): item is string => Boolean(item),
+);
+const path = post.data.permalink;
+const jsonLd = [
+  articleJsonLd({
+    path,
+    title: post.data.title,
+    description: post.data.description,
+    published: post.data.pubDate,
+    modified: post.data.updatedDate,
+    keywords,
+  }),
+  ...(faq.length > 0 ? [faqJsonLd(faq)] : []),
+];
+---
+
+<Base
+  title={post.data.seoTitle ?? `${post.data.title} | AI Prompt Agent`}
+  description={post.data.description}
+  ogType="article"
+  article={{ published: post.data.pubDate, modified: post.data.updatedDate }}
+  jsonLd={jsonLd}
+  crumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Blog', path: '/blog/' },
+    { name: post.data.title, path },
+  ]}
+>
+  <article class="page-intro">
+    <div class="wrap prose">
+      <p class="eyebrow">Guide</p>
+      <h1>{post.data.title}</h1>
+      <p class="meta"><time datetime={post.data.pubDate.toISOString().slice(0, 10)}>{date}</time></p>
+      <Content />
+      {pack && (
+        <aside class="post-cta" aria-label="Related prompt pack">
+          <h2>{pack.name}</h2>
+          <p>{pack.tagline}</p>
+          <Price product={pack} />
+          <p><a class="btn btn-primary" href={`/packs/${pack.slug}/`}>See the pack</a></p>
+        </aside>
+      )}
+      {related.length > 0 && (
+        <section aria-label="Related guides">
+          <h2>Related guides</h2>
+          <ul class="list">
+            {related.map((item) => (
+              <li><a href={postPath(item)}>{item.data.title}</a></li>
+            ))}
+            <li><a href="/free-prompts/">Free ChatGPT prompts to try</a></li>
+          </ul>
+        </section>
+      )}
+    </div>
+  </article>
+</Base>
